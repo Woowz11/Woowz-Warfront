@@ -1,0 +1,22 @@
+{
+  "[Color3] Color3": "111",
+  "[Content] MetalnessMap": "",
+  "[Content] NormalMap": "",
+  "[Content] RoughnessMap": "",
+  "[Content] Texture": "rbxasset://textures/SpawnLocation.png",
+  "[Content] TexturePack": "",
+  "[string] TexturePackMetadata": "",
+  "[float] Transparency": "0",
+  "[Vector2] UVOffset": "00",
+  "[Vector2] UVScale": "11",
+  "[int] ZIndex": "1",
+  "[token] Face": "1",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": "false",
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "Decal",
+  "[int64] SourceAssetId": "-1",
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "5458d6fbebe95e02093f0635000003a4"
+}

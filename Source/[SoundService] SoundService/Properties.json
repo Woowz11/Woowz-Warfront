@@ -1,0 +1,21 @@
+{
+  "[bool] AcousticSimulationEnabled": "false",
+  "[token] AmbientReverb": "0",
+  "[token] AudioApiByDefault": "0",
+  "[token] CharacterSoundsUseNewApi": "0",
+  "[token] DefaultListenerLocation": "3",
+  "[float] DistanceFactor": "3.32999992",
+  "[float] DopplerScale": "1",
+  "[bool] IsNewExpForAudioApiByDefault": "false",
+  "[bool] RespectFilteringEnabled": "true",
+  "[float] RolloffScale": "1",
+  "[token] VolumetricAudio": "1",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": "false",
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "SoundService",
+  "[int64] SourceAssetId": "-1",
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "5458d6fbebe95e02093f063500000328"
+}
