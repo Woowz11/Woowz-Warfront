@@ -1,0 +1,11 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "5458d6fbebe95e02093f063500000367",
+  "__B-AllowInsertFreeAssets": false,
+  "__B-DefinesCapabilities": false,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "AssetService"
+}

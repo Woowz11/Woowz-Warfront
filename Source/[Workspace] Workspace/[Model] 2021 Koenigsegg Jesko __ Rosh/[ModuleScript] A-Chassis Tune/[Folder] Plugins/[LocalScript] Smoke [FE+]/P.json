@@ -1,0 +1,14 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "CON-LinkedSource": "",
+  "SEC-Capabilities": 0,
+  "TOK-RunContext": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f8000011ae",
+  "__B-DefinesCapabilities": false,
+  "__B-Disabled": false,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Smoke [FE+]",
+  "__S-ScriptGuid": "{ffb40217-b8c8-4f2d-a1c9-9ff15b476f00}"
+}

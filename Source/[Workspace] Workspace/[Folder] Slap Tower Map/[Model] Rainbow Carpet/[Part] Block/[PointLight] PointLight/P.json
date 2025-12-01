@@ -1,0 +1,15 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800001b6c",
+  "_C3-Color": [1, 0.3137255, 0],
+  "__B-DefinesCapabilities": false,
+  "__B-Enabled": true,
+  "__B-Shadows": true,
+  "__F-Brightness": 1.0,
+  "__F-Range": 8.0,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "PointLight"
+}

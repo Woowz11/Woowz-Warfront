@@ -1,0 +1,14 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "CON-LinkedSource": "",
+  "SEC-Capabilities": 0,
+  "TOK-RunContext": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f8000011cb",
+  "__B-DefinesCapabilities": false,
+  "__B-Disabled": false,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Drive",
+  "__S-ScriptGuid": "{fc46621e-a63f-4694-98a9-1102eb6f3c2d}"
+}

@@ -1,0 +1,25 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "FON-FontFace": {
+    "Family": "rbxasset://fonts/families/BuilderSans.json",
+    "Weight": 700,
+    "Style": "Normal",
+    "CachedFaceID": "rbxasset://fonts/BuilderSans-Bold.otf"
+  },
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "5458d6fbebe95e02093f0635000003b5",
+  "_C3-BackgroundColor3": [0.09803922, 0.1058824, 0.1137255],
+  "_C3-HoverBackgroundColor3": [0.4901961, 0.4901961, 0.4901961],
+  "_C3-SelectedTabTextColor3": [1, 1, 1],
+  "_C3-TextColor3": [0.6862745, 0.6862745, 0.6862745],
+  "_C3-TextStrokeColor3": [0, 0, 0],
+  "__B-DefinesCapabilities": false,
+  "__B-Enabled": false,
+  "__D-BackgroundTransparency": 0.0,
+  "__D-TextStrokeTransparency": 1.0,
+  "__L-SourceAssetId": -1,
+  "__L-TextSize": 18,
+  "__S-Name": "ChannelTabsConfiguration"
+}

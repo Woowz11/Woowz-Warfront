@@ -1,0 +1,28 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "CON-CageMeshId": "https://assetdelivery.roblox.com/v1/asset/?id=9543557243",
+  "CON-HSRAssetId": "https://www.roblox.com//asset/?id=120926073755944",
+  "CON-TemporaryCageMeshId": "",
+  "SEC-Capabilities": 0,
+  "SHS-HSRData": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "SHS-HSRMeshIdData": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f80000124b",
+  "_CF-CageOrigin": [
+    [0.01474309, -0.07040143, 0.0361284],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "_CF-ImportOrigin": [
+    [-1.521058, -0.02583957, 0.2930018],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__F-Stiffness": 1.0,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "RightHand"
+}

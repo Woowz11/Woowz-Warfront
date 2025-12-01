@@ -1,0 +1,14 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "5458d6fbebe95e02093f0635000003b4",
+  "_UD-PaddingBottom": [0, 8],
+  "_UD-PaddingLeft": [0, 8],
+  "_UD-PaddingRight": [0, 8],
+  "_UD-PaddingTop": [0, 8],
+  "__B-DefinesCapabilities": false,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "UIPadding"
+}

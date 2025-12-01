@@ -1,0 +1,16 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "5458d6fbebe95e02093f06350000033e",
+  "__B-BanningEnabled": true,
+  "__B-CharacterAutoLoads": true,
+  "__B-DefinesCapabilities": false,
+  "__B-UseStrafingAnimations": false,
+  "__F-RespawnTime": 3.0,
+  "__I-MaxPlayersInternal": 30,
+  "__I-PreferredPlayersInternal": 30,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Players"
+}

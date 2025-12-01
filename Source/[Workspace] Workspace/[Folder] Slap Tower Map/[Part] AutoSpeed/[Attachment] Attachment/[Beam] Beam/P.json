@@ -1,0 +1,36 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "CON-Texture": "https://www.roblox.com/library/29563831",
+  "NUS-Transparency": [
+    [0, 0.85, 0],
+    [0.5, 0.5, 0],
+    [1, 0.85, 0]
+  ],
+  "REF-Attachment0": "RBX3F7AC9805CAA4B558A11AAF0F734E8CF",
+  "REF-Attachment1": "RBX2983574660E94B0E9B333C3A747AEEF2",
+  "SEC-Capabilities": 0,
+  "TOK-TextureMode": 2,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800001a29",
+  "_CS-Color": [
+    [0, 1, 1, 1, 0],
+    [1, 1, 1, 1, 0]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__B-Enabled": true,
+  "__B-FaceCamera": false,
+  "__F-Brightness": 1.0,
+  "__F-CurveSize0": 0.0,
+  "__F-CurveSize1": 0.0,
+  "__F-LightEmission": 0.0,
+  "__F-LightInfluence": 1.0,
+  "__F-TextureLength": 7.0,
+  "__F-TextureSpeed": 4.0,
+  "__F-Width0": 12.0,
+  "__F-Width1": 12.0,
+  "__F-ZOffset": 0.2,
+  "__I-Segments": 10,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Beam"
+}

@@ -1,0 +1,14 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "CON-LinkedSource": "",
+  "SEC-Capabilities": 0,
+  "TOK-RunContext": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800003ca2",
+  "__B-DefinesCapabilities": false,
+  "__B-Disabled": true,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Script",
+  "__S-ScriptGuid": "{1E2B1FD5-3669-4572-85DF-DC0739FDC211}"
+}

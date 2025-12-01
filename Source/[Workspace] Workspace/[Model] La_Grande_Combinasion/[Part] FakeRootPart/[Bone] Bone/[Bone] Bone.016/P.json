@@ -1,0 +1,17 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800003155",
+  "_CF-CFrame": [
+    [-0.5111337, 0.6012683, -0.878613],
+    [0.07314861, 0.09560853, -0.9927278],
+    [0.9807373, 0.1738722, 0.08901055],
+    [0.1811179, -0.9801161, -0.08104834]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__B-Visible": false,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Bone.016"
+}

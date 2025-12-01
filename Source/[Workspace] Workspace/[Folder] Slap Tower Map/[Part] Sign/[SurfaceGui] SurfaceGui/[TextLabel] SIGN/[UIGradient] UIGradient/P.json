@@ -1,0 +1,26 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "NUS-Transparency": [
+    [0, 0, 0],
+    [1, 0, 0]
+  ],
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800001ac7",
+  "_CS-Color": [
+    [0, 1, 0, 0, 0],
+    [0.32483, 1, 1, 0, 0],
+    [0.508503, 0, 1, 0, 0],
+    [0.647959, 0, 0.666667, 1, 0],
+    [0.693878, 0, 0.666667, 1, 0],
+    [0.848639, 0.666667, 0, 1, 0],
+    [1, 1, 0, 1, 0]
+  ],
+  "_V2-Offset": [0, 0],
+  "__B-DefinesCapabilities": false,
+  "__B-Enabled": true,
+  "__F-Rotation": 0.0,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "UIGradient"
+}

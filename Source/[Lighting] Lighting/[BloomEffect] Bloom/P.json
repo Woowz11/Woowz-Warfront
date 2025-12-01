@@ -1,0 +1,14 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "5458d6fbebe95e02093f0635000003ac",
+  "__B-DefinesCapabilities": false,
+  "__B-Enabled": true,
+  "__F-Intensity": 1.0,
+  "__F-Size": 24.0,
+  "__F-Threshold": 2.0,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Bloom"
+}

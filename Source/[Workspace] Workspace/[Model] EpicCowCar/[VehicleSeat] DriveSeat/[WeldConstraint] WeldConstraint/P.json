@@ -1,0 +1,19 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "REF-Part0Internal": "RBXE663C57D44D64E078F0EFAD8149827C9",
+  "REF-Part1Internal": "RBX088CFDF1FF834847BF9D76383F36597A",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800003c3f",
+  "_CF-CFrame0": [
+    [0.0004348755, -3.950014, -0.4002142],
+    [1, -1.242404E-06, -1.142094E-08],
+    [1.242278E-06, 1, 1.004209E-05],
+    [1.140845E-08, -1.004209E-05, 1]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__I-State": 3,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "WeldConstraint"
+}

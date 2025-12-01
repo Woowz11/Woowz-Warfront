@@ -1,0 +1,12 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "CON-CursorIcon": "",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f8000015cb",
+  "__B-DefinesCapabilities": false,
+  "__F-MaxActivationDistance": 24.695,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "ClickDetector"
+}

@@ -1,0 +1,16 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "CON-MeshId": "",
+  "CON-TextureId": "",
+  "SEC-Capabilities": 0,
+  "TOK-MeshType": 3,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800003ccd",
+  "_V3-Offset": [0, 0, 0],
+  "_V3-Scale": [1, 0.502483, 1],
+  "_V3-VertexColor": [1, 1, 1],
+  "__B-DefinesCapabilities": false,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Mesh"
+}

@@ -1,0 +1,17 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-SerializedEmulatedPolicyInfo": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "5458d6fbebe95e02093f063500000348",
+  "__B-CustomPoliciesEnabled": false,
+  "__B-DefinesCapabilities": false,
+  "__B-PlayerEmulationEnabled": false,
+  "__B-PseudolocalizationEnabled": false,
+  "__I-TextElongationFactor": 0,
+  "__L-SourceAssetId": -1,
+  "__S-EmulatedCountryCode": "",
+  "__S-EmulatedGameLocale": "",
+  "__S-Name": "PlayerEmulatorService"
+}

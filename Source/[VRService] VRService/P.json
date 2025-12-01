@@ -1,0 +1,15 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "TOK-AutomaticScaling": 0,
+  "TOK-ControllerModels": 1,
+  "TOK-LaserPointer": 1,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "5458d6fbebe95e02093f063500000364",
+  "__B-AvatarGestures": false,
+  "__B-DefinesCapabilities": false,
+  "__B-FadeOutViewOnCollision": true,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "VRService"
+}

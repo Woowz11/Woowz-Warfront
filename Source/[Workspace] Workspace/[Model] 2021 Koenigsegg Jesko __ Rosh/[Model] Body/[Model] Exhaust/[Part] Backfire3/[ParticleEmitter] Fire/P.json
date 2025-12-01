@@ -1,0 +1,59 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "CON-Texture": "http://www.roblox.com/asset/?id=242102147",
+  "NUR-FlipbookFramerate": [1, 1],
+  "NUR-Lifetime": [0.13, 0.2],
+  "NUR-RotSpeed": [0, 0],
+  "NUR-Rotation": [0, 0],
+  "NUR-Speed": [10, 10],
+  "NUS-Size": [
+    [0, 0.726257, 0.32967],
+    [0.492881, 0, 0],
+    [1, 0, 0]
+  ],
+  "NUS-Squash": [
+    [0, 0, 0],
+    [1, 0, 0]
+  ],
+  "NUS-Transparency": [
+    [0, 0, 0],
+    [1, 0, 0]
+  ],
+  "SEC-Capabilities": 0,
+  "TOK-EmissionDirection": 1,
+  "TOK-FlipbookLayout": 0,
+  "TOK-FlipbookMode": 0,
+  "TOK-Orientation": 0,
+  "TOK-Shape": 0,
+  "TOK-ShapeInOut": 0,
+  "TOK-ShapeStyle": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800001093",
+  "_CS-Color": [
+    [0, 1, 0.333333, 0, 0],
+    [0.505824, 0, 0.333333, 1, 0],
+    [1, 1, 0.333333, 0, 0]
+  ],
+  "_V2-SpreadAngle": [20, 20],
+  "_V3-Acceleration": [0, 0, 0],
+  "__B-DefinesCapabilities": false,
+  "__B-Enabled": false,
+  "__B-FlipbookStartRandom": false,
+  "__B-LockedToPart": true,
+  "__B-WindAffectsDrag": false,
+  "__F-Brightness": 1.0,
+  "__F-Drag": 0.0,
+  "__F-LightEmission": 0.95,
+  "__F-LightInfluence": 0.0,
+  "__F-Rate": 5000.0,
+  "__F-ShapePartial": 1.0,
+  "__F-TimeScale": 1.0,
+  "__F-VelocityInheritance": 0.0,
+  "__F-ZOffset": 0.0,
+  "__I-FlipbookSizeX": 1,
+  "__I-FlipbookSizeY": 1,
+  "__L-SourceAssetId": -1,
+  "__S-FlipbookIncompatible": "Particle texture must be 1024 by 1024 to use flipbooks.",
+  "__S-Name": "Fire"
+}

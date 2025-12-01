@@ -1,0 +1,23 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "CON-MoonTextureId": "rbxasset://sky/moon.jpg",
+  "CON-SkyboxBk": "http://www.roblox.com/asset/?id=144933338",
+  "CON-SkyboxDn": "http://www.roblox.com/asset/?id=144931530",
+  "CON-SkyboxFt": "http://www.roblox.com/asset/?id=144933262",
+  "CON-SkyboxLf": "http://www.roblox.com/asset/?id=144933244",
+  "CON-SkyboxRt": "http://www.roblox.com/asset/?id=144933299",
+  "CON-SkyboxUp": "http://www.roblox.com/asset/?id=144931564",
+  "CON-SunTextureId": "rbxasset://sky/sun.jpg",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800001237",
+  "_V3-SkyboxOrientation": [0, 0, 0],
+  "__B-CelestialBodiesShown": true,
+  "__B-DefinesCapabilities": false,
+  "__F-MoonAngularSize": 11.0,
+  "__F-SunAngularSize": 5.0,
+  "__I-StarCount": 1500,
+  "__L-SourceAssetId": 10256505900,
+  "__S-Name": "Sky"
+}

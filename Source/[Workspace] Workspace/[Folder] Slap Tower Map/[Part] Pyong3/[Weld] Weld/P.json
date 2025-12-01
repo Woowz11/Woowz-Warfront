@@ -1,0 +1,25 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "REF-Part0": "RBXF42E1E11B5C24936853ED78EDBC4C7E5",
+  "REF-Part1": "RBX4FC9A96A18794CA1B0D5233A30E1E729",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800001806",
+  "_CF-C0": [
+    [0, -0.5, 0],
+    [1, 0, 0],
+    [0, 0, -1],
+    [0, 1, 0]
+  ],
+  "_CF-C1": [
+    [-0.5000405, 0.5, -4.500034],
+    [8.106232E-05, -1, 8.106232E-05],
+    [8.106232E-05, -8.106232E-05, -1],
+    [1, 8.106232E-05, 8.106232E-05]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__B-Enabled": true,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Weld"
+}

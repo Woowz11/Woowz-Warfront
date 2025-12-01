@@ -1,0 +1,17 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "REF-StudioDefaultStyleSheet": "null",
+  "REF-StudioInsertWidgetLayerCollectorAutoLinkStyleSheet": "null",
+  "SEC-Capabilities": 0,
+  "TOK-RtlTextSupport": 0,
+  "TOK-ScreenOrientation": 4,
+  "TOK-VirtualCursorMode": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "5458d6fbebe95e02093f063500000350",
+  "__B-DefinesCapabilities": false,
+  "__B-ResetPlayerGuiOnSpawn": true,
+  "__B-ShowDevelopmentGui": true,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "StarterGui"
+}

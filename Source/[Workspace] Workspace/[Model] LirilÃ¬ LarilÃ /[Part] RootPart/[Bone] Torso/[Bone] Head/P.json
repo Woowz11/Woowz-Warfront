@@ -1,0 +1,17 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800003420",
+  "_CF-CFrame": [
+    [5.464281E-13, 2.300237, 2.602347],
+    [1, 0, 0],
+    [0, 0.05998916, -0.9981991],
+    [0, 0.9981991, 0.05998916]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__B-Visible": false,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Head"
+}

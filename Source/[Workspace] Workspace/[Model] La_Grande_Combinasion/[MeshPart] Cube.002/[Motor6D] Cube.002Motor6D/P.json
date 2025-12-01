@@ -1,0 +1,27 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "REF-Part0": "RBX01DF52A5B3DB4B2C9ED8BB6852A4D19B",
+  "REF-Part1": "RBXCF757BC0F0984925B489739C2CFBFA9A",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800003120",
+  "_CF-C0": [
+    [-0.750104, 0.3335314, -0.5909446],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "_CF-C1": [
+    [0, 0, 0],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__B-Enabled": true,
+  "__F-DesiredAngle": 0.0,
+  "__F-MaxVelocity": 0.1,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Cube.002Motor6D"
+}

@@ -1,0 +1,29 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "REF-CameraSubject": "null",
+  "SEC-Capabilities": 0,
+  "TOK-CameraType": 0,
+  "TOK-FieldOfViewMode": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800003c64",
+  "_CF-CFrame": [
+    [-48.61747, 8.246961, -21.49809],
+    [-0.4257164, 0.1515228, -0.8920798],
+    [0, 0.9858797, 0.1674551],
+    [0.9048566, 0.07128838, -0.4197052]
+  ],
+  "_CF-Focus": [
+    [-46.83331, 7.91205, -20.65868],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__B-HeadLocked": true,
+  "__B-VRTiltAndRollEnabled": false,
+  "__F-FieldOfView": 40.0,
+  "__F-HeadScale": 1.0,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "ThumbnailCamera"
+}

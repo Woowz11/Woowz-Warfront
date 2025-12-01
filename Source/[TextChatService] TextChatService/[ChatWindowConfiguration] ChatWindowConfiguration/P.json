@@ -1,0 +1,27 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "FON-FontFace": {
+    "Family": "rbxasset://fonts/families/BuilderSans.json",
+    "Weight": 500,
+    "Style": "Normal",
+    "CachedFaceID": "rbxasset://fonts/BuilderSans-Medium.otf"
+  },
+  "SEC-Capabilities": 0,
+  "TOK-HorizontalAlignment": 1,
+  "TOK-VerticalAlignment": 1,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "5458d6fbebe95e02093f0635000003ae",
+  "_C3-BackgroundColor3": [0.09803922, 0.1058824, 0.1137255],
+  "_C3-TextColor3": [1, 1, 1],
+  "_C3-TextStrokeColor3": [0, 0, 0],
+  "__B-DefinesCapabilities": false,
+  "__B-Enabled": true,
+  "__D-BackgroundTransparency": 0.3,
+  "__D-TextStrokeTransparency": 0.5,
+  "__F-HeightScale": 1.0,
+  "__F-WidthScale": 1.0,
+  "__L-SourceAssetId": -1,
+  "__L-TextSize": 18,
+  "__S-Name": "ChatWindowConfiguration"
+}

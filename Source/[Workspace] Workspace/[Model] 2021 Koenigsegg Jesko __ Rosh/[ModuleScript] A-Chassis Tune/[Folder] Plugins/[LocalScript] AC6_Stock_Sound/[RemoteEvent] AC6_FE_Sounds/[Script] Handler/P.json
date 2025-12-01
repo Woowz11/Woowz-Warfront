@@ -1,0 +1,14 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "CON-LinkedSource": "",
+  "SEC-Capabilities": 0,
+  "TOK-RunContext": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800001177",
+  "__B-DefinesCapabilities": false,
+  "__B-Disabled": true,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Handler",
+  "__S-ScriptGuid": "{2c8e2318-e693-47cd-a484-ab4ab53aa510}"
+}

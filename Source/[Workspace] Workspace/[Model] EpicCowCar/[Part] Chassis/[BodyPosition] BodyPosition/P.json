@@ -1,0 +1,14 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800003c34",
+  "_V3-MaxForce": [0, 0, 0],
+  "_V3-Position": [0, 50, 0],
+  "__B-DefinesCapabilities": false,
+  "__F-D": 1250.0,
+  "__F-P": 10000.0,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "BodyPosition"
+}

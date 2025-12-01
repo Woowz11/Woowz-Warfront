@@ -1,0 +1,30 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "OCF-WorldPivotData": [
+    [-132.2782, 3.888853, -119.1844],
+    [-1, 0, 0],
+    [0, 1, 0],
+    [0, 0, -1]
+  ],
+  "REF-PrimaryPart": "null",
+  "SEC-Capabilities": 0,
+  "SHS-ModelMeshData": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "SHS-SlimHash": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "TOK-LevelOfDetail": 0,
+  "TOK-ModelStreamingMode": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800001078",
+  "_CF-ModelMeshCFrame": [
+    [0, 0, 0],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "_V3-ModelMeshSize": [0, 0, 0],
+  "__B-DefinesCapabilities": false,
+  "__B-NeedsPivotMigration": false,
+  "__F-ScaleFactor": 1.0,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Body"
+}

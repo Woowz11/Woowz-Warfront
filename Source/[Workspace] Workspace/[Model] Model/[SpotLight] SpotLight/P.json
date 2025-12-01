@@ -1,0 +1,17 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "TOK-Face": 3,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800000828",
+  "_C3-Color": [1, 0.9882354, 0.6],
+  "__B-DefinesCapabilities": false,
+  "__B-Enabled": true,
+  "__B-Shadows": false,
+  "__F-Angle": 90.0,
+  "__F-Brightness": 2.76,
+  "__F-Range": 16.0,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "SpotLight"
+}

@@ -1,0 +1,14 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "CON-LinkedSource": "",
+  "SEC-Capabilities": 0,
+  "TOK-RunContext": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f80000117b",
+  "__B-DefinesCapabilities": false,
+  "__B-Disabled": false,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "AC6_MSteer_Camera",
+  "__S-ScriptGuid": "{ceb5fb59-d821-40ee-b332-fbeee414c505}"
+}

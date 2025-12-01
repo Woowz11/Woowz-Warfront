@@ -1,0 +1,17 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f80000313e",
+  "_CF-CFrame": [
+    [1.027445, 4.610849, -0.2214324],
+    [1, 0, 0],
+    [0, -0.6529775, 0.7573773],
+    [0, -0.7573773, -0.6529775]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__B-Visible": false,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Tromba.005"
+}

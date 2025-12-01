@@ -1,0 +1,30 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "OCF-WorldPivotData": [
+    [-135.4926, 3.100518, -114.3164],
+    [-0.9998794, -0.01019011, 0.01172288],
+    [0, 0.754724, 0.6560425],
+    [-0.01553267, 0.6559634, -0.7546329]
+  ],
+  "REF-PrimaryPart": "null",
+  "SEC-Capabilities": 0,
+  "SHS-ModelMeshData": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "SHS-SlimHash": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "TOK-LevelOfDetail": 0,
+  "TOK-ModelStreamingMode": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800001107",
+  "_CF-ModelMeshCFrame": [
+    [0, 0, 0],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "_V3-ModelMeshSize": [0, 0, 0],
+  "__B-DefinesCapabilities": false,
+  "__B-NeedsPivotMigration": false,
+  "__F-ScaleFactor": 1.0,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "WheelFixed"
+}

@@ -1,0 +1,15 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "5458d6fbebe95e02093f0635000003ad",
+  "__B-DefinesCapabilities": false,
+  "__B-Enabled": false,
+  "__F-FarIntensity": 0.1,
+  "__F-FocusDistance": 0.05,
+  "__F-InFocusRadius": 30.0,
+  "__F-NearIntensity": 0.75,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "DepthOfField"
+}

@@ -1,0 +1,20 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "CON-ColorMap": "https://www.roblox.com/library/101937619615601",
+  "CON-EmissiveMaskContent": "",
+  "CON-MetalnessMap": "",
+  "CON-NormalMap": "",
+  "CON-RoughnessMap": "",
+  "CON-TexturePack": "https://www.roblox.com/library/127664671938442",
+  "SEC-Capabilities": 0,
+  "TOK-AlphaMode": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f80000305c",
+  "_C3-Color": [1, 1, 1],
+  "_C3-EmissiveTint": [1, 1, 1],
+  "__B-DefinesCapabilities": false,
+  "__F-EmissiveStrength": 1.0,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "SurfaceAppearance"
+}

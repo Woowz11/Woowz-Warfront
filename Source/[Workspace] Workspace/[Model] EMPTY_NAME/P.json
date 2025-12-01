@@ -1,0 +1,30 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "OCF-WorldPivotData": [
+    [-136.1276, 4.035687, -145.6329],
+    [0, 0, 1],
+    [0, 1, 0],
+    [-1, 0, 0]
+  ],
+  "REF-PrimaryPart": "RBX07C4460C22E14B6591550FB5F7B8C47B",
+  "SEC-Capabilities": 0,
+  "SHS-ModelMeshData": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "SHS-SlimHash": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "TOK-LevelOfDetail": 0,
+  "TOK-ModelStreamingMode": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f80000123a",
+  "_CF-ModelMeshCFrame": [
+    [-135.0136, 2.035687, -145.09],
+    [1, 0, -4.371139E-08],
+    [0, 1, 0],
+    [4.371136E-08, 0, 0.9999992]
+  ],
+  "_V3-ModelMeshSize": [0, 0, 0],
+  "__B-DefinesCapabilities": false,
+  "__B-NeedsPivotMigration": false,
+  "__F-ScaleFactor": 1.0,
+  "__L-SourceAssetId": 74190065140964,
+  "__S-Name": ""
+}

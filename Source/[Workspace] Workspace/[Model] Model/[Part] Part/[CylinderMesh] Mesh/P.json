@@ -1,0 +1,16 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800000e4b",
+  "_V3-Offset": [0, 0, 0],
+  "_V3-Scale": [1, 1, 1],
+  "_V3-VertexColor": [1, 1, 1],
+  "__B-DefinesCapabilities": false,
+  "__F-Bevel": 0.0,
+  "__F-Bevel Roundness": 0.0,
+  "__F-Bulge": 0.0,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Mesh"
+}

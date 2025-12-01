@@ -1,0 +1,17 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "TOK-AccessoryType": 7,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800001300",
+  "_CF-AttachmentPoint": [
+    [0.02390289, -0.390183, 0.2354431],
+    [-1, -1.192094E-07, 4.768353E-07],
+    [-1.192093E-07, 1, 1.192088E-07],
+    [-4.768353E-07, 1.192087E-07, -1]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Accessory (defaultAccessory)"
+}

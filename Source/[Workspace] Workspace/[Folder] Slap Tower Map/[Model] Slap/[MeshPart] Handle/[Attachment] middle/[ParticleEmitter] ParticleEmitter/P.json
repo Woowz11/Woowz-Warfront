@@ -1,0 +1,60 @@
+{
+  "BIS-AttributesSerialize": "0000000100000000000000000000000000001001000000000000000000000000010001010110110101101001011101000100010001100101011011000110000101111001000001100000000000000000000000000000000000000000000000000000000000000000",
+  "BIS-Tags": "",
+  "CON-Texture": "https://www.roblox.com/library/1084987256",
+  "NUR-FlipbookFramerate": [1, 1],
+  "NUR-Lifetime": [1.6, 1.6],
+  "NUR-RotSpeed": [-100, 100],
+  "NUR-Rotation": [-360, 360],
+  "NUR-Speed": [0.001, 0.001],
+  "NUS-Size": [
+    [0, 4, 0],
+    [0.5, 3.9, 0],
+    [1, 4, 0]
+  ],
+  "NUS-Squash": [
+    [0, 0, 0],
+    [1, 0, 0]
+  ],
+  "NUS-Transparency": [
+    [0, 1, 0],
+    [0.2, 0.5, 0],
+    [0.8, 0.5, 0],
+    [1, 1, 0]
+  ],
+  "SEC-Capabilities": 0,
+  "TOK-EmissionDirection": 1,
+  "TOK-FlipbookLayout": 0,
+  "TOK-FlipbookMode": 0,
+  "TOK-Orientation": 0,
+  "TOK-Shape": 0,
+  "TOK-ShapeInOut": 0,
+  "TOK-ShapeStyle": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800001b1e",
+  "_CS-Color": [
+    [0, 0.996078, 1, 0.686275, 0],
+    [1, 0.996078, 1, 0.686275, 0]
+  ],
+  "_V2-SpreadAngle": [0, 0],
+  "_V3-Acceleration": [0, 0, 0],
+  "__B-DefinesCapabilities": false,
+  "__B-Enabled": true,
+  "__B-FlipbookStartRandom": false,
+  "__B-LockedToPart": true,
+  "__B-WindAffectsDrag": false,
+  "__F-Brightness": 1.0,
+  "__F-Drag": 0.0,
+  "__F-LightEmission": 1.0,
+  "__F-LightInfluence": 1.0,
+  "__F-Rate": 0.75,
+  "__F-ShapePartial": 1.0,
+  "__F-TimeScale": 1.0,
+  "__F-VelocityInheritance": 0.0,
+  "__F-ZOffset": 0.0,
+  "__I-FlipbookSizeX": 1,
+  "__I-FlipbookSizeY": 1,
+  "__L-SourceAssetId": -1,
+  "__S-FlipbookIncompatible": "Particle texture must be 1024 by 1024 to use flipbooks.",
+  "__S-Name": "ParticleEmitter"
+}

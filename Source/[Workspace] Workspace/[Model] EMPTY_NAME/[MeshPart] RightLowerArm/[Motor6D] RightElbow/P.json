@@ -1,0 +1,27 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "REF-Part0": "RBX9979E1A89370467C9889FD3D619637CC",
+  "REF-Part1": "RBXABBE4CC27DDB46F8A8D9D5ACB52F5927",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800001243",
+  "_CF-C0": [
+    [0.1062288, -0.2393053, -0.07463896],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "_CF-C1": [
+    [-0.1397027, 0.2952097, 0.0008615255],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__B-Enabled": true,
+  "__F-DesiredAngle": 0.0,
+  "__F-MaxVelocity": 0.0,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "RightElbow"
+}

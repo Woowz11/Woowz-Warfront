@@ -1,0 +1,16 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "CON-MeshId": "https://www.roblox.com/library/5355486008",
+  "CON-TextureId": "https://www.roblox.com/library/6202110621",
+  "SEC-Capabilities": 0,
+  "TOK-MeshType": 5,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800003c8b",
+  "_V3-Offset": [0, 0, 0],
+  "_V3-Scale": [1, 1, 1],
+  "_V3-VertexColor": [1, 1, 1],
+  "__B-DefinesCapabilities": false,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "SpecialMesh"
+}

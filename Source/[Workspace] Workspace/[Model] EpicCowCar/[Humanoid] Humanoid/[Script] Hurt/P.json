@@ -1,0 +1,14 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "CON-LinkedSource": "",
+  "SEC-Capabilities": 0,
+  "TOK-RunContext": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800003c63",
+  "__B-DefinesCapabilities": false,
+  "__B-Disabled": false,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Hurt",
+  "__S-ScriptGuid": "{900CEC38-8A41-4C91-87F0-A613F078D603}"
+}

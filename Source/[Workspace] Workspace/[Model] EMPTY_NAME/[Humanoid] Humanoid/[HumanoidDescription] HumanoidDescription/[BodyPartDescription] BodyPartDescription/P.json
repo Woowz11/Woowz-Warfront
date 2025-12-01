@@ -1,0 +1,15 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "REF-Instance": "null",
+  "SEC-Capabilities": 0,
+  "TOK-BodyPart": 5,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f8000012f3",
+  "_C3-Color": [1, 1, 0.3098039],
+  "__B-DefinesCapabilities": false,
+  "__L-AssetId": 86500078,
+  "__L-SourceAssetId": -1,
+  "__S-HeadShape": "",
+  "__S-Name": "BodyPartDescription"
+}

@@ -1,0 +1,17 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f80000130a",
+  "_CF-CFrame": [
+    [-0.1609828, -0.08806133, 0.02830857],
+    [-0.947706, -0.3174676, -0.0326764],
+    [-0.3174676, 0.9272878, 0.1983727],
+    [-0.03267648, 0.1983727, -0.9795819]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__B-Visible": false,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "FaceFrontAttachment"
+}

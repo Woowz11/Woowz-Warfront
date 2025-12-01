@@ -1,0 +1,16 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "5458d6fbebe95e02093f0635000003ab",
+  "_C3-Color": [0.7803922, 0.7803922, 0.7803922],
+  "_C3-Decay": [0.4156863, 0.4392157, 0.4901961],
+  "__B-DefinesCapabilities": false,
+  "__F-Density": 0.3,
+  "__F-Glare": 0.0,
+  "__F-Haze": 0.0,
+  "__F-Offset": 0.25,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Atmosphere"
+}

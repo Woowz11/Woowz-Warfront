@@ -1,0 +1,17 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800003062",
+  "_CF-CFrame": [
+    [0.02830505, -0.5947623, -1.665662],
+    [1, 0, 0],
+    [0, 0.08713138, 0.9961969],
+    [0, -0.9961969, 0.08713138]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__B-Visible": false,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "HatAttachment"
+}

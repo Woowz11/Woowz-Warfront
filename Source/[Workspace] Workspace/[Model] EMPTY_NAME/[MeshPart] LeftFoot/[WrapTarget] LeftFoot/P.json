@@ -1,0 +1,28 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "CON-CageMeshId": "https://assetdelivery.roblox.com/v1/asset/?id=9543557171",
+  "CON-HSRAssetId": "https://www.roblox.com//asset/?id=138535250859796",
+  "CON-TemporaryCageMeshId": "",
+  "SEC-Capabilities": 0,
+  "SHS-HSRData": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "SHS-HSRMeshIdData": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800001284",
+  "_CF-CageOrigin": [
+    [-0.000122577, -0.17242, -0.02005023],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "_CF-ImportOrigin": [
+    [0.4201947, 1.760416, 0.2044751],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__F-Stiffness": 1.0,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "LeftFoot"
+}

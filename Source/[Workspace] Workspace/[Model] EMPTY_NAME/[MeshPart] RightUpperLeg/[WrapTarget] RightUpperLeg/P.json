@@ -1,0 +1,28 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "CON-CageMeshId": "https://assetdelivery.roblox.com/v1/asset/?id=9543557251",
+  "CON-HSRAssetId": "https://www.roblox.com//asset/?id=140244942456383",
+  "CON-TemporaryCageMeshId": "",
+  "SEC-Capabilities": 0,
+  "SHS-HSRData": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "SHS-HSRMeshIdData": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f80000128d",
+  "_CF-CageOrigin": [
+    [0.04959333, 0.007455468, 0.007733583],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "_CF-ImportOrigin": [
+    [-0.4399751, 0.4281868, -0.0179874],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__F-Stiffness": 1.0,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "RightUpperLeg"
+}

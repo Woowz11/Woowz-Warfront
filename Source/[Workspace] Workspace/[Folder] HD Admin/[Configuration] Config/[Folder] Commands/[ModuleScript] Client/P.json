@@ -1,0 +1,13 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "CON-LinkedSource": "",
+  "PRS-Source": "-- << RETRIEVE FRAMEWORK >>\nlocal main = _G.HDAdminMain\n\n\n\n-- << CLIENT COMMANDS >>\nlocal module = {\n\t\n\t----------------------------------------------------------------------\n\t[\"example2\"] = {\n\t\tFunction = function(speaker, args)\n\t\t\tprint(\"HELLO (Client)\")\n\t\tend;\n\t\tUnFunction = function(speaker, args)\n\t\t\tprint(\"GOODBYE (Client)\")\n\t\tend;\n\t\t};\n\t\n\t\n\t\n\t\n\t----------------------------------------------------------------------\n\t\n};\n\n\n\n-- << SETUP >>\nfor commandName, command in pairs(module) do\n\tcommand.Name = commandName\nend\n\n\n\nreturn module",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800001208",
+  "__B-DefinesCapabilities": false,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Client",
+  "__S-ScriptGuid": "{379E190E-C66B-4153-A805-34A784D98676}"
+}

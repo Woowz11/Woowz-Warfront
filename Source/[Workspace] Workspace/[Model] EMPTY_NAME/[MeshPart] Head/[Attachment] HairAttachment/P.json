@@ -1,0 +1,17 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800001316",
+  "_CF-CFrame": [
+    [8.658514E-09, 0.5999999, -0.0002722442],
+    [1, 7.871376E-09, 3.029981E-15],
+    [-7.871376E-09, 1, -4.144426E-16],
+    [-3.029981E-15, 4.144426E-16, 1]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__B-Visible": false,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "HairAttachment"
+}

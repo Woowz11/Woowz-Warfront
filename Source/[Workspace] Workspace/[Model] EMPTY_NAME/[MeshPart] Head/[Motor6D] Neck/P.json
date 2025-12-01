@@ -1,0 +1,27 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "REF-Part0": "RBX55EB507421EE431AA9F37549AC6A45E8",
+  "REF-Part1": "RBX5E02B4B4C0024095B0C711651455E49A",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f80000131a",
+  "_CF-C0": [
+    [2.449293E-16, 0.9496214, 0.01924789],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "_CF-C1": [
+    [0, -0.5000001, -0.0002722442],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__B-Enabled": true,
+  "__F-DesiredAngle": 0.0,
+  "__F-MaxVelocity": 0.0,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Neck"
+}

@@ -1,0 +1,25 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "REF-Part0": "null",
+  "REF-Part1": "null",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800000e18",
+  "_CF-C0": [
+    [-0.09999999, 1.3, 0.09999999],
+    [-1, 0, 0],
+    [0, 0, 1],
+    [0, 1, 0]
+  ],
+  "_CF-C1": [
+    [-0.2890281, 0.2000189, -2.518457],
+    [-0.1736068, 0.9848151, 4.837051E-05],
+    [2.771684E-05, 5.400236E-05, -1],
+    [-0.984815, -0.1736068, -3.667114E-05]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__B-Enabled": true,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Part-to-Part Strong Joint"
+}

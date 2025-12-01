@@ -1,0 +1,17 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f800003073",
+  "_CF-CFrame": [
+    [-9.536743E-07, -5.960464E-07, -1.192093E-07],
+    [0.7993957, -0.327622, -0.5036174],
+    [-0.04224266, -0.8668125, 0.4968418],
+    [-0.5993181, -0.375899, -0.7067658]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__B-Visible": false,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Leg.L.002"
+}

@@ -1,0 +1,14 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "CON-LinkedSource": "",
+  "SEC-Capabilities": 0,
+  "TOK-RunContext": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f8000011aa",
+  "__B-DefinesCapabilities": false,
+  "__B-Disabled": false,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "Gauges_AC6",
+  "__S-ScriptGuid": "{7ff811dd-e5e0-4e3c-9d05-883e9a2ea30e}"
+}

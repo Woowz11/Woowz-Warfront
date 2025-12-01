@@ -1,0 +1,27 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "REF-Part0": "RBX1435DCF45EBF4CB8AAA5BE56D47CAAC7",
+  "REF-Part1": "RBXDBC5B342C5684997976B02E56A061369",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f8000012a0",
+  "_CF-C0": [
+    [0.07992953, -0.2849346, -0.01021966],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "_CF-C1": [
+    [0.07992885, 0.06117785, 0.1845113],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__B-Enabled": true,
+  "__F-DesiredAngle": 0.0,
+  "__F-MaxVelocity": 0.0,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "RightAnkle"
+}

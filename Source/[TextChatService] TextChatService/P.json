@@ -1,0 +1,17 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "TOK-ChatVersion": 1,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "5458d6fbebe95e02093f063500000345",
+  "__B-ChatTranslationFTUXShown": true,
+  "__B-ChatTranslationToggleEnabled": false,
+  "__B-CreateDefaultCommands": true,
+  "__B-CreateDefaultTextChannels": true,
+  "__B-DefinesCapabilities": false,
+  "__B-HasSeenDeprecationDialog": false,
+  "__B-IsLegacyChatDisabled": true,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "TextChatService"
+}

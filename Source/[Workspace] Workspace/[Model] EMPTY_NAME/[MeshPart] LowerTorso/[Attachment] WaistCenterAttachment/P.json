@@ -1,0 +1,17 @@
+{
+  "BIS-AttributesSerialize": "",
+  "BIS-Tags": "",
+  "SEC-Capabilities": 0,
+  "UID-HistoryId": "00000000000000000000000000000000",
+  "UID-UniqueId": "796a5f119a8c169f093f28f8000012be",
+  "_CF-CFrame": [
+    [-3.027916E-07, -0.3281736, -0.02012849],
+    [1, 1.224647E-16, -1.224647E-16],
+    [-1.224647E-16, 1, -1.224647E-16],
+    [1.224647E-16, 1.224647E-16, 1]
+  ],
+  "__B-DefinesCapabilities": false,
+  "__B-Visible": false,
+  "__L-SourceAssetId": -1,
+  "__S-Name": "WaistCenterAttachment"
+}
