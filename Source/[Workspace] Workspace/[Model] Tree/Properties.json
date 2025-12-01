@@ -2,7 +2,7 @@
   "[BinaryString] AttributesSerialize": "",
   "[BinaryString] Tags": "",
   "[CoordinateFrame] ModelMeshCFrame": [-17.12242, 0.8800011, -145.8662, 1, 0, 0, 0, 1, 0, 0, 0, 1],
-  "[OptionalCoordinateFrame] WorldPivotData": "-17.092651419.1737213-70.3817139100010001",
+  "[OptionalCoordinateFrame] WorldPivotData": [-17.09265, 19.17372, -70.38171, 1, 0, 0, 0, 1, 0, 0, 0, 1],
   "[Ref] PrimaryPart": "null",
   "[SecurityCapabilities] Capabilities": 0,
   "[SharedString] ModelMeshData": "yuZpQdnvvUBOTYh1jqZ2cA==",

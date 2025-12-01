@@ -2,7 +2,7 @@
   "[BinaryString] AttributesSerialize": "00000001000000000000000000000000000001010000000000000000000000000101001101110000011001010110010101100100000001100000000000000000000000000000000000000000000000000100100101000000",
   "[BinaryString] Tags": "",
   "[CoordinateFrame] ModelMeshCFrame": [-1.311615, -1.000017, -38.71613, 1, 0, 0, 0, 1, 0, 0, 0, 1],
-  "[OptionalCoordinateFrame] WorldPivotData": "-2.238586436.04808569-39.259033200-1010100",
+  "[OptionalCoordinateFrame] WorldPivotData": [-2.238586, 6.048086, -39.25903, 0, 0, -1, 0, 1, 0, 1, 0, 0],
   "[Ref] PrimaryPart": "[Workspace] Workspace/[Model] Ball/[Model] Exterior/[Part] CollisionBall",
   "[SecurityCapabilities] Capabilities": 0,
   "[SharedString] ModelMeshData": "yuZpQdnvvUBOTYh1jqZ2cA==",

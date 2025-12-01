@@ -2,7 +2,7 @@
   "[BinaryString] AttributesSerialize": "",
   "[BinaryString] Tags": "",
   "[CoordinateFrame] ModelMeshCFrame": [-30.18918, -1.907349E-06, -117.4244, 1, 0, 0, 0, 1, 0, 0, 0, 1],
-  "[OptionalCoordinateFrame] WorldPivotData": "-14.09930423-36.2958984100010001",
+  "[OptionalCoordinateFrame] WorldPivotData": [-14.0993, 3, -36.2959, 1, 0, 0, 0, 1, 0, 0, 0, 1],
   "[Ref] PrimaryPart": "[Workspace] Workspace/[Model] Noob/[Part] HumanoidRootPart",
   "[SecurityCapabilities] Capabilities": 0,
   "[SharedString] ModelMeshData": "yuZpQdnvvUBOTYh1jqZ2cA==",

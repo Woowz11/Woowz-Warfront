@@ -12466,14 +12466,14 @@ end
 			</Properties>
 			<Item class="UIGradient" referent="RBXC908BF3AA6E44BC08AF1C6C6E74100C1">
 				<Properties>
-					<ColorSequence name="Color">0 1 1 1 0 1 1 1 1 0 </ColorSequence>
+					<ColorSequence name="Color">0 1 1 1 0 0.416955 0 1 0 0 1 1 0 0 0 </ColorSequence>
 					<bool name="Enabled">false</bool>
 					<Vector2 name="Offset">
 						<X>0</X>
 						<Y>0</Y>
 					</Vector2>
 					<float name="Rotation">0</float>
-					<NumberSequence name="Transparency">0 0 0 1 0 0 </NumberSequence>
+					<NumberSequence name="Transparency">0 0 0 0.503741 0.11875 0 0.514963 0.25 0 0.569825 0.1 0 0.593516 0.38125 0 0.65212 0.15 0 0.699501 0.34375 0 1 0 0 </NumberSequence>
 					<BinaryString name="AttributesSerialize"></BinaryString>
 					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
 					<bool name="DefinesCapabilities">false</bool>

@@ -2,7 +2,7 @@
   "[BinaryString] AttributesSerialize": "",
   "[BinaryString] Tags": "",
   "[CoordinateFrame] ModelMeshCFrame": [0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
-  "[OptionalCoordinateFrame] WorldPivotData": "-2.238586434.5480094-39.259025600-1010100",
+  "[OptionalCoordinateFrame] WorldPivotData": [-2.238586, 4.548009, -39.25903, 0, 0, -1, 0, 1, 0, 1, 0, 0],
   "[Ref] PrimaryPart": "[Workspace] Workspace/[Model] Ball/[Model] Interior/[Part] InteriorPrimary",
   "[SecurityCapabilities] Capabilities": 0,
   "[SharedString] ModelMeshData": "yuZpQdnvvUBOTYh1jqZ2cA==",
