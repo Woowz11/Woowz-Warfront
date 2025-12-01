@@ -1,27 +1,27 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "REF-Part0": "RBX68C38E6529E74080B463F49619814FF1",
-  "REF-Part1": "RBXB7DB47CB18C54A929EFD35703ABB4694",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f80000127c",
-  "_CF-C0": [
+  "  B-DefinesCapabilities": false,
+  "  B-Enabled"            : true,
+  "  F-DesiredAngle"       : 0.0,
+  "  F-MaxVelocity"        : 0.0,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "LeftKnee",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " CF-C0"                 : [
     [-0.109618, -0.5228488, -0.01027933],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "_CF-C1": [
+  " CF-C1"                 : [
     [-0.0799295, 0.2833955, -0.01027975],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "__B-DefinesCapabilities": false,
-  "__B-Enabled": true,
-  "__F-DesiredAngle": 0.0,
-  "__F-MaxVelocity": 0.0,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "LeftKnee"
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f80000127c",
+  "REF-Part0"              : "RBX68C38E6529E74080B463F49619814FF1",
+  "REF-Part1"              : "RBXB7DB47CB18C54A929EFD35703ABB4694",
+  "SEC-Capabilities"       : 0
 }

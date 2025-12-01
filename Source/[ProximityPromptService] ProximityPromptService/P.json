@@ -1,13 +1,13 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "5458d6fbebe95e02093f063500000399",
-  "__B-DefinesCapabilities": false,
-  "__B-Enabled": true,
-  "__I-MaxIndicatorsVisible": 16,
-  "__I-MaxPromptsVisible": 16,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "ProximityPromptService"
+  "  B-DefinesCapabilities" : false,
+  "  B-Enabled"             : true,
+  "  I-MaxIndicatorsVisible": 16,
+  "  I-MaxPromptsVisible"   : 16,
+  "  L-SourceAssetId"       : -1,
+  "  S-Name"                : "ProximityPromptService",
+  " BS-AttributesSerialize" : "",
+  " BS-Tags"                : "",
+  " ID-HistoryId"           : "00000000000000000000000000000000",
+  " ID-UniqueId"            : "5458d6fbebe95e02093f063500000399",
+  "SEC-Capabilities"        : 0
 }

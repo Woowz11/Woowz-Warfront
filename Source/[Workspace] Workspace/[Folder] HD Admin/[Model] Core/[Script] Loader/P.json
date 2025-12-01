@@ -1,14 +1,14 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "CON-LinkedSource": "",
-  "SEC-Capabilities": 0,
-  "TOK-RunContext": 1,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f80000120a",
-  "__B-DefinesCapabilities": false,
-  "__B-Disabled": false,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "Loader",
-  "__S-ScriptGuid": "{5BB4A2CD-54A0-4401-9DA5-FC681A076EF4}"
+  "  B-DefinesCapabilities": false,
+  "  B-Disabled"           : false,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "Loader",
+  "  S-ScriptGuid"         : "{5BB4A2CD-54A0-4401-9DA5-FC681A076EF4}",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f80000120a",
+  "CON-LinkedSource"       : "",
+  "SEC-Capabilities"       : 0,
+  "TOK-RunContext"         : 1
 }

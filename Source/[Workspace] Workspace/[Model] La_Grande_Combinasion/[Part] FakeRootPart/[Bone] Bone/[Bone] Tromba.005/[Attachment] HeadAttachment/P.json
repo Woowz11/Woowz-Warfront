@@ -1,17 +1,17 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f800003144",
-  "_CF-CFrame": [
+  "  B-DefinesCapabilities": false,
+  "  B-Visible"            : false,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "HeadAttachment",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " CF-CFrame"             : [
     [0, 0, 0],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "__B-DefinesCapabilities": false,
-  "__B-Visible": false,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "HeadAttachment"
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f800003144",
+  "SEC-Capabilities"       : 0
 }

@@ -1,25 +1,25 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "REF-Part0": "RBXCDE8C1498B4045DFB8EF03688D46302E",
-  "REF-Part1": "RBX7191C934A8B344639EAFD6468707E6CD",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f80000090e",
-  "_CF-C0": [
+  "  B-DefinesCapabilities": false,
+  "  B-Enabled"            : true,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "Weld",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " CF-C0"                 : [
     [0.161735, 0, 0],
     [0, 0, 1],
     [0, -1, 0],
     [1, 0, 0]
   ],
-  "_CF-C1": [
+  " CF-C1"                 : [
     [0.3415688, -1.399354, -0.1740565],
     [-1, 0, 0],
     [0, -1, 0],
     [0, 0, 1]
   ],
-  "__B-DefinesCapabilities": false,
-  "__B-Enabled": true,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "Weld"
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f80000090e",
+  "REF-Part0"              : "RBXCDE8C1498B4045DFB8EF03688D46302E",
+  "REF-Part1"              : "RBX7191C934A8B344639EAFD6468707E6CD",
+  "SEC-Capabilities"       : 0
 }

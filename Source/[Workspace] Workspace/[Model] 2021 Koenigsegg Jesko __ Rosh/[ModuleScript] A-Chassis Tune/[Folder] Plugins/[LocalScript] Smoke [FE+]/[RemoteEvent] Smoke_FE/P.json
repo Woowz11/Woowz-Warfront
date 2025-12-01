@@ -1,10 +1,10 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f8000011af",
-  "__B-DefinesCapabilities": false,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "Smoke_FE"
+  "  B-DefinesCapabilities": false,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "Smoke_FE",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f8000011af",
+  "SEC-Capabilities"       : 0
 }

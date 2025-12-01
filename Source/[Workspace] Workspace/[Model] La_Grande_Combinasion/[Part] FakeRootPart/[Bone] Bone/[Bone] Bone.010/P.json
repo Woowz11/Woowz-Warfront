@@ -1,17 +1,17 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f80000314f",
-  "_CF-CFrame": [
+  "  B-DefinesCapabilities": false,
+  "  B-Visible"            : false,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "Bone.010",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " CF-CFrame"             : [
     [-1.243026, -0.2084155, -0.9736821],
     [-0.005631446, -0.2203843, -0.9753969],
     [0.9459304, -0.3175256, 0.06628142],
     [-0.3243208, -0.9222843, 0.2102563]
   ],
-  "__B-DefinesCapabilities": false,
-  "__B-Visible": false,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "Bone.010"
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f80000314f",
+  "SEC-Capabilities"       : 0
 }

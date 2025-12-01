@@ -1,15 +1,15 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "5458d6fbebe95e02093f0635000003ad",
-  "__B-DefinesCapabilities": false,
-  "__B-Enabled": false,
-  "__F-FarIntensity": 0.1,
-  "__F-FocusDistance": 0.05,
-  "__F-InFocusRadius": 30.0,
-  "__F-NearIntensity": 0.75,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "DepthOfField"
+  "  B-DefinesCapabilities": false,
+  "  B-Enabled"            : false,
+  "  F-FarIntensity"       : 0.1,
+  "  F-FocusDistance"      : 0.05,
+  "  F-InFocusRadius"      : 30.0,
+  "  F-NearIntensity"      : 0.75,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "DepthOfField",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "5458d6fbebe95e02093f0635000003ad",
+  "SEC-Capabilities"       : 0
 }

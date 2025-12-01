@@ -1,10 +1,10 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "5458d6fbebe95e02093f06350000037a",
-  "__B-DefinesCapabilities": false,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "ReplicatedStorage"
+  "  B-DefinesCapabilities": false,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "ReplicatedStorage",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "5458d6fbebe95e02093f06350000037a",
+  "SEC-Capabilities"       : 0
 }

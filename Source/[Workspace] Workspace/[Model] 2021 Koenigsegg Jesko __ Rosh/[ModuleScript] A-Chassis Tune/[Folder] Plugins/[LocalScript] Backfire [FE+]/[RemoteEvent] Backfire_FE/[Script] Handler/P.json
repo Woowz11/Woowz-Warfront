@@ -1,14 +1,14 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "CON-LinkedSource": "",
-  "SEC-Capabilities": 0,
-  "TOK-RunContext": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f8000011ad",
-  "__B-DefinesCapabilities": false,
-  "__B-Disabled": true,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "Handler",
-  "__S-ScriptGuid": "{74004ea1-d69c-47b8-aee3-00e941f6dc6c}"
+  "  B-DefinesCapabilities": false,
+  "  B-Disabled"           : true,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "Handler",
+  "  S-ScriptGuid"         : "{74004ea1-d69c-47b8-aee3-00e941f6dc6c}",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f8000011ad",
+  "CON-LinkedSource"       : "",
+  "SEC-Capabilities"       : 0,
+  "TOK-RunContext"         : 0
 }

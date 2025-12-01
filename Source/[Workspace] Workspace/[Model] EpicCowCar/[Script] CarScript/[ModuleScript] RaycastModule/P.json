@@ -1,13 +1,13 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "CON-LinkedSource": "",
-  "PRS-Source": "local module = {}\n\nfunction module.new(startPosition, startDirection)\n\tlocal maxDistance = startDirection.magnitude\n\tlocal direction = startDirection.unit\n\tlocal lastPosition = startPosition\n\tlocal distance = 0\n\tlocal ignore = {}\n\t\n\tlocal hit, position, normal\n\t\n\trepeat\n\t\tlocal ray = Ray.new(lastPosition, direction * (maxDistance - distance))\n\t\thit, position, normal = game.Workspace:FindPartOnRayWithIgnoreList(ray, ignore, false, true)\n\t\tif hit then\n\t\t\tif not hit.CanCollide then\n\t\t\t\ttable.insert(ignore, hit)\n\t\t\tend\n\t\tend\n\t\tdistance = (startPosition - position).magnitude\n\t\tlastPosition = position\n\tuntil distance >= maxDistance - 0.1 or (hit and hit.CanCollide)\n\treturn hit, position, normal\nend\n\nreturn module\n",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f800003c4a",
-  "__B-DefinesCapabilities": false,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "RaycastModule",
-  "__S-ScriptGuid": "{426198F6-DE11-4654-8DE5-68811F67ABCE}"
+  "  B-DefinesCapabilities": false,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "RaycastModule",
+  "  S-ScriptGuid"         : "{426198F6-DE11-4654-8DE5-68811F67ABCE}",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f800003c4a",
+  " PS-Source"             : "local module = {}\n\nfunction module.new(startPosition, startDirection)\n\tlocal maxDistance = startDirection.magnitude\n\tlocal direction = startDirection.unit\n\tlocal lastPosition = startPosition\n\tlocal distance = 0\n\tlocal ignore = {}\n\t\n\tlocal hit, position, normal\n\t\n\trepeat\n\t\tlocal ray = Ray.new(lastPosition, direction * (maxDistance - distance))\n\t\thit, position, normal = game.Workspace:FindPartOnRayWithIgnoreList(ray, ignore, false, true)\n\t\tif hit then\n\t\t\tif not hit.CanCollide then\n\t\t\t\ttable.insert(ignore, hit)\n\t\t\tend\n\t\tend\n\t\tdistance = (startPosition - position).magnitude\n\t\tlastPosition = position\n\tuntil distance >= maxDistance - 0.1 or (hit and hit.CanCollide)\n\treturn hit, position, normal\nend\n\nreturn module\n",
+  "CON-LinkedSource"       : "",
+  "SEC-Capabilities"       : 0
 }

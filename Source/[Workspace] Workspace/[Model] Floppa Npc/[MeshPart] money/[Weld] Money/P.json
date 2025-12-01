@@ -1,25 +1,25 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "REF-Part0": "RBXB8F79920689747AC911AB82FE51A26EE",
-  "REF-Part1": "RBX969DD87060084F60B7B75E4C109E4F00",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f800003ca3",
-  "_CF-C0": [
+  "  B-DefinesCapabilities": false,
+  "  B-Enabled"            : true,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "Money",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " CF-C0"                 : [
     [0, 0, 0],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "_CF-C1": [
+  " CF-C1"                 : [
     [0, 0, 0],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "__B-DefinesCapabilities": false,
-  "__B-Enabled": true,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "Money"
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f800003ca3",
+  "REF-Part0"              : "RBXB8F79920689747AC911AB82FE51A26EE",
+  "REF-Part1"              : "RBX969DD87060084F60B7B75E4C109E4F00",
+  "SEC-Capabilities"       : 0
 }

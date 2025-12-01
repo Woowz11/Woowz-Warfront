@@ -1,17 +1,17 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f800003072",
-  "_CF-CFrame": [
+  "  B-DefinesCapabilities": false,
+  "  B-Visible"            : false,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "Leg.L.004",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " CF-CFrame"             : [
     [3.380249, -0.7373661, 0.8765463],
     [0.7538065, 1.92495E-05, -0.6570965],
     [0.6570965, -5.138164E-05, 0.7538065],
     [-1.92523E-05, -1, -5.13806E-05]
   ],
-  "__B-DefinesCapabilities": false,
-  "__B-Visible": false,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "Leg.L.004"
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f800003072",
+  "SEC-Capabilities"       : 0
 }

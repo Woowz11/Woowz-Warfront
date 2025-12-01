@@ -1,11 +1,11 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "5458d6fbebe95e02093f06350000035e",
-  "__B-DefinesCapabilities": false,
-  "__I-MaxItems": 1000,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "Debris"
+  "  B-DefinesCapabilities": false,
+  "  I-MaxItems"           : 1000,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "Debris",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "5458d6fbebe95e02093f06350000035e",
+  "SEC-Capabilities"       : 0
 }

@@ -1,13 +1,13 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "CON-LinkedSource": "",
-  "PRS-Source": "-- << RETRIEVE FRAMEWORK >>\nlocal main = _G.HDAdminMain\nlocal settings = main.settings\n\n\n\n-- << COMMANDS >>\nlocal module = {\n\t\n\t--[[ -- Remove this to test custom commands!!\n\t-----------------------------------\n\t{\n\tName = \"example1\";\n\tAliases\t= {};\n\tPrefixes = {};\n\tRank = 0;\n\tRankLock = false;\n\tLoopable = false;\n\tTags = {};\n\tDescription = \"\";\n\tContributors = {};\n\t--\n\tArgs = {};\n\tFunction = function(speaker, args)\n\t\tprint(\"HELLO (Server)\")\n\tend;\n\tUnFunction = function(speaker, args)\n\t\tprint(\"GOODBYE (Server)\")\n\tend;\n\t--\n\t};\n\t\n\t\n\t\n\t\n\t-----------------------------------\n\t{\n\tName = \"example2\";\n\tAliases\t= {};\n\tPrefixes = {};\n\tRank = 0;\n\tRankLock = false;\n\tLoopable = false;\n\tTags = {};\n\tDescription = \"\";\n\tContributors = {};\n\t--\n\tArgs = {};\n\tClientCommand = true;\n\tFireAllClients = true;\n\tCanUndo = true;\n\tFunction = function(speaker, args)\n\t\tprint(\"HELLO (Server -> Client)\")\n\tend;\n\tUnFunction = function(speaker, args)\n\t\tprint(\"GOODBYE (Server -> Client)\")\n\tend;\n\t--\n\t};\n\t\n\t\n\t\n\t--]]\n\t-----------------------------------\n\t\n};\n\n\n\nreturn module\n",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f800001207",
-  "__B-DefinesCapabilities": false,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "Server",
-  "__S-ScriptGuid": "{06743A84-CF87-43B2-9A2D-80E9FD44CAA0}"
+  "  B-DefinesCapabilities": false,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "Server",
+  "  S-ScriptGuid"         : "{06743A84-CF87-43B2-9A2D-80E9FD44CAA0}",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f800001207",
+  " PS-Source"             : "-- << RETRIEVE FRAMEWORK >>\nlocal main = _G.HDAdminMain\nlocal settings = main.settings\n\n\n\n-- << COMMANDS >>\nlocal module = {\n\t\n\t--[[ -- Remove this to test custom commands!!\n\t-----------------------------------\n\t{\n\tName = \"example1\";\n\tAliases\t= {};\n\tPrefixes = {};\n\tRank = 0;\n\tRankLock = false;\n\tLoopable = false;\n\tTags = {};\n\tDescription = \"\";\n\tContributors = {};\n\t--\n\tArgs = {};\n\tFunction = function(speaker, args)\n\t\tprint(\"HELLO (Server)\")\n\tend;\n\tUnFunction = function(speaker, args)\n\t\tprint(\"GOODBYE (Server)\")\n\tend;\n\t--\n\t};\n\t\n\t\n\t\n\t\n\t-----------------------------------\n\t{\n\tName = \"example2\";\n\tAliases\t= {};\n\tPrefixes = {};\n\tRank = 0;\n\tRankLock = false;\n\tLoopable = false;\n\tTags = {};\n\tDescription = \"\";\n\tContributors = {};\n\t--\n\tArgs = {};\n\tClientCommand = true;\n\tFireAllClients = true;\n\tCanUndo = true;\n\tFunction = function(speaker, args)\n\t\tprint(\"HELLO (Server -> Client)\")\n\tend;\n\tUnFunction = function(speaker, args)\n\t\tprint(\"GOODBYE (Server -> Client)\")\n\tend;\n\t--\n\t};\n\t\n\t\n\t\n\t--]]\n\t-----------------------------------\n\t\n};\n\n\n\nreturn module\n",
+  "CON-LinkedSource"       : "",
+  "SEC-Capabilities"       : 0
 }

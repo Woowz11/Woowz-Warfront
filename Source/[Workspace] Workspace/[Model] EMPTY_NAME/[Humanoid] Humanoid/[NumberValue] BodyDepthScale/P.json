@@ -1,11 +1,11 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f8000012eb",
-  "__B-DefinesCapabilities": false,
-  "__D-Value": 1.0,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "BodyDepthScale"
+  "  B-DefinesCapabilities": false,
+  "  D-Value"              : 1.0,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "BodyDepthScale",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f8000012eb",
+  "SEC-Capabilities"       : 0
 }

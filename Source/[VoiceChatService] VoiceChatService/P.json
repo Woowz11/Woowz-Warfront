@@ -1,13 +1,13 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "SEC-Capabilities": 0,
+  "  B-DefinesCapabilities"       : false,
+  "  B-EnableDefaultVoice"        : true,
+  "  L-SourceAssetId"             : -1,
+  "  S-Name"                      : "VoiceChatService",
+  " BS-AttributesSerialize"       : "",
+  " BS-Tags"                      : "",
+  " ID-HistoryId"                 : "00000000000000000000000000000000",
+  " ID-UniqueId"                  : "5458d6fbebe95e02093f06350000039e",
+  "SEC-Capabilities"              : 0,
   "TOK-DefaultDistanceAttenuation": 0,
-  "TOK-UseAudioApi": 2,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "5458d6fbebe95e02093f06350000039e",
-  "__B-DefinesCapabilities": false,
-  "__B-EnableDefaultVoice": true,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "VoiceChatService"
+  "TOK-UseAudioApi"               : 2
 }

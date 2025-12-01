@@ -1,30 +1,30 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "OCF-WorldPivotData": [
-    [-91.56172, 5.95861, -146.0704],
-    [1, 0, 0],
-    [0, 1, 0],
-    [0, 0, 1]
-  ],
-  "REF-PrimaryPart": "null",
-  "SEC-Capabilities": 0,
-  "SHS-ModelMeshData": "yuZpQdnvvUBOTYh1jqZ2cA==",
-  "SHS-SlimHash": "yuZpQdnvvUBOTYh1jqZ2cA==",
-  "TOK-LevelOfDetail": 0,
-  "TOK-ModelStreamingMode": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f80000083a",
-  "_CF-ModelMeshCFrame": [
+  "  B-DefinesCapabilities": false,
+  "  B-NeedsPivotMigration": false,
+  "  F-ScaleFactor"        : 0.376393437,
+  "  L-SourceAssetId"      : 10642833051,
+  "  S-Name"               : "Low Poly Door Lock",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " CF-ModelMeshCFrame"    : [
     [0, 0, 0],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "_V3-ModelMeshSize": [0, 0, 0],
-  "__B-DefinesCapabilities": false,
-  "__B-NeedsPivotMigration": false,
-  "__F-ScaleFactor": 0.376393437,
-  "__L-SourceAssetId": 10642833051,
-  "__S-Name": "Low Poly Door Lock"
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f80000083a",
+  " SS-ModelMeshData"      : "yuZpQdnvvUBOTYh1jqZ2cA==",
+  " SS-SlimHash"           : "yuZpQdnvvUBOTYh1jqZ2cA==",
+  " V3-ModelMeshSize"      : [0, 0, 0],
+  "OCF-WorldPivotData"     : [
+    [-91.56172, 5.95861, -146.0704],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "REF-PrimaryPart"        : "null",
+  "SEC-Capabilities"       : 0,
+  "TOK-LevelOfDetail"      : 0,
+  "TOK-ModelStreamingMode" : 0
 }

@@ -1,28 +1,28 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "CON-CageMeshId": "https://assetdelivery.roblox.com/v1/asset/?id=7430071113",
-  "CON-HSRAssetId": "https://www.roblox.com//asset/?id=13251297521",
-  "CON-TemporaryCageMeshId": "",
-  "SEC-Capabilities": 0,
-  "SHS-HSRData": "yuZpQdnvvUBOTYh1jqZ2cA==",
-  "SHS-HSRMeshIdData": "yuZpQdnvvUBOTYh1jqZ2cA==",
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f80000130f",
-  "_CF-CageOrigin": [
+  "  B-DefinesCapabilities": false,
+  "  F-Stiffness"          : 0.0,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "Head",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " CF-CageOrigin"         : [
     [5.960464E-08, 0.05810261, -0.01282161],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "_CF-ImportOrigin": [
+  " CF-ImportOrigin"       : [
     [-5.960464E-08, -2.55462, 0.01282257],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "__B-DefinesCapabilities": false,
-  "__F-Stiffness": 0.0,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "Head"
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f80000130f",
+  " SS-HSRData"            : "yuZpQdnvvUBOTYh1jqZ2cA==",
+  " SS-HSRMeshIdData"      : "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "CON-CageMeshId"         : "https://assetdelivery.roblox.com/v1/asset/?id=7430071113",
+  "CON-HSRAssetId"         : "https://www.roblox.com//asset/?id=13251297521",
+  "CON-TemporaryCageMeshId": "",
+  "SEC-Capabilities"       : 0
 }

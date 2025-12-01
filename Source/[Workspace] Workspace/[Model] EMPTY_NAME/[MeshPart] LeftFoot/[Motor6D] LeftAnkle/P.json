@@ -1,27 +1,27 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "REF-Part0": "RBXB7DB47CB18C54A929EFD35703ABB4694",
-  "REF-Part1": "RBX5ECEA76AD21F47729F9B8D0FB5F47DD5",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f800001285",
-  "_CF-C0": [
+  "  B-DefinesCapabilities": false,
+  "  B-Enabled"            : true,
+  "  F-DesiredAngle"       : 0.0,
+  "  F-MaxVelocity"        : 0.0,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "LeftAnkle",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " CF-C0"                 : [
     [-0.0799295, -0.284938, -0.01028255],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "_CF-C1": [
+  " CF-C1"                 : [
     [-0.07992887, 0.06116743, 0.1844207],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "__B-DefinesCapabilities": false,
-  "__B-Enabled": true,
-  "__F-DesiredAngle": 0.0,
-  "__F-MaxVelocity": 0.0,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "LeftAnkle"
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f800001285",
+  "REF-Part0"              : "RBXB7DB47CB18C54A929EFD35703ABB4694",
+  "REF-Part1"              : "RBX5ECEA76AD21F47729F9B8D0FB5F47DD5",
+  "SEC-Capabilities"       : 0
 }

@@ -1,13 +1,13 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "5458d6fbebe95e02093f0635000003aa",
-  "__B-DefinesCapabilities": false,
-  "__B-Enabled": true,
-  "__F-Intensity": 0.01,
-  "__F-Spread": 0.1,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "SunRays"
+  "  B-DefinesCapabilities": false,
+  "  B-Enabled"            : true,
+  "  F-Intensity"          : 0.01,
+  "  F-Spread"             : 0.1,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "SunRays",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "5458d6fbebe95e02093f0635000003aa",
+  "SEC-Capabilities"       : 0
 }

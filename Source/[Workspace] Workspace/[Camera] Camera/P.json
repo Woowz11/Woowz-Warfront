@@ -1,29 +1,29 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "REF-CameraSubject": "null",
-  "SEC-Capabilities": 0,
-  "TOK-CameraType": 0,
-  "TOK-FieldOfViewMode": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "5458d6fbebe95e02093f06350000039f",
-  "_CF-CFrame": [
+  "  B-DefinesCapabilities" : false,
+  "  B-HeadLocked"          : true,
+  "  B-VRTiltAndRollEnabled": false,
+  "  F-FieldOfView"         : 70.0,
+  "  F-HeadScale"           : 1.0,
+  "  L-SourceAssetId"       : -1,
+  "  S-Name"                : "Camera",
+  " BS-AttributesSerialize" : "",
+  " BS-Tags"                : "",
+  " CF-CFrame"              : [
     [-128.0015, 82.22801, -225.4695],
     [0.998197, -0.04490202, 0.03998146],
     [-7.363269E-09, 0.6650094, 0.7468395],
     [-0.0601224, -0.7454937, 0.6638018]
   ],
-  "_CF-Focus": [
+  " CF-Focus"               : [
     [-127.5838, 80.73434, -226.8271],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "__B-DefinesCapabilities": false,
-  "__B-HeadLocked": true,
-  "__B-VRTiltAndRollEnabled": false,
-  "__F-FieldOfView": 70.0,
-  "__F-HeadScale": 1.0,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "Camera"
+  " ID-HistoryId"           : "00000000000000000000000000000000",
+  " ID-UniqueId"            : "5458d6fbebe95e02093f06350000039f",
+  "REF-CameraSubject"       : "null",
+  "SEC-Capabilities"        : 0,
+  "TOK-CameraType"          : 0,
+  "TOK-FieldOfViewMode"     : 0
 }

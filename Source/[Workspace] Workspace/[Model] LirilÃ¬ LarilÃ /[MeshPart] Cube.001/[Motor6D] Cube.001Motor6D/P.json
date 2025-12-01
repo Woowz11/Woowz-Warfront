@@ -1,27 +1,27 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "REF-Part0": "RBX1CECBDF0D01B4B42BC75CFF55A0E76D8",
-  "REF-Part1": "RBX6294ADB681404F15A02A189B226DF37D",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f80000341d",
-  "_CF-C0": [
+  "  B-DefinesCapabilities": false,
+  "  B-Enabled"            : true,
+  "  F-DesiredAngle"       : 0.0,
+  "  F-MaxVelocity"        : 0.1,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "Cube.001Motor6D",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " CF-C0"                 : [
     [-2.311383E-07, 5.781649, -4.189152],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "_CF-C1": [
+  " CF-C1"                 : [
     [0, 0, 0],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "__B-DefinesCapabilities": false,
-  "__B-Enabled": true,
-  "__F-DesiredAngle": 0.0,
-  "__F-MaxVelocity": 0.1,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "Cube.001Motor6D"
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f80000341d",
+  "REF-Part0"              : "RBX1CECBDF0D01B4B42BC75CFF55A0E76D8",
+  "REF-Part1"              : "RBX6294ADB681404F15A02A189B226DF37D",
+  "SEC-Capabilities"       : 0
 }

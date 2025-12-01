@@ -1,12 +1,12 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-HiddenServices": "00000000000000000000000000000000",
-  "BIS-Tags": "",
-  "BIS-VisibleServices": "00000000000000000000000000000000",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "5458d6fbebe95e02093f063500000380",
-  "__B-DefinesCapabilities": false,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "ServiceVisibilityService"
+  "  B-DefinesCapabilities": false,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "ServiceVisibilityService",
+  " BS-AttributesSerialize": "",
+  " BS-HiddenServices"     : "00000000000000000000000000000000",
+  " BS-Tags"               : "",
+  " BS-VisibleServices"    : "00000000000000000000000000000000",
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "5458d6fbebe95e02093f063500000380",
+  "SEC-Capabilities"       : 0
 }

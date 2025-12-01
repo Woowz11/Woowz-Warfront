@@ -1,19 +1,19 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "REF-Part0Internal": "RBX6E65E16689004281BB99BF2F10AFB178",
-  "REF-Part1Internal": "RBX088CFDF1FF834847BF9D76383F36597A",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f800003c4e",
-  "_CF-CFrame0": [
+  "  B-DefinesCapabilities": false,
+  "  I-State"              : 3,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "WeldConstraint",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " CF-CFrame0"            : [
     [0.006484985, -0.9517638, 1.543882],
     [1, 0.0001286725, -6.306652E-08],
     [-0.0001286725, 1, 7.736923E-05],
     [7.302181E-08, -7.736922E-05, 1]
   ],
-  "__B-DefinesCapabilities": false,
-  "__I-State": 3,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "WeldConstraint"
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f800003c4e",
+  "REF-Part0Internal"      : "RBX6E65E16689004281BB99BF2F10AFB178",
+  "REF-Part1Internal"      : "RBX088CFDF1FF834847BF9D76383F36597A",
+  "SEC-Capabilities"       : 0
 }

@@ -1,15 +1,15 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f8000010a0",
-  "__B-DefinesCapabilities": false,
-  "__B-Enabled": true,
-  "__F-Depth": 0.58,
-  "__F-Mix": 1.0,
-  "__F-Rate": 4.0,
-  "__I-Priority": 0,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "ChorusSoundEffect"
+  "  B-DefinesCapabilities": false,
+  "  B-Enabled"            : true,
+  "  F-Depth"              : 0.58,
+  "  F-Mix"                : 1.0,
+  "  F-Rate"               : 4.0,
+  "  I-Priority"           : 0,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "ChorusSoundEffect",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f8000010a0",
+  "SEC-Capabilities"       : 0
 }

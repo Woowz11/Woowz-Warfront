@@ -1,14 +1,14 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "CON-LinkedSource": "",
-  "SEC-Capabilities": 0,
-  "TOK-RunContext": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f800001c9d",
-  "__B-DefinesCapabilities": false,
-  "__B-Disabled": false,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "Script",
-  "__S-ScriptGuid": "{5868B688-108A-41CF-8780-864E1ED6F497}"
+  "  B-DefinesCapabilities": false,
+  "  B-Disabled"           : false,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "Script",
+  "  S-ScriptGuid"         : "{5868B688-108A-41CF-8780-864E1ED6F497}",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f800001c9d",
+  "CON-LinkedSource"       : "",
+  "SEC-Capabilities"       : 0,
+  "TOK-RunContext"         : 0
 }

@@ -1,14 +1,14 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "CON-LinkedSource": "",
-  "SEC-Capabilities": 0,
-  "TOK-RunContext": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f800003ca0",
-  "__B-DefinesCapabilities": false,
-  "__B-Disabled": false,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "Move",
-  "__S-ScriptGuid": "{AB918448-A0BC-4C22-9076-BD6E2AE10CF6}"
+  "  B-DefinesCapabilities": false,
+  "  B-Disabled"           : false,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "Move",
+  "  S-ScriptGuid"         : "{AB918448-A0BC-4C22-9076-BD6E2AE10CF6}",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f800003ca0",
+  "CON-LinkedSource"       : "",
+  "SEC-Capabilities"       : 0,
+  "TOK-RunContext"         : 0
 }

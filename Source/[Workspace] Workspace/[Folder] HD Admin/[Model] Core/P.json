@@ -1,30 +1,30 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "OCF-WorldPivotData": [
-    [-105.0732, 0.03556108, -120.6905],
-    [1, 0, 0],
-    [0, 1, 0],
-    [0, 0, 1]
-  ],
-  "REF-PrimaryPart": "null",
-  "SEC-Capabilities": 65011712,
-  "SHS-ModelMeshData": "yuZpQdnvvUBOTYh1jqZ2cA==",
-  "SHS-SlimHash": "yuZpQdnvvUBOTYh1jqZ2cA==",
-  "TOK-LevelOfDetail": 0,
-  "TOK-ModelStreamingMode": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f800001209",
-  "_CF-ModelMeshCFrame": [
+  "  B-DefinesCapabilities": false,
+  "  B-NeedsPivotMigration": false,
+  "  F-ScaleFactor"        : 1.0,
+  "  L-SourceAssetId"      : 857927023,
+  "  S-Name"               : "Core",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " CF-ModelMeshCFrame"    : [
     [-89.33399, 3.135659, -39.4101],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "_V3-ModelMeshSize": [0, 0, 0],
-  "__B-DefinesCapabilities": false,
-  "__B-NeedsPivotMigration": false,
-  "__F-ScaleFactor": 1.0,
-  "__L-SourceAssetId": 857927023,
-  "__S-Name": "Core"
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f800001209",
+  " SS-ModelMeshData"      : "yuZpQdnvvUBOTYh1jqZ2cA==",
+  " SS-SlimHash"           : "yuZpQdnvvUBOTYh1jqZ2cA==",
+  " V3-ModelMeshSize"      : [0, 0, 0],
+  "OCF-WorldPivotData"     : [
+    [-105.0732, 0.03556108, -120.6905],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "REF-PrimaryPart"        : "null",
+  "SEC-Capabilities"       : 65011712,
+  "TOK-LevelOfDetail"      : 0,
+  "TOK-ModelStreamingMode" : 0
 }

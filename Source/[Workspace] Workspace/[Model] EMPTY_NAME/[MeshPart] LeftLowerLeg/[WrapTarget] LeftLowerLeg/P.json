@@ -1,28 +1,28 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "CON-CageMeshId": "https://assetdelivery.roblox.com/v1/asset/?id=9543557173",
-  "CON-HSRAssetId": "https://www.roblox.com//asset/?id=97122786936748",
-  "CON-TemporaryCageMeshId": "",
-  "SEC-Capabilities": 0,
-  "SHS-HSRData": "yuZpQdnvvUBOTYh1jqZ2cA==",
-  "SHS-HSRMeshIdData": "yuZpQdnvvUBOTYh1jqZ2cA==",
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f80000127b",
-  "_CF-CageOrigin": [
+  "  B-DefinesCapabilities": false,
+  "  F-Stiffness"          : 1.0,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "LeftLowerLeg",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " CF-CageOrigin"         : [
     [-0.0001242459, 0.009116054, -0.003150344],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "_CF-ImportOrigin": [
+  " CF-ImportOrigin"       : [
     [0.4201949, 1.232774, -0.007128417],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "__B-DefinesCapabilities": false,
-  "__F-Stiffness": 1.0,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "LeftLowerLeg"
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f80000127b",
+  " SS-HSRData"            : "yuZpQdnvvUBOTYh1jqZ2cA==",
+  " SS-HSRMeshIdData"      : "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "CON-CageMeshId"         : "https://assetdelivery.roblox.com/v1/asset/?id=9543557173",
+  "CON-HSRAssetId"         : "https://www.roblox.com//asset/?id=97122786936748",
+  "CON-TemporaryCageMeshId": "",
+  "SEC-Capabilities"       : 0
 }

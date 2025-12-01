@@ -1,19 +1,19 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f800003c37",
-  "_CF-CFrame": [
+  "  B-DefinesCapabilities": false,
+  "  F-D"                  : 500.0,
+  "  F-P"                  : 3000.0,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "BodyGyroFlip",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " CF-CFrame"             : [
     [0, 0, 0],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "_V3-MaxTorque": [400000, 0, 400000],
-  "__B-DefinesCapabilities": false,
-  "__F-D": 500.0,
-  "__F-P": 3000.0,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "BodyGyroFlip"
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f800003c37",
+  " V3-MaxTorque"          : [400000, 0, 400000],
+  "SEC-Capabilities"       : 0
 }

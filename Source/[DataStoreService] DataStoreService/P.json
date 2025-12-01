@@ -1,12 +1,12 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "5458d6fbebe95e02093f063500000396",
-  "__B-AutomaticRetry": true,
-  "__B-DefinesCapabilities": false,
-  "__B-LegacyNamingScheme": false,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "DataStoreService"
+  "  B-AutomaticRetry"     : true,
+  "  B-DefinesCapabilities": false,
+  "  B-LegacyNamingScheme" : false,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "DataStoreService",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "5458d6fbebe95e02093f063500000396",
+  "SEC-Capabilities"       : 0
 }

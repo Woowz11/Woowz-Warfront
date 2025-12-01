@@ -1,27 +1,27 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "REF-Part0": "RBX0E44CAFA72D74EF99F142D9D74D04029",
-  "REF-Part1": "RBXF8B9DA5B61E54328B2F91D103468B9ED",
-  "SEC-Capabilities": 0,
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f80000317a",
-  "_CF-C0": [
+  "  B-DefinesCapabilities": false,
+  "  B-Enabled"            : true,
+  "  F-DesiredAngle"       : 0.0,
+  "  F-MaxVelocity"        : 0.0,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "frogfxpart",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " CF-C0"                 : [
     [-0.6931763, 2.597665, 0.03677368],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "_CF-C1": [
+  " CF-C1"                 : [
     [0, 0, 0],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "__B-DefinesCapabilities": false,
-  "__B-Enabled": true,
-  "__F-DesiredAngle": 0.0,
-  "__F-MaxVelocity": 0.0,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "frogfxpart"
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f80000317a",
+  "REF-Part0"              : "RBX0E44CAFA72D74EF99F142D9D74D04029",
+  "REF-Part1"              : "RBXF8B9DA5B61E54328B2F91D103468B9ED",
+  "SEC-Capabilities"       : 0
 }

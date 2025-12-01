@@ -1,28 +1,28 @@
 {
-  "BIS-AttributesSerialize": "",
-  "BIS-Tags": "",
-  "CON-CageMeshId": "https://assetdelivery.roblox.com/v1/asset/?id=9543557175",
-  "CON-HSRAssetId": "https://www.roblox.com//asset/?id=106313464655650",
-  "CON-TemporaryCageMeshId": "",
-  "SEC-Capabilities": 0,
-  "SHS-HSRData": "yuZpQdnvvUBOTYh1jqZ2cA==",
-  "SHS-HSRMeshIdData": "yuZpQdnvvUBOTYh1jqZ2cA==",
-  "UID-HistoryId": "00000000000000000000000000000000",
-  "UID-UniqueId": "796a5f119a8c169f093f28f8000012c6",
-  "_CF-CageOrigin": [
+  "  B-DefinesCapabilities": false,
+  "  F-Stiffness"          : 1.0,
+  "  L-SourceAssetId"      : -1,
+  "  S-Name"               : "LowerTorso",
+  " BS-AttributesSerialize": "",
+  " BS-Tags"               : "",
+  " CF-CageOrigin"         : [
     [-1.311302E-06, -0.1936069, -0.007373214],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "_CF-ImportOrigin": [
+  " CF-ImportOrigin"       : [
     [0, -0.1345658, -0.01275495],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "__B-DefinesCapabilities": false,
-  "__F-Stiffness": 1.0,
-  "__L-SourceAssetId": -1,
-  "__S-Name": "LowerTorso"
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "796a5f119a8c169f093f28f8000012c6",
+  " SS-HSRData"            : "yuZpQdnvvUBOTYh1jqZ2cA==",
+  " SS-HSRMeshIdData"      : "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "CON-CageMeshId"         : "https://assetdelivery.roblox.com/v1/asset/?id=9543557175",
+  "CON-HSRAssetId"         : "https://www.roblox.com//asset/?id=106313464655650",
+  "CON-TemporaryCageMeshId": "",
+  "SEC-Capabilities"       : 0
 }
