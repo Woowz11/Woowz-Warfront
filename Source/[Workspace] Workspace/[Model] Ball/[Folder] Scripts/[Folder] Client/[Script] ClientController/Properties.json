@@ -1,0 +1,14 @@
+{
+  "[bool] Disabled": false,
+  "[Content] LinkedSource": "",
+  "[token] RunContext": 2,
+  "[string] ScriptGuid": "{11f12f14-ad60-4607-8841-cec553ebae07}",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "ClientController",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000009de"
+}

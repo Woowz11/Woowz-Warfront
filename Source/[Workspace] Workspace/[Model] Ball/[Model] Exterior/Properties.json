@@ -1,0 +1,20 @@
+{
+  "[token] LevelOfDetail": 0,
+  "[CoordinateFrame] ModelMeshCFrame": "000100010001",
+  "[SharedString] ModelMeshData": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "[Vector3] ModelMeshSize": "000",
+  "[token] ModelStreamingMode": 0,
+  "[bool] NeedsPivotMigration": false,
+  "[Ref] PrimaryPart": "RBXA725A9821EF54725805B0761110DBC90",
+  "[float] ScaleFactor": 1.09965181,
+  "[SharedString] SlimHash": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "[OptionalCoordinateFrame] WorldPivotData": "-2.238586436.04808569-39.259033200-1010100",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "Exterior",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000009c4"
+}

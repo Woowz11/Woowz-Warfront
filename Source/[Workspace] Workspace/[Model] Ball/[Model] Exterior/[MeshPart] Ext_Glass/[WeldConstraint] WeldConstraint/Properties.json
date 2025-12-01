@@ -1,0 +1,14 @@
+{
+  "[CoordinateFrame] CFrame0": "-0.0004195974623.09944153e-05-0.0002136230471.00000131-2.28780158e-16-6.69389155e-102.99904773e-161.000000241.62920941e-074.36558234e-10-1.62920728e-071.00000155",
+  "[Ref] Part0Internal": "RBXA725A9821EF54725805B0761110DBC90",
+  "[Ref] Part1Internal": "RBX4A5C83C79D794873B93DA5A1D679CBBA",
+  "[int] State": 3,
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "WeldConstraint",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000009ca"
+}

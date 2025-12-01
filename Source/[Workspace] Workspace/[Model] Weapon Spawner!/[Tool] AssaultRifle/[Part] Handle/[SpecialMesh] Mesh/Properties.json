@@ -1,0 +1,16 @@
+{
+  "[token] MeshType": 5,
+  "[Content] MeshId": "http://www.roblox.com/asset/?id=72012671",
+  "[Content] TextureId": "http://www.roblox.com/asset/?id=72012605",
+  "[Vector3] Offset": "000",
+  "[Vector3] Scale": "111",
+  "[Vector3] VertexColor": "222",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "Mesh",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f170000000a47"
+}

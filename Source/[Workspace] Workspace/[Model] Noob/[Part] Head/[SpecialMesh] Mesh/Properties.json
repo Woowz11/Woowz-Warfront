@@ -1,0 +1,16 @@
+{
+  "[token] MeshType": 0,
+  "[Content] MeshId": "",
+  "[Content] TextureId": "",
+  "[Vector3] Offset": "000",
+  "[Vector3] Scale": "1.251.251.25",
+  "[Vector3] VertexColor": "111",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "Mesh",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000008ef"
+}

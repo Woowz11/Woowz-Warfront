@@ -1,0 +1,13 @@
+{
+  "[Content] LinkedSource": "",
+  "[ProtectedString] Source": "local Players = game:GetService(\"Players\")\n\nlocal function getPlayerFromSeat(seat: Seat): Player?\n\tlocal humanoid = seat.Occupant\n\tif not humanoid then\n\t\treturn nil\n\tend\n\n\tlocal character = humanoid.Parent\n\treturn Players:GetPlayerFromCharacter(character)\nend\n\nreturn getPlayerFromSeat\n",
+  "[string] ScriptGuid": "{470f4e70-800e-4157-8c6a-6183728b429f}",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "getPlayerFromSeat",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000009e7"
+}

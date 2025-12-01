@@ -1,0 +1,19 @@
+{
+  "[Vector3] AngularVelocity": "000",
+  "[float] MaxTorque": 700000.0,
+  "[bool] ReactionTorqueEnabled": false,
+  "[token] RelativeTo": 2,
+  "[Ref] Attachment0": "RBX827FC711CC3846C9B891BAEA37FF2DCC",
+  "[Ref] Attachment1": "null",
+  "[int] Color": 23,
+  "[bool] Enabled": true,
+  "[bool] Visible": false,
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "ControlAngularVelocity",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000009d1"
+}

@@ -1,0 +1,13 @@
+{
+  "[Content] LinkedSource": "",
+  "[ProtectedString] Source": "local function numLerp(a: number, b: number, t: number): number\n\treturn a + (b - a) * t\nend\n\nreturn numLerp\n",
+  "[string] ScriptGuid": "{4ec13edc-379d-431c-b8d6-1a08e274beb8}",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "numLerp",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000009dd"
+}

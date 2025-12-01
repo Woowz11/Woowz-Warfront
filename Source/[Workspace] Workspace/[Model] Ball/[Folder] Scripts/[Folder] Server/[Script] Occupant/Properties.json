@@ -1,0 +1,14 @@
+{
+  "[bool] Disabled": false,
+  "[Content] LinkedSource": "",
+  "[token] RunContext": 1,
+  "[string] ScriptGuid": "{a7027ed8-398f-4ff3-8851-94307ca1d8be}",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "Occupant",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000009e4"
+}

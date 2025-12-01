@@ -1,0 +1,14 @@
+{
+  "[bool] Disabled": false,
+  "[Content] LinkedSource": "",
+  "[token] RunContext": 0,
+  "[string] ScriptGuid": "{3602DD88-577E-4DFB-ABBA-BC24C7A483EB}",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "Script",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f170000000a34"
+}

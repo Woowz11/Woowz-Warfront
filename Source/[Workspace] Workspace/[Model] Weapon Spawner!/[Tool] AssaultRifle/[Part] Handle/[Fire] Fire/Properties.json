@@ -1,0 +1,16 @@
+{
+  "[Color3] Color": "0.1450980450.1450980450.164705887",
+  "[bool] Enabled": false,
+  "[Color3] SecondaryColor": "000",
+  "[float] TimeScale": 1.0,
+  "[float] heat_xml": 0.0,
+  "[float] size_xml": 2.0,
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "Fire",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f170000000a48"
+}

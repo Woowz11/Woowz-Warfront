@@ -1,0 +1,13 @@
+{
+  "[Content] LinkedSource": "",
+  "[ProtectedString] Source": "--[[\n\tProvides the ability to enable and disable jumping\n--]]\n\nlocal function setJumpingEnabled(character: Model, enabled: boolean)\n\tlocal humanoid = character:FindFirstChildOfClass(\"Humanoid\")\n\tassert(humanoid, \"No humanoid found!\")\n\thumanoid:SetStateEnabled(Enum.HumanoidStateType.Jumping, enabled)\nend\n\nreturn setJumpingEnabled\n",
+  "[string] ScriptGuid": "{47145cd6-b5ed-4396-a3bb-08badbc66e62}",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "setJumpingEnabled",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000009df"
+}

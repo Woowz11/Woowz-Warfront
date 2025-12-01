@@ -1,0 +1,22 @@
+{
+  "[Color3] Color3": "111",
+  "[Content] MetalnessMap": "",
+  "[Content] NormalMap": "",
+  "[Content] RoughnessMap": "",
+  "[Content] Texture": "",
+  "[Content] TexturePack": "",
+  "[string] TexturePackMetadata": "",
+  "[float] Transparency": 0.0,
+  "[Vector2] UVOffset": "00",
+  "[Vector2] UVScale": "11",
+  "[int] ZIndex": 1,
+  "[token] Face": 5,
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "roblox",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000008fe"
+}

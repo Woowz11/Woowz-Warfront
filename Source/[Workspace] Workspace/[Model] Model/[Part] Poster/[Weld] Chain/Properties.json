@@ -1,0 +1,15 @@
+{
+  "[CoordinateFrame] C0": "1.52587891e-05-1.52587891e-050.02502441411.000000240001.00000036-5.96046448e-082.98023224e-0801.00000012",
+  "[CoordinateFrame] C1": "0.322692871-0.7083740230.88885498-0.999972761-4.03921586e-05-0.00739994645-1.96474645e-070.999985576-0.005431811790.00740006566-0.00543166418-0.99995786",
+  "[bool] Enabled": true,
+  "[Ref] Part0": "RBX2156E66D5D2E43B292E4E9210B48021E",
+  "[Ref] Part1": "null",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "Chain",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f170000000b34"
+}

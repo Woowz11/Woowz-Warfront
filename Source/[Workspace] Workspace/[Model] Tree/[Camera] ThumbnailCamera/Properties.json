@@ -1,0 +1,19 @@
+{
+  "[CoordinateFrame] CFrame": "-6.24216084.0029506746.2543983-0.989157915-0.0590350665-0.1344673783.7252903e-090.91564244-0.4019935430.146855772-0.397635102-0.905714989",
+  "[Ref] CameraSubject": "null",
+  "[token] CameraType": 0,
+  "[float] FieldOfView": 70.0,
+  "[token] FieldOfViewMode": 0,
+  "[CoordinateFrame] Focus": "-5.973224644.8069419948.0658379100010001",
+  "[bool] HeadLocked": true,
+  "[float] HeadScale": 1.0,
+  "[bool] VRTiltAndRollEnabled": false,
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "ThumbnailCamera",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f170000000af6"
+}

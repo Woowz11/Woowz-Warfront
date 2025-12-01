@@ -1,0 +1,12 @@
+{
+  "[CoordinateFrame] CFrame": "000100010001",
+  "[bool] Visible": false,
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "AngularVelocityAttachment0",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000009cd"
+}

@@ -1,0 +1,16 @@
+{
+  "[Color3] HeadColor3": "0.9607843760.803921640.188235313",
+  "[Color3] LeftArmColor3": "0.9607843760.803921640.188235313",
+  "[Color3] LeftLegColor3": "0.6431372760.7411764860.278431386",
+  "[Color3] RightArmColor3": "0.9607843760.803921640.188235313",
+  "[Color3] RightLegColor3": "0.6431372760.7411764860.278431386",
+  "[Color3] TorsoColor3": "0.05098039660.4117647410.674509823",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "Body Colors",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f17000000090d"
+}

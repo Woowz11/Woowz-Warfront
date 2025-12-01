@@ -1,0 +1,16 @@
+{
+  "[bool] AutoUpdate": false,
+  "[string] DefaultName": "",
+  "[int] ModifiedState": -1,
+  "[Content] PackageIdSerialize": "rbxassetid://15038701442",
+  "[BinaryString] SerializedDefaultAttributes": "",
+  "[int64] VersionIdSerialize": 22,
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "PackageLink",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000009c8"
+}

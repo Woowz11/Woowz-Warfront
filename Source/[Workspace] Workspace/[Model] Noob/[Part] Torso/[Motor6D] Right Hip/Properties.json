@@ -1,0 +1,17 @@
+{
+  "[float] DesiredAngle": 0.0,
+  "[float] MaxVelocity": 0.1,
+  "[CoordinateFrame] C0": "1-1000101-0-100",
+  "[CoordinateFrame] C1": "0.51000101-0-100",
+  "[bool] Enabled": true,
+  "[Ref] Part0": "RBX69D6BF6813D3478C8CF92D44C32757DC",
+  "[Ref] Part1": "RBX8D4767D97A9546C09477CCB62E8FB938",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "Right Hip",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f170000000900"
+}

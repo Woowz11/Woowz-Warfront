@@ -1,0 +1,20 @@
+{
+  "[token] LevelOfDetail": 0,
+  "[CoordinateFrame] ModelMeshCFrame": "-43.20024111.01327896e-05-49.548660315.06641413e-073.35275985e-07-5.06641356e-0719.22563181e-09-3.35275985e-07-9.22580146e-091",
+  "[SharedString] ModelMeshData": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "[Vector3] ModelMeshSize": "000",
+  "[token] ModelStreamingMode": 0,
+  "[bool] NeedsPivotMigration": false,
+  "[Ref] PrimaryPart": "null",
+  "[float] ScaleFactor": 1.0,
+  "[SharedString] SlimHash": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "[OptionalCoordinateFrame] WorldPivotData": "-5.111206051.67511106-29.48242001010-100",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "Model",
+  "[int64] SourceAssetId": 9185272044,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f170000000b2e"
+}

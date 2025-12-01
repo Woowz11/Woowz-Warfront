@@ -1,0 +1,20 @@
+{
+  "[token] LevelOfDetail": 0,
+  "[CoordinateFrame] ModelMeshCFrame": "-17.12241940.880001068-145.866196100010001",
+  "[SharedString] ModelMeshData": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "[Vector3] ModelMeshSize": "000",
+  "[token] ModelStreamingMode": 0,
+  "[bool] NeedsPivotMigration": false,
+  "[Ref] PrimaryPart": "null",
+  "[float] ScaleFactor": 1.0,
+  "[SharedString] SlimHash": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "[OptionalCoordinateFrame] WorldPivotData": "-17.092651419.1737213-70.3817139100010001",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "Tree",
+  "[int64] SourceAssetId": 580221169,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f170000000ad1"
+}

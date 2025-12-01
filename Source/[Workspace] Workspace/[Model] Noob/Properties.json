@@ -1,0 +1,20 @@
+{
+  "[token] LevelOfDetail": 0,
+  "[CoordinateFrame] ModelMeshCFrame": "-30.1891785-1.90734863e-06-117.424446100010001",
+  "[SharedString] ModelMeshData": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "[Vector3] ModelMeshSize": "000",
+  "[token] ModelStreamingMode": 0,
+  "[bool] NeedsPivotMigration": false,
+  "[Ref] PrimaryPart": "RBX19D664EFE23C4C2D8F85D4077A1150C2",
+  "[float] ScaleFactor": 1.0,
+  "[SharedString] SlimHash": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "[OptionalCoordinateFrame] WorldPivotData": "-14.09930423-36.2958984100010001",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "Noob",
+  "[int64] SourceAssetId": 4446576906,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000008ed"
+}

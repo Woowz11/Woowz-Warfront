@@ -1,0 +1,20 @@
+{
+  "[token] LevelOfDetail": 0,
+  "[CoordinateFrame] ModelMeshCFrame": "000100010001",
+  "[SharedString] ModelMeshData": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "[Vector3] ModelMeshSize": "000",
+  "[token] ModelStreamingMode": 0,
+  "[bool] NeedsPivotMigration": false,
+  "[Ref] PrimaryPart": "RBXC28DE875171444E48AC321BDCB885B1F",
+  "[float] ScaleFactor": 1.02731979,
+  "[SharedString] SlimHash": "yuZpQdnvvUBOTYh1jqZ2cA==",
+  "[OptionalCoordinateFrame] WorldPivotData": "-2.238586434.5480094-39.259025600-1010100",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "Interior",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000009bb"
+}

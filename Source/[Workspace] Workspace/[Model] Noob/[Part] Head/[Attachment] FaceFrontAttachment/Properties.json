@@ -1,0 +1,12 @@
+{
+  "[CoordinateFrame] CFrame": "00-0.600000024100010001",
+  "[bool] Visible": false,
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "FaceFrontAttachment",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000008f2"
+}

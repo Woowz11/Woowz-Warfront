@@ -1,0 +1,17 @@
+{
+  "[float] DesiredAngle": 0.0,
+  "[float] MaxVelocity": 0.1,
+  "[CoordinateFrame] C0": "-10.5000-1010100",
+  "[CoordinateFrame] C1": "0.50.5000-1010100",
+  "[bool] Enabled": true,
+  "[Ref] Part0": "RBX69D6BF6813D3478C8CF92D44C32757DC",
+  "[Ref] Part1": "RBX7ECA9EB2BCC345CFB0DCE0BF897B9F1E",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "Left Shoulder",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f170000000902"
+}

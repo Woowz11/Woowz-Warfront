@@ -1,0 +1,17 @@
+{
+  "[float] DesiredAngle": 0.0,
+  "[float] MaxVelocity": 0.1,
+  "[CoordinateFrame] C0": "000-10000101-0",
+  "[CoordinateFrame] C1": "000-10000101-0",
+  "[bool] Enabled": true,
+  "[Ref] Part0": "RBX19D664EFE23C4C2D8F85D4077A1150C2",
+  "[Ref] Part1": "RBX69D6BF6813D3478C8CF92D44C32757DC",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "RootJoint",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000008f6"
+}

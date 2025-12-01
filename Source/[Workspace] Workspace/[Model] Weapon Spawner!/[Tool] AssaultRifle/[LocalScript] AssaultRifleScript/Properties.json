@@ -1,0 +1,14 @@
+{
+  "[bool] Disabled": false,
+  "[Content] LinkedSource": "",
+  "[token] RunContext": 0,
+  "[string] ScriptGuid": "{1F5D8AF1-CCE0-474B-9393-0957E0D7D79B}",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "AssaultRifleScript",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f170000000a4a"
+}

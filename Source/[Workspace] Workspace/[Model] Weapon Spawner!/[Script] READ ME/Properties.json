@@ -1,0 +1,14 @@
+{
+  "[bool] Disabled": false,
+  "[Content] LinkedSource": "",
+  "[token] RunContext": 0,
+  "[string] ScriptGuid": "{4237B3E8-1953-44B2-82D1-C518D84402B4}",
+  "[BinaryString] AttributesSerialize": "",
+  "[SecurityCapabilities] Capabilities": "0",
+  "[bool] DefinesCapabilities": false,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[string] Name": "READ ME",
+  "[int64] SourceAssetId": -1,
+  "[BinaryString] Tags": "",
+  "[UniqueId] UniqueId": "139ed88be4110867093f170000000a4b"
+}
