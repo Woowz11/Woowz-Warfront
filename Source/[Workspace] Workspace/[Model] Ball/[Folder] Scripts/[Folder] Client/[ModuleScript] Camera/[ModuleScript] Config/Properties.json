@@ -1,13 +1,12 @@
 {
+  "[BinaryString] AttributesSerialize": "",
+  "[BinaryString] Tags": "",
   "[Content] LinkedSource": "",
   "[ProtectedString] Source": "-- Camera configuration values\nlocal Config = {}\n\n-- Camera speed values\nConfig.HORIZONTAL_SPEED = 10\nConfig.VERTICAL_SPEED = 4\nConfig.FOV_SPEED = 4\n\n-- FieldOfView values\nConfig.MIN_FOV = 60\nConfig.MAX_FOV = 80\n-- FOV = MAX_FOV if ball speed is >= MAX_FOV_SPEED\nConfig.MAX_FOV_SPEED = 80\n\n-- Minimum zoom distance when in the ball\nConfig.MIN_ZOOM_DISTANCE = 25\n\nreturn Config\n",
-  "[string] ScriptGuid": "{8bc7e517-56f3-4daa-9f4b-541b80982ab3}",
-  "[BinaryString] AttributesSerialize": "",
-  "[SecurityCapabilities] Capabilities": "0",
-  "[bool] DefinesCapabilities": false,
+  "[SecurityCapabilities] Capabilities": 0,
   "[UniqueId] HistoryId": "00000000000000000000000000000000",
-  "[string] Name": "Config",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000009dc",
+  "[bool] DefinesCapabilities": false,
   "[int64] SourceAssetId": -1,
-  "[BinaryString] Tags": "",
-  "[UniqueId] UniqueId": "139ed88be4110867093f1700000009dc"
+  "[string] ScriptGuid": "{8bc7e517-56f3-4daa-9f4b-541b80982ab3}"
 }

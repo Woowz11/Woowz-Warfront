@@ -1,13 +1,12 @@
 {
+  "[BinaryString] AttributesSerialize": "",
+  "[BinaryString] Tags": "",
   "[Content] LinkedSource": "",
   "[ProtectedString] Source": "local Players = game:GetService(\"Players\")\nlocal RunService = game:GetService(\"RunService\")\nlocal StarterPlayer = game:GetService(\"StarterPlayer\")\nlocal Workspace = game:GetService(\"Workspace\")\n\nlocal Config = require(script.Config)\nlocal numLerp = require(script.numLerp)\n\nlocal ball = script.Parent.Parent.Parent\nlocal camera = Workspace.CurrentCamera :: Camera\nlocal lastBallPosition = Vector3.zero\nlocal lastFieldOfView = Config.MIN_FOV\n\nlocal player = Players.LocalPlayer\n\nlocal function updateCameraPosition(deltaTime)\n\tlocal targetPosition = camera.Focus.Position\n\tlocal targetPositionXZ = targetPosition * Vector3.new(1, 0, 1)\n\tlocal targetPositionY = targetPosition * Vector3.new(0, 1, 0)\n\n\tlocal lastPositionXZ = lastBallPosition * Vector3.new(1, 0, 1)\n\tlocal lastPositionY = lastBallPosition * Vector3.new(0, 1, 0)\n\n\tlocal newPositionXZ = lastPositionXZ:Lerp(targetPositionXZ, math.min(deltaTime * Config.HORIZONTAL_SPEED, 1))\n\tlocal newPositionY = lastPositionY:Lerp(targetPositionY, math.min(deltaTime * Config.VERTICAL_SPEED, 1))\n\tlocal newPosition = newPositionXZ + newPositionY\n\tlastBallPosition = newPosition\n\n\tlocal offset = newPosition - targetPosition\n\tcamera.CFrame += offset\nend\n\nlocal function updateFieldOfView(deltaTime: number)\n\tlocal ballVelocity = ball.PrimaryPart.AssemblyLinearVelocity\n\n\t-- Adjust magnitude for FOV calculation\n\tlocal magnitude = math.min(ballVelocity.Magnitude, Config.MAX_FOV_SPEED)\n\n\t-- Interpolate the FOV based on the proportion\n\tlocal proportion = magnitude / Config.MAX_FOV_SPEED\n\tlocal newFOV = Config.MIN_FOV + proportion * (Config.MAX_FOV - Config.MIN_FOV)\n\n\t-- Update the field of view based on the camera FOV speed\n\tcamera.FieldOfView = numLerp(lastFieldOfView, newFOV, math.min(deltaTime * Config.FOV_SPEED, 1))\n\tlastFieldOfView = camera.FieldOfView\nend\n\nlocal function onRenderStep(deltaTime: number)\n\t-- First update camera CFrame\n\tupdateCameraPosition(deltaTime)\n\n\t-- Then update field of view\n\tupdateFieldOfView(deltaTime)\nend\n\nlocal Camera = {}\n\nfunction Camera.enable()\n\tplayer.CameraMinZoomDistance = Config.MIN_ZOOM_DISTANCE\n\n\tlastBallPosition = ball:GetPivot().Position\n\tcamera.FieldOfView = lastFieldOfView\n\tcamera.CameraSubject = ball.Exterior.PrimaryPart\n\n\tRunService:BindToRenderStep(\"CameraSmoothing\", Enum.RenderPriority.Camera.Value + 1, function(deltaTime: number)\n\t\tonRenderStep(deltaTime)\n\tend)\nend\n\nfunction Camera.disable()\n\tRunService:UnbindFromRenderStep(\"CameraSmoothing\")\n\n\t-- Reset to default field of view\n\tcamera.FieldOfView = 70\n\tplayer.CameraMinZoomDistance = StarterPlayer.CameraMinZoomDistance\n\tcamera.CameraSubject = player.Character\nend\n\nreturn Camera\n",
-  "[string] ScriptGuid": "{37e4ce7c-d058-4c91-b07c-f25926c1b058}",
-  "[BinaryString] AttributesSerialize": "",
-  "[SecurityCapabilities] Capabilities": "0",
-  "[bool] DefinesCapabilities": false,
+  "[SecurityCapabilities] Capabilities": 0,
   "[UniqueId] HistoryId": "00000000000000000000000000000000",
-  "[string] Name": "Camera",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000009db",
+  "[bool] DefinesCapabilities": false,
   "[int64] SourceAssetId": -1,
-  "[BinaryString] Tags": "",
-  "[UniqueId] UniqueId": "139ed88be4110867093f1700000009db"
+  "[string] ScriptGuid": "{37e4ce7c-d058-4c91-b07c-f25926c1b058}"
 }

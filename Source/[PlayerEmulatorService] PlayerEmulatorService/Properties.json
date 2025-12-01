@@ -1,17 +1,16 @@
 {
+  "[BinaryString] AttributesSerialize": "",
+  "[BinaryString] SerializedEmulatedPolicyInfo": "",
+  "[BinaryString] Tags": "",
+  "[SecurityCapabilities] Capabilities": 0,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[UniqueId] UniqueId": "5458d6fbebe95e02093f063500000348",
   "[bool] CustomPoliciesEnabled": false,
-  "[string] EmulatedCountryCode": "",
-  "[string] EmulatedGameLocale": "",
+  "[bool] DefinesCapabilities": false,
   "[bool] PlayerEmulationEnabled": false,
   "[bool] PseudolocalizationEnabled": false,
-  "[BinaryString] SerializedEmulatedPolicyInfo": "",
-  "[int] TextElongationFactor": 0,
-  "[BinaryString] AttributesSerialize": "",
-  "[SecurityCapabilities] Capabilities": "0",
-  "[bool] DefinesCapabilities": false,
-  "[UniqueId] HistoryId": "00000000000000000000000000000000",
-  "[string] Name": "PlayerEmulatorService",
   "[int64] SourceAssetId": -1,
-  "[BinaryString] Tags": "",
-  "[UniqueId] UniqueId": "5458d6fbebe95e02093f063500000348"
+  "[int] TextElongationFactor": 0,
+  "[string] EmulatedCountryCode": "",
+  "[string] EmulatedGameLocale": ""
 }

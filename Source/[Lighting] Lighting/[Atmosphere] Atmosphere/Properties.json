@@ -1,16 +1,15 @@
 {
-  "[Color3] Color": "0.780392170.780392170.78039217",
-  "[Color3] Decay": "0.415686280.439215690.490196079",
+  "[BinaryString] AttributesSerialize": "",
+  "[BinaryString] Tags": "",
+  "[Color3] Color": [0.7803922, 0.7803922, 0.7803922],
+  "[Color3] Decay": [0.4156863, 0.4392157, 0.4901961],
+  "[SecurityCapabilities] Capabilities": 0,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[UniqueId] UniqueId": "5458d6fbebe95e02093f0635000003ab",
+  "[bool] DefinesCapabilities": false,
   "[float] Density": 0.3,
   "[float] Glare": 0.0,
   "[float] Haze": 0.0,
   "[float] Offset": 0.25,
-  "[BinaryString] AttributesSerialize": "",
-  "[SecurityCapabilities] Capabilities": "0",
-  "[bool] DefinesCapabilities": false,
-  "[UniqueId] HistoryId": "00000000000000000000000000000000",
-  "[string] Name": "Atmosphere",
-  "[int64] SourceAssetId": -1,
-  "[BinaryString] Tags": "",
-  "[UniqueId] UniqueId": "5458d6fbebe95e02093f0635000003ab"
+  "[int64] SourceAssetId": -1
 }

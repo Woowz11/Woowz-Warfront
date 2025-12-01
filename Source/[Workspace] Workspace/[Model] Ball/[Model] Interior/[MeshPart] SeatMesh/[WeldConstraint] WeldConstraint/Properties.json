@@ -1,14 +1,13 @@
 {
-  "[CoordinateFrame] CFrame0": "-0.000167846681.34148264-0.2390689851-6.79386702e-236.98491764e-106.79386638e-231-3.07763376e-32-6.98491764e-107.8230924e-321",
-  "[Ref] Part0Internal": "RBXC28DE875171444E48AC321BDCB885B1F",
-  "[Ref] Part1Internal": "RBXD0A968E13C82435B9206182D3B7E0215",
-  "[int] State": 3,
   "[BinaryString] AttributesSerialize": "",
-  "[SecurityCapabilities] Capabilities": "0",
-  "[bool] DefinesCapabilities": false,
-  "[UniqueId] HistoryId": "00000000000000000000000000000000",
-  "[string] Name": "WeldConstraint",
-  "[int64] SourceAssetId": -1,
   "[BinaryString] Tags": "",
-  "[UniqueId] UniqueId": "139ed88be4110867093f1700000009c0"
+  "[CoordinateFrame] CFrame0": [-0.0001678467, 1.341483, -0.239069, 1, -6.793867E-23, 6.984918E-10, 6.793866E-23, 1, -3.077634E-32, -6.984918E-10, 7.823092E-32, 1],
+  "[Ref] Part0Internal": "[Workspace] Workspace/[Model] Ball/[Model] Interior/[Part] InteriorPrimary",
+  "[Ref] Part1Internal": "[Workspace] Workspace/[Model] Ball/[Model] Interior/[MeshPart] SeatMesh",
+  "[SecurityCapabilities] Capabilities": 0,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000009c0",
+  "[bool] DefinesCapabilities": false,
+  "[int64] SourceAssetId": -1,
+  "[int] State": 3
 }

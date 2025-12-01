@@ -1,12 +1,11 @@
 {
-  "[CoordinateFrame] CFrame": "00-0.600000024100010001",
-  "[bool] Visible": false,
   "[BinaryString] AttributesSerialize": "",
-  "[SecurityCapabilities] Capabilities": "0",
-  "[bool] DefinesCapabilities": false,
-  "[UniqueId] HistoryId": "00000000000000000000000000000000",
-  "[string] Name": "FaceFrontAttachment",
-  "[int64] SourceAssetId": -1,
   "[BinaryString] Tags": "",
-  "[UniqueId] UniqueId": "139ed88be4110867093f1700000008f2"
+  "[CoordinateFrame] CFrame": [0, 0, -0.6, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+  "[SecurityCapabilities] Capabilities": 0,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000008f2",
+  "[bool] DefinesCapabilities": false,
+  "[bool] Visible": false,
+  "[int64] SourceAssetId": -1
 }

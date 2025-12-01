@@ -1,14 +1,13 @@
 {
-  "[UDim] PaddingBottom": "08",
-  "[UDim] PaddingLeft": "08",
-  "[UDim] PaddingRight": "08",
-  "[UDim] PaddingTop": "08",
   "[BinaryString] AttributesSerialize": "",
-  "[SecurityCapabilities] Capabilities": "0",
-  "[bool] DefinesCapabilities": false,
-  "[UniqueId] HistoryId": "00000000000000000000000000000000",
-  "[string] Name": "UIPadding",
-  "[int64] SourceAssetId": -1,
   "[BinaryString] Tags": "",
-  "[UniqueId] UniqueId": "5458d6fbebe95e02093f0635000003b4"
+  "[SecurityCapabilities] Capabilities": 0,
+  "[UDim] PaddingBottom": [0, 8],
+  "[UDim] PaddingLeft": [0, 8],
+  "[UDim] PaddingRight": [0, 8],
+  "[UDim] PaddingTop": [0, 8],
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[UniqueId] UniqueId": "5458d6fbebe95e02093f0635000003b4",
+  "[bool] DefinesCapabilities": false,
+  "[int64] SourceAssetId": -1
 }

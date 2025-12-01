@@ -1,15 +1,14 @@
 {
-  "[token] AutomaticScaling": 0,
-  "[bool] AvatarGestures": false,
-  "[token] ControllerModels": 1,
-  "[bool] FadeOutViewOnCollision": true,
-  "[token] LaserPointer": 1,
   "[BinaryString] AttributesSerialize": "",
-  "[SecurityCapabilities] Capabilities": "0",
-  "[bool] DefinesCapabilities": false,
-  "[UniqueId] HistoryId": "00000000000000000000000000000000",
-  "[string] Name": "VRService",
-  "[int64] SourceAssetId": -1,
   "[BinaryString] Tags": "",
-  "[UniqueId] UniqueId": "5458d6fbebe95e02093f063500000364"
+  "[SecurityCapabilities] Capabilities": 0,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[UniqueId] UniqueId": "5458d6fbebe95e02093f063500000364",
+  "[bool] AvatarGestures": false,
+  "[bool] DefinesCapabilities": false,
+  "[bool] FadeOutViewOnCollision": true,
+  "[int64] SourceAssetId": -1,
+  "[token] AutomaticScaling": 0,
+  "[token] ControllerModels": 1,
+  "[token] LaserPointer": 1
 }

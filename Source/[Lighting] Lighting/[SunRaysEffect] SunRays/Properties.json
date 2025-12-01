@@ -1,13 +1,12 @@
 {
+  "[BinaryString] AttributesSerialize": "",
+  "[BinaryString] Tags": "",
+  "[SecurityCapabilities] Capabilities": 0,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[UniqueId] UniqueId": "5458d6fbebe95e02093f0635000003aa",
+  "[bool] DefinesCapabilities": false,
+  "[bool] Enabled": true,
   "[float] Intensity": 0.01,
   "[float] Spread": 0.1,
-  "[bool] Enabled": true,
-  "[BinaryString] AttributesSerialize": "",
-  "[SecurityCapabilities] Capabilities": "0",
-  "[bool] DefinesCapabilities": false,
-  "[UniqueId] HistoryId": "00000000000000000000000000000000",
-  "[string] Name": "SunRays",
-  "[int64] SourceAssetId": -1,
-  "[BinaryString] Tags": "",
-  "[UniqueId] UniqueId": "5458d6fbebe95e02093f0635000003aa"
+  "[int64] SourceAssetId": -1
 }

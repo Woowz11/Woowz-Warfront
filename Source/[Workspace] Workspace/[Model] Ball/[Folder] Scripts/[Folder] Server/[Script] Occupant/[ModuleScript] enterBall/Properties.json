@@ -1,13 +1,12 @@
 {
+  "[BinaryString] AttributesSerialize": "",
+  "[BinaryString] Tags": "",
   "[Content] LinkedSource": "",
   "[ProtectedString] Source": "local ball = script.Parent.Parent.Parent.Parent\nlocal driverSeat = ball.DriverSeat\n\n-- Logic for player entering the ball\nlocal function enterBall(player: Player)\n\tlocal character = player.Character\n\tif not character then\n\t\treturn\n\tend\n\n\tif driverSeat.Occupant then\n\t\treturn\n\tend\n\n\tlocal humanoid = character:FindFirstChildOfClass(\"Humanoid\")\n\tassert(humanoid, \"No humanoid found!\")\n\n\t-- Force a character to sit in the ball\n\tdriverSeat:Sit(humanoid)\n\n\t-- Disable collisions\n\tfor _, part in character:GetDescendants() do\n\t\tif part:IsA(\"BasePart\") then\n\t\t\tlocal noCollisionConstraint = Instance.new(\"NoCollisionConstraint\")\n\t\t\tnoCollisionConstraint.Part0 = ball.Exterior.CollisionBall\n\t\t\tnoCollisionConstraint.Part1 = part\n\t\t\tnoCollisionConstraint.Parent = ball.NoCollisionConstraints\n\t\tend\n\tend\n\n\t-- Update network owner of the ball\n\tball.PrimaryPart:SetNetworkOwner(player)\nend\n\nreturn enterBall\n",
-  "[string] ScriptGuid": "{c5d076a2-a94a-4bb1-a010-02b46fa48837}",
-  "[BinaryString] AttributesSerialize": "",
-  "[SecurityCapabilities] Capabilities": "0",
-  "[bool] DefinesCapabilities": false,
+  "[SecurityCapabilities] Capabilities": 0,
   "[UniqueId] HistoryId": "00000000000000000000000000000000",
-  "[string] Name": "enterBall",
+  "[UniqueId] UniqueId": "139ed88be4110867093f1700000009e5",
+  "[bool] DefinesCapabilities": false,
   "[int64] SourceAssetId": -1,
-  "[BinaryString] Tags": "",
-  "[UniqueId] UniqueId": "139ed88be4110867093f1700000009e5"
+  "[string] ScriptGuid": "{c5d076a2-a94a-4bb1-a010-02b46fa48837}"
 }

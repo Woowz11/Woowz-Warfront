@@ -1,17 +1,16 @@
 {
-  "[bool] ResetPlayerGuiOnSpawn": true,
-  "[token] RtlTextSupport": 0,
-  "[token] ScreenOrientation": 4,
-  "[bool] ShowDevelopmentGui": true,
+  "[BinaryString] AttributesSerialize": "",
+  "[BinaryString] Tags": "",
   "[Ref] StudioDefaultStyleSheet": "null",
   "[Ref] StudioInsertWidgetLayerCollectorAutoLinkStyleSheet": "null",
-  "[token] VirtualCursorMode": 0,
-  "[BinaryString] AttributesSerialize": "",
-  "[SecurityCapabilities] Capabilities": "0",
-  "[bool] DefinesCapabilities": false,
+  "[SecurityCapabilities] Capabilities": 0,
   "[UniqueId] HistoryId": "00000000000000000000000000000000",
-  "[string] Name": "StarterGui",
+  "[UniqueId] UniqueId": "5458d6fbebe95e02093f063500000350",
+  "[bool] DefinesCapabilities": false,
+  "[bool] ResetPlayerGuiOnSpawn": true,
+  "[bool] ShowDevelopmentGui": true,
   "[int64] SourceAssetId": -1,
-  "[BinaryString] Tags": "",
-  "[UniqueId] UniqueId": "5458d6fbebe95e02093f063500000350"
+  "[token] RtlTextSupport": 0,
+  "[token] ScreenOrientation": 4,
+  "[token] VirtualCursorMode": 0
 }

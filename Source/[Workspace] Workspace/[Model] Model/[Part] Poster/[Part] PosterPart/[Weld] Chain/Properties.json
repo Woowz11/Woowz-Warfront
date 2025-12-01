@@ -1,15 +1,14 @@
 {
-  "[CoordinateFrame] C0": "4.57763672e-0500.05908203121.00000083001.86264559e-091.00000072-3.72528919e-090-1.11022302e-161.00000048",
-  "[CoordinateFrame] C1": "-0.157028198-0.6983489990.851013184-0.999999285-1.97165789e-070.00145757198-1.97487807e-071.00000083-2.20507147e-07-0.00145757198-2.20794078e-07-0.999999046",
-  "[bool] Enabled": true,
-  "[Ref] Part0": "RBXA5310A0C5FDE4D5BADC0C1B94A6F3905",
-  "[Ref] Part1": "null",
   "[BinaryString] AttributesSerialize": "",
-  "[SecurityCapabilities] Capabilities": "0",
-  "[bool] DefinesCapabilities": false,
-  "[UniqueId] HistoryId": "00000000000000000000000000000000",
-  "[string] Name": "Chain",
-  "[int64] SourceAssetId": -1,
   "[BinaryString] Tags": "",
-  "[UniqueId] UniqueId": "139ed88be4110867093f170000000b36"
+  "[CoordinateFrame] C0": [4.577637E-05, 0, 0.05908203, 1.000001, 0, 0, 1.862646E-09, 1.000001, -3.725289E-09, 0, -1.110223E-16, 1],
+  "[CoordinateFrame] C1": [-0.1570282, -0.698349, 0.8510132, -0.9999993, -1.971658E-07, 0.001457572, -1.974878E-07, 1.000001, -2.205071E-07, -0.001457572, -2.207941E-07, -0.999999],
+  "[Ref] Part0": "[Workspace] Workspace/[Model] Model/[Part] Poster/[Part] PosterPart",
+  "[Ref] Part1": "null",
+  "[SecurityCapabilities] Capabilities": 0,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[UniqueId] UniqueId": "139ed88be4110867093f170000000b36",
+  "[bool] DefinesCapabilities": false,
+  "[bool] Enabled": true,
+  "[int64] SourceAssetId": -1
 }

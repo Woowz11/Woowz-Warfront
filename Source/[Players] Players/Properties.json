@@ -1,16 +1,15 @@
 {
+  "[BinaryString] AttributesSerialize": "",
+  "[BinaryString] Tags": "",
+  "[SecurityCapabilities] Capabilities": 0,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[UniqueId] UniqueId": "5458d6fbebe95e02093f06350000033e",
   "[bool] BanningEnabled": true,
   "[bool] CharacterAutoLoads": true,
-  "[int] MaxPlayersInternal": 30,
-  "[int] PreferredPlayersInternal": 30,
-  "[float] RespawnTime": 3.0,
-  "[bool] UseStrafingAnimations": false,
-  "[BinaryString] AttributesSerialize": "",
-  "[SecurityCapabilities] Capabilities": "0",
   "[bool] DefinesCapabilities": false,
-  "[UniqueId] HistoryId": "00000000000000000000000000000000",
-  "[string] Name": "Players",
+  "[bool] UseStrafingAnimations": false,
+  "[float] RespawnTime": 3.0,
   "[int64] SourceAssetId": -1,
-  "[BinaryString] Tags": "",
-  "[UniqueId] UniqueId": "5458d6fbebe95e02093f06350000033e"
+  "[int] MaxPlayersInternal": 30,
+  "[int] PreferredPlayersInternal": 30
 }

@@ -1,12 +1,11 @@
 {
-  "[CoordinateFrame] CFrame": "0-10.5100010001",
-  "[bool] Visible": false,
   "[BinaryString] AttributesSerialize": "",
-  "[SecurityCapabilities] Capabilities": "0",
-  "[bool] DefinesCapabilities": false,
-  "[UniqueId] HistoryId": "00000000000000000000000000000000",
-  "[string] Name": "WaistBackAttachment",
-  "[int64] SourceAssetId": -1,
   "[BinaryString] Tags": "",
-  "[UniqueId] UniqueId": "139ed88be4110867093f170000000906"
+  "[CoordinateFrame] CFrame": [0, -1, 0.5, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+  "[SecurityCapabilities] Capabilities": 0,
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[UniqueId] UniqueId": "139ed88be4110867093f170000000906",
+  "[bool] DefinesCapabilities": false,
+  "[bool] Visible": false,
+  "[int64] SourceAssetId": -1
 }

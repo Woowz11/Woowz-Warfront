@@ -1,11 +1,10 @@
 {
-  "[UDim] CornerRadius": "012",
   "[BinaryString] AttributesSerialize": "",
-  "[SecurityCapabilities] Capabilities": "0",
-  "[bool] DefinesCapabilities": false,
-  "[UniqueId] HistoryId": "00000000000000000000000000000000",
-  "[string] Name": "UICorner",
-  "[int64] SourceAssetId": -1,
   "[BinaryString] Tags": "",
-  "[UniqueId] UniqueId": "5458d6fbebe95e02093f0635000003b3"
+  "[SecurityCapabilities] Capabilities": 0,
+  "[UDim] CornerRadius": [0, 12],
+  "[UniqueId] HistoryId": "00000000000000000000000000000000",
+  "[UniqueId] UniqueId": "5458d6fbebe95e02093f0635000003b3",
+  "[bool] DefinesCapabilities": false,
+  "[int64] SourceAssetId": -1
 }
