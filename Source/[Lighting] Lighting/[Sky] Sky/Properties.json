@@ -1,6 +1,6 @@
 {
-  "[bool] CelestialBodiesShown": "true",
-  "[float] MoonAngularSize": "11",
+  "[bool] CelestialBodiesShown": true,
+  "[float] MoonAngularSize": 11.0,
   "[Content] MoonTextureId": "rbxassetid://6444320592",
   "[Content] SkyboxBk": "rbxassetid://6444884337",
   "[Content] SkyboxDn": "rbxassetid://6444884785",
@@ -9,15 +9,15 @@
   "[Vector3] SkyboxOrientation": "000",
   "[Content] SkyboxRt": "rbxassetid://6444884337",
   "[Content] SkyboxUp": "rbxassetid://6412503613",
-  "[int] StarCount": "3000",
-  "[float] SunAngularSize": "11",
+  "[int] StarCount": 3000,
+  "[float] SunAngularSize": 11.0,
   "[Content] SunTextureId": "rbxassetid://6196665106",
   "[BinaryString] AttributesSerialize": "",
   "[SecurityCapabilities] Capabilities": "0",
-  "[bool] DefinesCapabilities": "false",
+  "[bool] DefinesCapabilities": false,
   "[UniqueId] HistoryId": "00000000000000000000000000000000",
   "[string] Name": "Sky",
-  "[int64] SourceAssetId": "332039975",
+  "[int64] SourceAssetId": 332039975,
   "[BinaryString] Tags": "",
   "[UniqueId] UniqueId": "5458d6fbebe95e02093f0635000003a9"
 }

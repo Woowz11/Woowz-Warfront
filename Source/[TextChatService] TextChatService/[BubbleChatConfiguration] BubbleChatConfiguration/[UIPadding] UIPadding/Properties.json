@@ -5,10 +5,10 @@
   "[UDim] PaddingTop": "08",
   "[BinaryString] AttributesSerialize": "",
   "[SecurityCapabilities] Capabilities": "0",
-  "[bool] DefinesCapabilities": "false",
+  "[bool] DefinesCapabilities": false,
   "[UniqueId] HistoryId": "00000000000000000000000000000000",
   "[string] Name": "UIPadding",
-  "[int64] SourceAssetId": "-1",
+  "[int64] SourceAssetId": -1,
   "[BinaryString] Tags": "",
   "[UniqueId] UniqueId": "5458d6fbebe95e02093f0635000003b4"
 }

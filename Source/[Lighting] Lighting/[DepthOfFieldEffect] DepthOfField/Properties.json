@@ -1,15 +1,15 @@
 {
-  "[float] FarIntensity": "0.100000001",
-  "[float] FocusDistance": "0.0500000007",
-  "[float] InFocusRadius": "30",
-  "[float] NearIntensity": "0.75",
-  "[bool] Enabled": "false",
+  "[float] FarIntensity": 0.1,
+  "[float] FocusDistance": 0.05,
+  "[float] InFocusRadius": 30.0,
+  "[float] NearIntensity": 0.75,
+  "[bool] Enabled": false,
   "[BinaryString] AttributesSerialize": "",
   "[SecurityCapabilities] Capabilities": "0",
-  "[bool] DefinesCapabilities": "false",
+  "[bool] DefinesCapabilities": false,
   "[UniqueId] HistoryId": "00000000000000000000000000000000",
   "[string] Name": "DepthOfField",
-  "[int64] SourceAssetId": "-1",
+  "[int64] SourceAssetId": -1,
   "[BinaryString] Tags": "",
   "[UniqueId] UniqueId": "5458d6fbebe95e02093f0635000003ad"
 }

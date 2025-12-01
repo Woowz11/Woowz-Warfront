@@ -37,15 +37,15 @@
   "[string] SlateName": "Slate",
   "[string] SmoothPlasticName": "SmoothPlastic",
   "[string] SnowName": "Snow",
-  "[bool] Use2022MaterialsXml": "true",
+  "[bool] Use2022MaterialsXml": true,
   "[string] WoodName": "Wood",
   "[string] WoodPlanksName": "WoodPlanks",
   "[BinaryString] AttributesSerialize": "",
   "[SecurityCapabilities] Capabilities": "0",
-  "[bool] DefinesCapabilities": "false",
+  "[bool] DefinesCapabilities": false,
   "[UniqueId] HistoryId": "00000000000000000000000000000000",
   "[string] Name": "MaterialService",
-  "[int64] SourceAssetId": "-1",
+  "[int64] SourceAssetId": -1,
   "[BinaryString] Tags": "",
   "[UniqueId] UniqueId": "5458d6fbebe95e02093f063500000344"
 }

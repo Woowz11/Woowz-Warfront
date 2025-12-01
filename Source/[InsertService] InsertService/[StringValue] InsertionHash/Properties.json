@@ -2,10 +2,10 @@
   "[string] Value": "{B741F6B0-3C91-4779-9883-1A01BBE33D2C}",
   "[BinaryString] AttributesSerialize": "",
   "[SecurityCapabilities] Capabilities": "0",
-  "[bool] DefinesCapabilities": "false",
+  "[bool] DefinesCapabilities": false,
   "[UniqueId] HistoryId": "00000000000000000000000000000000",
   "[string] Name": "InsertionHash",
-  "[int64] SourceAssetId": "-1",
+  "[int64] SourceAssetId": -1,
   "[BinaryString] Tags": "",
   "[UniqueId] UniqueId": "5458d6fbebe95e02093f0635000003a8"
 }
