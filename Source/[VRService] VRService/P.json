@@ -6,7 +6,7 @@
   "Enum-ControllerModels"            : "Transparent",
   "Enum-LaserPointer"                : "Pointer",
   "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "VRService",
   "String-Tags"                      : null,

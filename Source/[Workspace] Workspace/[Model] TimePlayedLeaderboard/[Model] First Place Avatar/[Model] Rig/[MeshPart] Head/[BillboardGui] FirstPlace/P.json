@@ -21,7 +21,7 @@
   "Ref-Adornee"                      : null,
   "Ref-PlayerToHideFrom"             : null,
   "Ref-RootLocalizationTable"        : null,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "FirstPlace",
   "String-Tags"                      : null,

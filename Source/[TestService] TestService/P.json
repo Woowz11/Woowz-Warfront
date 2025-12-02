@@ -10,7 +10,7 @@
   "Double-Timeout"                      : 10.0,
   "Int-NumberOfPlayers"                 : 0,
   "Int64-SourceAssetId"                 : -1,
-  "SecurityCapabilities-Capabilities"   : "0",
+  "SecurityCapabilities-Capabilities"   : "",
   "String-AttributesSerialize"          : "System.Byte[]",
   "String-Description"                  : "",
   "String-Name"                         : "TestService",

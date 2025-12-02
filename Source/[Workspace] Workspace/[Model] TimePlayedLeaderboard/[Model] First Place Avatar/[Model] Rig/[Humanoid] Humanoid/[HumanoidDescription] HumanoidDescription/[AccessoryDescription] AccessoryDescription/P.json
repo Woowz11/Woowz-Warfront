@@ -7,7 +7,7 @@
   "Int64-AssetId"                    : 607702162,
   "Int64-SourceAssetId"              : -1,
   "Ref-Instance"                     : null,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "AccessoryDescription",
   "String-Tags"                      : null,

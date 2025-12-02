@@ -18,7 +18,7 @@
     [-1.192094E-07, -2.980235E-08, -1]
   ],
   "Ref-PrimaryPart"                  : null,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "SharedString-ModelMeshData"       : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
   "SharedString-SlimHash"            : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
   "String-AttributesSerialize"       : "System.Byte[]",

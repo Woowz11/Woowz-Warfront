@@ -5,7 +5,7 @@
   "Int64-AssetId"                    : 12995020128,
   "Int64-SourceAssetId"              : -1,
   "Ref-Instance"                     : null,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-HeadShape"                 : "",
   "String-Name"                      : "BodyPartDescription",

@@ -2,7 +2,7 @@
   "Bool-DefinesCapabilities"         : false,
   "Double-Value"                     : 1.0,
   "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "BodyHeightScale",
   "String-Tags"                      : null,

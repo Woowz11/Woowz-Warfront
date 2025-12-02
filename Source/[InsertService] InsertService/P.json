@@ -3,7 +3,7 @@
   "Bool-AllowInsertFreeModels"       : false,
   "Bool-DefinesCapabilities"         : false,
   "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "InsertService",
   "String-Tags"                      : null,

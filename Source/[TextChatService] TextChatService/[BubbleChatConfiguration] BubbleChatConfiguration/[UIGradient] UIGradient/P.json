@@ -1,11 +1,17 @@
 {
   "Bool-DefinesCapabilities"         : false,
   "Bool-Enabled"                     : false,
-  "ColorSequence-Color"              : "0 1 1 1 0 1 1 1 1 0",
+  "ColorSequence-Color"              : [
+    [0, 255, 255, 255, 0],
+    [1, 255, 255, 255, 0]
+  ],
   "Float-Rotation"                   : 0.0,
   "Int64-SourceAssetId"              : -1,
-  "NumberSequence-Transparency"      : "0 0 0 1 0 0",
-  "SecurityCapabilities-Capabilities": "0",
+  "NumberSequence-Transparency"      : [
+    [0, 0, 0],
+    [1, 0, 0]
+  ],
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "UIGradient",
   "String-Tags"                      : null,

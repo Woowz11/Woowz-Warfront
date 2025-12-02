@@ -8,7 +8,7 @@
   "Float-Brightness"                 : 10.0,
   "Float-Range"                      : 16.0,
   "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "SpotLight",
   "String-Tags"                      : null,

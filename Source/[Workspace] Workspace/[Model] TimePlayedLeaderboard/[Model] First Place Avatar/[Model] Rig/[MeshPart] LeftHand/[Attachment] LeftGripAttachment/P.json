@@ -8,7 +8,7 @@
     [0, 1, 1.83697E-16]
   ],
   "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "LeftGripAttachment",
   "String-Tags"                      : null,

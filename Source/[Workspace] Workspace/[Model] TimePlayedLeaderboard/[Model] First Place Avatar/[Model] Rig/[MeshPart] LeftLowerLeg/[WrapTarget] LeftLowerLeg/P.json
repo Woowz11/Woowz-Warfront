@@ -12,10 +12,10 @@
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "Content-CageMeshContent"          : "RobloxFiles.DataTypes.Content",
+  "Content-CageMeshContent"          : "https://assetdelivery.roblox.com/v1/asset/?id=12994951447",
   "Float-Stiffness"                  : 0.0,
   "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "SharedString-HSRData"             : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
   "SharedString-HSRMeshIdData"       : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
   "String-AttributesSerialize"       : "System.Byte[]",

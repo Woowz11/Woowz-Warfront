@@ -32,7 +32,12 @@
   "Float-TextSize"                      : 48.0,
   "Float-TextStrokeTransparency"        : 1.0,
   "Float-TextTransparency"              : 0.1,
-  "FontFace-FontFace"                   : "Font { Family = rbxasset://fonts/families/SourceSansPro.json, Weight = Bold, Style = Normal}",
+  "FontFace-FontFace"                   : {
+    "Family"                            : "rbxasset://fonts/families/SourceSansPro.json",
+    "Weight"                            : "Bold",
+    "Style"                             : "Normal",
+    "CachedFaceID"                      : "rbxasset://fonts/SourceSansPro-Bold.ttf"
+  },
   "Int-BorderSizePixel"                 : 1,
   "Int-LayoutOrder"                     : 0,
   "Int-MaxVisibleGraphemes"             : -1,
@@ -45,7 +50,7 @@
   "Ref-NextSelectionUp"                 : null,
   "Ref-RootLocalizationTable"           : null,
   "Ref-SelectionImageObject"            : null,
-  "SecurityCapabilities-Capabilities"   : "0",
+  "SecurityCapabilities-Capabilities"   : "",
   "String-AttributesSerialize"          : "System.Byte[]",
   "String-LocalizationMatchIdentifier"  : "",
   "String-LocalizationMatchedSourceText": "",

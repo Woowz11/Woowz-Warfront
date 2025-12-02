@@ -8,7 +8,7 @@
     [-1.224647E-16, -1.224647E-16, 1]
   ],
   "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "HairAttachment",
   "String-Tags"                      : null,

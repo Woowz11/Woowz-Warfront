@@ -18,7 +18,7 @@
   "Int64-SourceAssetId"              : -1,
   "Ref-Part0"                        : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] LeftUpperLeg",
   "Ref-Part1"                        : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] LeftLowerLeg",
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "LeftKnee",
   "String-Tags"                      : null,

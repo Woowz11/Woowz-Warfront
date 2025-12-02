@@ -18,7 +18,7 @@
   "Int64-SourceAssetId"              : -1,
   "Ref-Part0"                        : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] LeftUpperArm",
   "Ref-Part1"                        : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] LeftLowerArm",
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "LeftElbow",
   "String-Tags"                      : null,

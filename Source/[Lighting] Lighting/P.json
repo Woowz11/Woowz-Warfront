@@ -21,7 +21,7 @@
   "Float-GeographicLatitude"         : 0.0,
   "Float-ShadowSoftness"             : 0.2,
   "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "Lighting",
   "String-Tags"                      : null,

@@ -9,11 +9,16 @@
   "Double-BackgroundTransparency"    : 0.2,
   "Double-TextStrokeTransparency"    : 0.5,
   "Enum-KeyboardKeyCode"             : "Slash",
-  "FontFace-FontFace"                : "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal}",
+  "FontFace-FontFace"                : {
+    "Family"                         : "rbxasset://fonts/families/BuilderSans.json",
+    "Weight"                         : "Medium",
+    "Style"                          : "Normal",
+    "CachedFaceID"                   : "rbxasset://fonts/BuilderSans-Medium.otf"
+  },
   "Int64-SourceAssetId"              : -1,
   "Int64-TextSize"                   : 18,
   "Ref-TargetTextChannel"            : null,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "ChatInputBarConfiguration",
   "String-Tags"                      : null,

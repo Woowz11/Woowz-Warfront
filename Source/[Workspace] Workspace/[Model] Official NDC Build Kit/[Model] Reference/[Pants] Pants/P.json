@@ -2,7 +2,7 @@
   "Bool-DefinesCapabilities"         : false,
   "Color3-Color3"                    : [1, 1, 1],
   "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "Pants",
   "String-PantsTemplate"             : "http://www.roblox.com/asset/?id=10380911070",

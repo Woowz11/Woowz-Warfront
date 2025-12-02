@@ -16,7 +16,7 @@
   "Int64-SourceAssetId"              : -1,
   "Ref-Part0"                        : "[Workspace] Workspace/[Model] Official NDC Build Kit/[Folder] Symbols/[Part] Symbol_Arrow",
   "Ref-Part1"                        : "[Workspace] Workspace/[Model] Official NDC Build Kit/[Model] Platform/[Model] NDC_Logo/[Model] Letters/[Model] Logo_C/[Part] Part",
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "Snap",
   "String-Tags"                      : null,

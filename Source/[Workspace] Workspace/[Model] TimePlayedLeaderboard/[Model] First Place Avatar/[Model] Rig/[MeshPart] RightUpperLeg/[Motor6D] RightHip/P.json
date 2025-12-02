@@ -18,7 +18,7 @@
   "Int64-SourceAssetId"              : -1,
   "Ref-Part0"                        : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] LowerTorso",
   "Ref-Part1"                        : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] RightUpperLeg",
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "RightHip",
   "String-Tags"                      : null,

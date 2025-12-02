@@ -2,7 +2,7 @@
   "Bool-DefinesCapabilities"         : false,
   "Bool-Use2022MaterialsXml"         : true,
   "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AsphaltName"               : "Asphalt",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-BasaltName"                : "Basalt",

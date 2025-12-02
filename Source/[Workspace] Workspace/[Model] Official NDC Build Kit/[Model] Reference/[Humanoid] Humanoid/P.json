@@ -26,7 +26,7 @@
   "Ref-LeftLeg"                      : null,
   "Ref-RightLeg"                     : null,
   "Ref-Torso"                        : null,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-DisplayName"               : "",
   "String-Name"                      : "Humanoid",

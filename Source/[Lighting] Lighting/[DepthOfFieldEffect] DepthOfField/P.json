@@ -6,7 +6,7 @@
   "Float-InFocusRadius"              : 30.0,
   "Float-NearIntensity"              : 0.75,
   "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "DepthOfField",
   "String-Tags"                      : null,

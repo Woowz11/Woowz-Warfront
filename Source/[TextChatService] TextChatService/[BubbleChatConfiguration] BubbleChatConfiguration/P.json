@@ -12,10 +12,15 @@
   "Float-MaxDistance"                : 100.0,
   "Float-MinimizeDistance"           : 40.0,
   "Float-VerticalStudsOffset"        : 0.0,
-  "FontFace-FontFace"                : "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal}",
+  "FontFace-FontFace"                : {
+    "Family"                         : "rbxasset://fonts/families/BuilderSans.json",
+    "Weight"                         : "Medium",
+    "Style"                          : "Normal",
+    "CachedFaceID"                   : "rbxasset://fonts/BuilderSans-Medium.otf"
+  },
   "Int64-SourceAssetId"              : -1,
   "Int64-TextSize"                   : 20,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AdorneeName"               : "HumanoidRootPart",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "BubbleChatConfiguration",

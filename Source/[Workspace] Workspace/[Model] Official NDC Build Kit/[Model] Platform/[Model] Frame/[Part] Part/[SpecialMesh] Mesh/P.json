@@ -2,7 +2,7 @@
   "Bool-DefinesCapabilities"         : false,
   "Enum-MeshType"                    : "FileMesh",
   "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-MeshId"                    : "http://www.roblox.com/asset/?id=3270017",
   "String-Name"                      : "Mesh",

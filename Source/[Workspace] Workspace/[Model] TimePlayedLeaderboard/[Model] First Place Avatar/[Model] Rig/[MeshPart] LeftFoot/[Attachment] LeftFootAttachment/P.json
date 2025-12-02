@@ -8,7 +8,7 @@
     [1.214789E-13, 8.081567E-07, 1]
   ],
   "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "LeftFootAttachment",
   "String-Tags"                      : null,

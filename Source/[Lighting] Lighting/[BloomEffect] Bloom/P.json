@@ -5,7 +5,7 @@
   "Float-Size"                       : 24.0,
   "Float-Threshold"                  : 2.0,
   "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "Bloom",
   "String-Tags"                      : null,

@@ -2,7 +2,7 @@
   "Bool-DefinesCapabilities"         : false,
   "Int64-SourceAssetId"              : -1,
   "Ref-ParentUnsafe"                 : null,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "FilteredSelection",
   "String-Tags"                      : null,

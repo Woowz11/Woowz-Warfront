@@ -19,7 +19,7 @@
   "Int64-SourceAssetId"              : -1,
   "Int64-SwimAnimation"              : 2510240941,
   "Int64-WalkAnimation"              : 2510242378,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-EmotesDataInternal"        : "",
   "String-EquippedEmotesDataInternal": "",

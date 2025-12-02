@@ -10,10 +10,15 @@
   "Enum-VerticalAlignment"           : "Top",
   "Float-HeightScale"                : 1.0,
   "Float-WidthScale"                 : 1.0,
-  "FontFace-FontFace"                : "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Medium, Style = Normal}",
+  "FontFace-FontFace"                : {
+    "Family"                         : "rbxasset://fonts/families/BuilderSans.json",
+    "Weight"                         : "Medium",
+    "Style"                          : "Normal",
+    "CachedFaceID"                   : "rbxasset://fonts/BuilderSans-Medium.otf"
+  },
   "Int64-SourceAssetId"              : -1,
   "Int64-TextSize"                   : 18,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "ChatWindowConfiguration",
   "String-Tags"                      : null,

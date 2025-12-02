@@ -2,7 +2,7 @@
   "Bool-DefinesCapabilities"         : false,
   "Enum-AvatarType"                  : "R15",
   "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "DefaultAvatarRules",
   "String-Tags"                      : null,

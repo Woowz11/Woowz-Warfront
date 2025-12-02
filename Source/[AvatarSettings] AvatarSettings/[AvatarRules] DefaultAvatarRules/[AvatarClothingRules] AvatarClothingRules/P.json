@@ -27,7 +27,7 @@
   "Int64-CustomSweaterAccessoryId"           : 0,
   "Int64-CustomTShirtAccessoryId"            : 0,
   "Int64-SourceAssetId"                      : -1,
-  "SecurityCapabilities-Capabilities"        : "0",
+  "SecurityCapabilities-Capabilities"        : "",
   "String-AttributesSerialize"               : "System.Byte[]",
   "String-Name"                              : "AvatarClothingRules",
   "String-Tags"                              : null,

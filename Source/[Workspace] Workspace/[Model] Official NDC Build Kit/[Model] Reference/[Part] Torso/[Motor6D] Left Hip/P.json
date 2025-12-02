@@ -18,7 +18,7 @@
   "Int64-SourceAssetId"              : -1,
   "Ref-Part0"                        : "[Workspace] Workspace/[Model] Official NDC Build Kit/[Model] Reference/[Part] Torso",
   "Ref-Part1"                        : "[Workspace] Workspace/[Model] Official NDC Build Kit/[Model] Reference/[Part] Left Leg",
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "Left Hip",
   "String-Tags"                      : null,

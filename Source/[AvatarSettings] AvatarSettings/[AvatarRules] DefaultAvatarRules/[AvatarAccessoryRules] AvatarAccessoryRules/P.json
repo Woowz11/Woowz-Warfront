@@ -22,7 +22,7 @@
   "Int64-CustomShoulderAccessoryId"    : 0,
   "Int64-CustomWaistAccessoryId"       : 0,
   "Int64-SourceAssetId"                : -1,
-  "SecurityCapabilities-Capabilities"  : "0",
+  "SecurityCapabilities-Capabilities"  : "",
   "String-AttributesSerialize"         : "System.Byte[]",
   "String-Name"                        : "AvatarAccessoryRules",
   "String-Tags"                        : null,

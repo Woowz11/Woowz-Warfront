@@ -8,7 +8,7 @@
     [-2.449294E-16, 5.343782E-24, 1]
   ],
   "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "WaistBackAttachment",
   "String-Tags"                      : null,

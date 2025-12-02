@@ -21,7 +21,11 @@
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "Color3uint8-Color3uint8"                    : "/vO7",
+  "Color3uint8-Color3uint8"                    : [
+    254,
+    243,
+    187
+  ],
   "Enum-BackSurface"                           : "Spawn",
   "Enum-BackSurfaceInput"                      : "_Action3",
   "Enum-BottomSurface"                         : "Spawn",
@@ -56,7 +60,7 @@
   "Int-RootPriority"                           : 0,
   "Int64-SourceAssetId"                        : 7703627073,
   "PhysicalProperties-CustomPhysicalProperties": null,
-  "SecurityCapabilities-Capabilities"          : "0",
+  "SecurityCapabilities-Capabilities"          : "",
   "String-AttributesSerialize"                 : "System.Byte[]",
   "String-CollisionGroup"                      : "Default",
   "String-MaterialVariantSerialized"           : "",

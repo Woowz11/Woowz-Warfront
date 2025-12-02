@@ -8,10 +8,15 @@
   "Color3-TextStrokeColor3"          : [0, 0, 0],
   "Double-BackgroundTransparency"    : 0.0,
   "Double-TextStrokeTransparency"    : 1.0,
-  "FontFace-FontFace"                : "Font { Family = rbxasset://fonts/families/BuilderSans.json, Weight = Bold, Style = Normal}",
+  "FontFace-FontFace"                : {
+    "Family"                         : "rbxasset://fonts/families/BuilderSans.json",
+    "Weight"                         : "Bold",
+    "Style"                          : "Normal",
+    "CachedFaceID"                   : "rbxasset://fonts/BuilderSans-Bold.otf"
+  },
   "Int64-SourceAssetId"              : -1,
   "Int64-TextSize"                   : 18,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "ChannelTabsConfiguration",
   "String-Tags"                      : null,

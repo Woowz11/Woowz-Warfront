@@ -56,7 +56,7 @@
   ],
   "Ref-CurrentCamera"                   : "[Workspace] Workspace/[Camera] Camera",
   "Ref-PrimaryPart"                     : null,
-  "SecurityCapabilities-Capabilities"   : "0",
+  "SecurityCapabilities-Capabilities"   : "",
   "SharedString-ModelMeshData"          : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
   "SharedString-SlimHash"               : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
   "String-AttributesSerialize"          : "System.Byte[]",

@@ -4,7 +4,7 @@
   "Enum-DefaultDistanceAttenuation"  : "Inverse",
   "Enum-UseAudioApi"                 : "Enabled",
   "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "VoiceChatService",
   "String-Tags"                      : null,

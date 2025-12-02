@@ -23,7 +23,7 @@
   "Int64-SourceAssetId"              : -1,
   "Ref-Adornee"                      : null,
   "Ref-RootLocalizationTable"        : null,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "NoAPIServices",
   "String-Tags"                      : null,

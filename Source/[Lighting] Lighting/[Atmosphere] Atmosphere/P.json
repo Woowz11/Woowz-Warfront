@@ -7,7 +7,7 @@
   "Float-Haze"                       : 0.0,
   "Float-Offset"                     : 0.25,
   "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "Atmosphere",
   "String-Tags"                      : null,

@@ -1,8 +1,8 @@
 {
   "Bool-DefinesCapabilities"         : false,
   "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "0",
-  "String-AnimationId"               : "rbxassetid://10714352626",
+  "SecurityCapabilities-Capabilities": "",
+  "String-AnimationId"               : "https://www.roblox.com/library/10714352626",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "AnimationToPlay",
   "String-Tags"                      : null,

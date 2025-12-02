@@ -25,9 +25,13 @@
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "Color3uint8-Color3uint8"                    : "DWms",
-  "Content-MeshContent"                        : "RobloxFiles.DataTypes.Content",
-  "Content-TextureContent"                     : "RobloxFiles.DataTypes.Content",
+  "Color3uint8-Color3uint8"                    : [
+    13,
+    105,
+    172
+  ],
+  "Content-MeshContent"                        : "https://assetdelivery.roblox.com/v1/asset/?id=12994951537",
+  "Content-TextureContent"                     : "",
   "Enum-BackSurface"                           : "Spawn",
   "Enum-BackSurfaceInput"                      : "_Action3",
   "Enum-BottomSurface"                         : "Spawn",
@@ -65,7 +69,7 @@
   "Int-VertexCount"                            : 839,
   "Int64-SourceAssetId"                        : -1,
   "PhysicalProperties-CustomPhysicalProperties": null,
-  "SecurityCapabilities-Capabilities"          : "0",
+  "SecurityCapabilities-Capabilities"          : "",
   "SharedString-AeroMeshData"                  : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
   "SharedString-PhysicalConfigData"            : "Key: +qv2o0HSW+htH+ALwYQpiw==",
   "String-AttributesSerialize"                 : "System.Byte[]",

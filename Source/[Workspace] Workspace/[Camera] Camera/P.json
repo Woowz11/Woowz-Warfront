@@ -20,7 +20,7 @@
   "Float-HeadScale"                  : 1.0,
   "Int64-SourceAssetId"              : -1,
   "Ref-CameraSubject"                : null,
-  "SecurityCapabilities-Capabilities": "0",
+  "SecurityCapabilities-Capabilities": "",
   "String-AttributesSerialize"       : "System.Byte[]",
   "String-Name"                      : "Camera",
   "String-Tags"                      : null,
