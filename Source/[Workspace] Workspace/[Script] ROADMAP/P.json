@@ -1,0 +1,14 @@
+{
+  "  B - DefinesCapabilities": false,
+  "  B - Disabled"           : true,
+  "  E - RunContext"         : "Legacy",
+  "  L - SourceAssetId"      : -1,
+  "  S - AttributesSerialize": "System.Byte[]",
+  "  S - LinkedSource"       : "",
+  "  S - Name"               : "ROADMAP",
+  "  S - ScriptGuid"         : "{F9E52305-9E34-4071-A8E0-8C2E4D0E67F5}",
+  "  S - Tags"               : null,
+  " ID - HistoryId"          : "00000000000000000000000000000000",
+  " ID - UniqueId"           : "679240ef06334e960940dd7700002206",
+  " SC - Capabilities"       : ""
+}
