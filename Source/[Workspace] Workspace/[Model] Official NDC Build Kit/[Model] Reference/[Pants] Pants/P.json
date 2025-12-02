@@ -1,12 +1,12 @@
 {
-  "Bool-DefinesCapabilities"         : false,
-  "Color3-Color3"                    : [1, 1, 1],
-  "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "",
-  "String-AttributesSerialize"       : "System.Byte[]",
-  "String-Name"                      : "Pants",
-  "String-PantsTemplate"             : "http://www.roblox.com/asset/?id=10380911070",
-  "String-Tags"                      : null,
-  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
-  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000be3"
+  "  B - DefinesCapabilities": false,
+  "  L - SourceAssetId"      : -1,
+  "  S - AttributesSerialize": "System.Byte[]",
+  "  S - Name"               : "Pants",
+  "  S - PantsTemplate"      : "http://www.roblox.com/asset/?id=10380911070",
+  "  S - Tags"               : null,
+  " C3 - Color3"             : [1, 1, 1],
+  " ID - HistoryId"          : "00000000000000000000000000000000",
+  " ID - UniqueId"           : "679240ef06334e960940dd7700000be3",
+  " SC - Capabilities"       : ""
 }

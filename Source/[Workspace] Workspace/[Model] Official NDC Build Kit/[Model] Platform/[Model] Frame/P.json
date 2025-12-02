@@ -1,30 +1,30 @@
 {
-  "Bool-DefinesCapabilities"         : false,
-  "Bool-NeedsPivotMigration"         : false,
-  "CFrame-ModelMeshCFrame"           : [
+  "  B - DefinesCapabilities": false,
+  "  B - NeedsPivotMigration": false,
+  "  E - LevelOfDetail"      : "Automatic",
+  "  E - ModelStreamingMode" : "Default",
+  "  F - ScaleFactor"        : 1.0,
+  "  L - SourceAssetId"      : -1,
+  "  S - AttributesSerialize": "System.Byte[]",
+  "  S - Name"               : "Frame",
+  "  S - Tags"               : null,
+  " CF - ModelMeshCFrame"    : [
     [0, 0, 0],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "Enum-LevelOfDetail"               : "Automatic",
-  "Enum-ModelStreamingMode"          : "Default",
-  "Float-ScaleFactor"                : 1.0,
-  "Int64-SourceAssetId"              : -1,
-  "OptionalCFrame-WorldPivotData"    : [
+  " ID - HistoryId"          : "00000000000000000000000000000000",
+  " ID - UniqueId"           : "679240ef06334e960940dd7700000c64",
+  " SC - Capabilities"       : "",
+  " V3 - ModelMeshSize"      : [0, 0, 0],
+  " sS - ModelMeshData"      : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
+  " sS - SlimHash"           : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
+  "REF - PrimaryPart"        : null,
+  "oCF - WorldPivotData"     : [
     [-28.05469, 1.75, -32.70258],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
-  ],
-  "Ref-PrimaryPart"                  : null,
-  "SecurityCapabilities-Capabilities": "",
-  "SharedString-ModelMeshData"       : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
-  "SharedString-SlimHash"            : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
-  "String-AttributesSerialize"       : "System.Byte[]",
-  "String-Name"                      : "Frame",
-  "String-Tags"                      : null,
-  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
-  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000c64",
-  "Vector3-ModelMeshSize"            : [0, 0, 0]
+  ]
 }

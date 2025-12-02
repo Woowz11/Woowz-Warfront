@@ -1,10 +1,10 @@
 {
-  "Bool-DefinesCapabilities"         : false,
-  "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "",
-  "String-AttributesSerialize"       : "System.Byte[]",
-  "String-Name"                      : "ConfigureServerService",
-  "String-Tags"                      : null,
-  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
-  "UniqueId-UniqueId"                : "1c3e19a69237e73d0940ba7100000374"
+  "  B - DefinesCapabilities": false,
+  "  L - SourceAssetId"      : -1,
+  "  S - AttributesSerialize": "System.Byte[]",
+  "  S - Name"               : "ConfigureServerService",
+  "  S - Tags"               : null,
+  " ID - HistoryId"          : "00000000000000000000000000000000",
+  " ID - UniqueId"           : "1c3e19a69237e73d0940ba7100000374",
+  " SC - Capabilities"       : ""
 }

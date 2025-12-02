@@ -1,11 +1,11 @@
 {
-  "Bool-DefinesCapabilities"         : false,
-  "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "",
-  "String-AttributesSerialize"       : "System.Byte[]",
-  "String-Name"                      : "ThreeDTextParams",
-  "String-Tags"                      : null,
-  "String-Value"                     : "{\"fontId\":\"BalooRegular\",\"up\":3,\"color\":\"1.000000,1.000000,1.000000\",\"text\":\"TOP TIME PLAYED LEADERBOARD\",\"leading\":0,\"thickness\":0.3,\"zAlign\":1,\"partMode\":0,\"scale\":1.6,\"right\":1,\"material\":16,\"tracking\":0,\"xAlign\":1}",
-  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
-  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000a8c"
+  "  B - DefinesCapabilities": false,
+  "  L - SourceAssetId"      : -1,
+  "  S - AttributesSerialize": "System.Byte[]",
+  "  S - Name"               : "ThreeDTextParams",
+  "  S - Tags"               : null,
+  "  S - Value"              : "{\"fontId\":\"BalooRegular\",\"up\":3,\"color\":\"1.000000,1.000000,1.000000\",\"text\":\"TOP TIME PLAYED LEADERBOARD\",\"leading\":0,\"thickness\":0.3,\"zAlign\":1,\"partMode\":0,\"scale\":1.6,\"right\":1,\"material\":16,\"tracking\":0,\"xAlign\":1}",
+  " ID - HistoryId"          : "00000000000000000000000000000000",
+  " ID - UniqueId"           : "679240ef06334e960940dd7700000a8c",
+  " SC - Capabilities"       : ""
 }

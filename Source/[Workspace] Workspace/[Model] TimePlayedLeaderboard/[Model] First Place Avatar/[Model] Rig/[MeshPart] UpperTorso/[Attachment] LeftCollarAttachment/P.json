@@ -1,17 +1,17 @@
 {
-  "Bool-DefinesCapabilities"         : false,
-  "Bool-Visible"                     : false,
-  "CFrame-CFrame"                    : [
+  "  B - DefinesCapabilities": false,
+  "  B - Visible"            : false,
+  "  L - SourceAssetId"      : -1,
+  "  S - AttributesSerialize": "System.Byte[]",
+  "  S - Name"               : "LeftCollarAttachment",
+  "  S - Tags"               : null,
+  " CF - CFrame"             : [
     [-0.7133372, 0.9192796, 0.01924782],
     [1, 5.343782E-24, 2.449294E-16],
     [-5.343782E-24, 1, -5.343782E-24],
     [-2.449294E-16, 5.343782E-24, 1]
   ],
-  "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "",
-  "String-AttributesSerialize"       : "System.Byte[]",
-  "String-Name"                      : "LeftCollarAttachment",
-  "String-Tags"                      : null,
-  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
-  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000af0"
+  " ID - HistoryId"          : "00000000000000000000000000000000",
+  " ID - UniqueId"           : "679240ef06334e960940dd7700000af0",
+  " SC - Capabilities"       : ""
 }

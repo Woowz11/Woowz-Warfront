@@ -1,27 +1,27 @@
 {
-  "Bool-DefinesCapabilities"         : false,
-  "Bool-Enabled"                     : true,
-  "CFrame-C0"                        : [
+  "  B - DefinesCapabilities": false,
+  "  B - Enabled"            : true,
+  "  F - DesiredAngle"       : 0.0,
+  "  F - MaxVelocity"        : 0.0,
+  "  L - SourceAssetId"      : -1,
+  "  S - AttributesSerialize": "System.Byte[]",
+  "  S - Name"               : "RightKnee",
+  "  S - Tags"               : null,
+  " CF - C0"                 : [
     [0.109618, -0.5227115, -0.01027329],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "CFrame-C1"                        : [
+  " CF - C1"                 : [
     [0.0799292, 0.2835248, -0.01023189],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "Float-DesiredAngle"               : 0.0,
-  "Float-MaxVelocity"                : 0.0,
-  "Int64-SourceAssetId"              : -1,
-  "Ref-Part0"                        : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] RightUpperLeg",
-  "Ref-Part1"                        : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] RightLowerLeg",
-  "SecurityCapabilities-Capabilities": "",
-  "String-AttributesSerialize"       : "System.Byte[]",
-  "String-Name"                      : "RightKnee",
-  "String-Tags"                      : null,
-  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
-  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000b6c"
+  " ID - HistoryId"          : "00000000000000000000000000000000",
+  " ID - UniqueId"           : "679240ef06334e960940dd7700000b6c",
+  " SC - Capabilities"       : "",
+  "REF - Part0"              : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] RightUpperLeg",
+  "REF - Part1"              : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] RightLowerLeg"
 }

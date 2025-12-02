@@ -1,15 +1,15 @@
 {
-  "Bool-DefinesCapabilities"         : false,
-  "Color3-Color"                     : [0.0509804, 0.4117647, 0.6745098],
-  "Enum-BodyPart"                    : "Torso",
-  "Int64-AssetId"                    : 12995020128,
-  "Int64-SourceAssetId"              : -1,
-  "Ref-Instance"                     : null,
-  "SecurityCapabilities-Capabilities": "",
-  "String-AttributesSerialize"       : "System.Byte[]",
-  "String-HeadShape"                 : "",
-  "String-Name"                      : "BodyPartDescription",
-  "String-Tags"                      : null,
-  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
-  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000acb"
+  "  B - DefinesCapabilities": false,
+  "  E - BodyPart"           : "Torso",
+  "  L - AssetId"            : 12995020128,
+  "  L - SourceAssetId"      : -1,
+  "  S - AttributesSerialize": "System.Byte[]",
+  "  S - HeadShape"          : "",
+  "  S - Name"               : "BodyPartDescription",
+  "  S - Tags"               : null,
+  " C3 - Color"              : [0.0509804, 0.4117647, 0.6745098],
+  " ID - HistoryId"          : "00000000000000000000000000000000",
+  " ID - UniqueId"           : "679240ef06334e960940dd7700000acb",
+  " SC - Capabilities"       : "",
+  "REF - Instance"           : null
 }

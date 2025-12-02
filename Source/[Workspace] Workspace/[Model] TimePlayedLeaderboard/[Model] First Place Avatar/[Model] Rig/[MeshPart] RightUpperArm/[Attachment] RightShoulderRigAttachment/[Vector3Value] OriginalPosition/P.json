@@ -1,11 +1,11 @@
 {
-  "Bool-DefinesCapabilities"         : false,
-  "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "",
-  "String-AttributesSerialize"       : "System.Byte[]",
-  "String-Name"                      : "OriginalPosition",
-  "String-Tags"                      : null,
-  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
-  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000b03",
-  "Vector3-Value"                    : [-0.2317712, 0.3386942, -0.07463871]
+  "  B - DefinesCapabilities": false,
+  "  L - SourceAssetId"      : -1,
+  "  S - AttributesSerialize": "System.Byte[]",
+  "  S - Name"               : "OriginalPosition",
+  "  S - Tags"               : null,
+  " ID - HistoryId"          : "00000000000000000000000000000000",
+  " ID - UniqueId"           : "679240ef06334e960940dd7700000b03",
+  " SC - Capabilities"       : "",
+  " V3 - Value"              : [-0.2317712, 0.3386942, -0.07463871]
 }

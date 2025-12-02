@@ -1,25 +1,25 @@
 {
-  "Bool-DefinesCapabilities"         : false,
-  "Bool-Enabled"                     : false,
-  "Color3-BackgroundColor3"          : [0.09803922, 0.1058824, 0.1137255],
-  "Color3-HoverBackgroundColor3"     : [0.4901961, 0.4901961, 0.4901961],
-  "Color3-SelectedTabTextColor3"     : [1, 1, 1],
-  "Color3-TextColor3"                : [0.6862745, 0.6862745, 0.6862745],
-  "Color3-TextStrokeColor3"          : [0, 0, 0],
-  "Double-BackgroundTransparency"    : 0.0,
-  "Double-TextStrokeTransparency"    : 1.0,
-  "FontFace-FontFace"                : {
-    "Family"                         : "rbxasset://fonts/families/BuilderSans.json",
-    "Weight"                         : "Bold",
-    "Style"                          : "Normal",
-    "CachedFaceID"                   : "rbxasset://fonts/BuilderSans-Bold.otf"
+  "  B - DefinesCapabilities"   : false,
+  "  B - Enabled"               : false,
+  "  D - BackgroundTransparency": 0.0,
+  "  D - TextStrokeTransparency": 1.0,
+  "  L - SourceAssetId"         : -1,
+  "  L - TextSize"              : 18,
+  "  S - AttributesSerialize"   : "System.Byte[]",
+  "  S - Name"                  : "ChannelTabsConfiguration",
+  "  S - Tags"                  : null,
+  " C3 - BackgroundColor3"      : [0.09803922, 0.1058824, 0.1137255],
+  " C3 - HoverBackgroundColor3" : [0.4901961, 0.4901961, 0.4901961],
+  " C3 - SelectedTabTextColor3" : [1, 1, 1],
+  " C3 - TextColor3"            : [0.6862745, 0.6862745, 0.6862745],
+  " C3 - TextStrokeColor3"      : [0, 0, 0],
+  " FF - FontFace"              : {
+    "Family"                    : "rbxasset://fonts/families/BuilderSans.json",
+    "Weight"                    : "Bold",
+    "Style"                     : "Normal",
+    "CachedFaceID"              : "rbxasset://fonts/BuilderSans-Bold.otf"
   },
-  "Int64-SourceAssetId"              : -1,
-  "Int64-TextSize"                   : 18,
-  "SecurityCapabilities-Capabilities": "",
-  "String-AttributesSerialize"       : "System.Byte[]",
-  "String-Name"                      : "ChannelTabsConfiguration",
-  "String-Tags"                      : null,
-  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
-  "UniqueId-UniqueId"                : "3f621c2eea757de10940ba46000003b5"
+  " ID - HistoryId"             : "00000000000000000000000000000000",
+  " ID - UniqueId"              : "3f621c2eea757de10940ba46000003b5",
+  " SC - Capabilities"          : ""
 }

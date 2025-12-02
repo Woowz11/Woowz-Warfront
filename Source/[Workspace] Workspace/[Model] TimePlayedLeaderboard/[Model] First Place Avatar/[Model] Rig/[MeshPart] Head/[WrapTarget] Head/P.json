@@ -1,29 +1,29 @@
 {
-  "Bool-DefinesCapabilities"         : false,
-  "CFrame-CageOrigin"                : [
+  "  B - DefinesCapabilities": false,
+  "  F - Stiffness"          : 0.0,
+  "  L - SourceAssetId"      : -1,
+  "  S - AttributesSerialize": "System.Byte[]",
+  "  S - CageMeshId"         : "https://assetdelivery.roblox.com/v1/asset/?id=14380344327",
+  "  S - HSRAssetId"         : "https://www.roblox.com//asset/?id=14380363182",
+  "  S - Name"               : "Head",
+  "  S - Tags"               : null,
+  "  S - TemporaryCageMeshId": "",
+  " CF - CageOrigin"         : [
     [-3.72529E-06, 0.03777504, 0.005491197],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "CFrame-ImportOrigin"              : [
+  " CF - ImportOrigin"       : [
     [1.490116E-07, -2.574823, -0.004312992],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "Content-CageMeshContent"          : "https://assetdelivery.roblox.com/v1/asset/?id=14380344327",
-  "Float-Stiffness"                  : 0.0,
-  "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "",
-  "SharedString-HSRData"             : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
-  "SharedString-HSRMeshIdData"       : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
-  "String-AttributesSerialize"       : "System.Byte[]",
-  "String-CageMeshId"                : "https://assetdelivery.roblox.com/v1/asset/?id=14380344327",
-  "String-HSRAssetId"                : "https://www.roblox.com//asset/?id=14380363182",
-  "String-Name"                      : "Head",
-  "String-Tags"                      : null,
-  "String-TemporaryCageMeshId"       : "",
-  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
-  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000b38"
+  " ID - HistoryId"          : "00000000000000000000000000000000",
+  " ID - UniqueId"           : "679240ef06334e960940dd7700000b38",
+  " SC - Capabilities"       : "",
+  " sS - HSRData"            : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
+  " sS - HSRMeshIdData"      : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
+  "CON - CageMeshContent"    : "https://assetdelivery.roblox.com/v1/asset/?id=14380344327"
 }

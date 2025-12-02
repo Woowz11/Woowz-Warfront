@@ -1,29 +1,29 @@
 {
-  "Bool-DefinesCapabilities"         : false,
-  "Bool-HeadLocked"                  : true,
-  "Bool-VRTiltAndRollEnabled"        : false,
-  "CFrame-CFrame"                    : [
+  "  B - DefinesCapabilities" : false,
+  "  B - HeadLocked"          : true,
+  "  B - VRTiltAndRollEnabled": false,
+  "  E - CameraType"          : "Fixed",
+  "  E - FieldOfViewMode"     : "Vertical",
+  "  F - FieldOfView"         : 70.0,
+  "  F - HeadScale"           : 1.0,
+  "  L - SourceAssetId"       : -1,
+  "  S - AttributesSerialize" : "System.Byte[]",
+  "  S - Name"                : "Camera",
+  "  S - Tags"                : null,
+  " CF - CFrame"              : [
     [-19.69609, 14.09162, -19.30389],
     [-0.7061509, -8.399725E-09, 0.7080615],
     [0.3129658, 0.8970134, 0.3121214],
     [-0.6351405, 0.4420038, -0.6334267]
   ],
-  "CFrame-Focus"                     : [
+  " CF - Focus"               : [
     [-18.42581, 13.20762, -18.03703],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "Enum-CameraType"                  : "Fixed",
-  "Enum-FieldOfViewMode"             : "Vertical",
-  "Float-FieldOfView"                : 70.0,
-  "Float-HeadScale"                  : 1.0,
-  "Int64-SourceAssetId"              : -1,
-  "Ref-CameraSubject"                : null,
-  "SecurityCapabilities-Capabilities": "",
-  "String-AttributesSerialize"       : "System.Byte[]",
-  "String-Name"                      : "Camera",
-  "String-Tags"                      : null,
-  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
-  "UniqueId-UniqueId"                : "3f621c2eea757de10940ba460000039f"
+  " ID - HistoryId"           : "00000000000000000000000000000000",
+  " ID - UniqueId"            : "3f621c2eea757de10940ba460000039f",
+  " SC - Capabilities"        : "",
+  "REF - CameraSubject"       : null
 }

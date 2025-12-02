@@ -1,11 +1,11 @@
 {
-  "Bool-DefinesCapabilities"         : false,
-  "Enum-AvatarType"                  : "R15",
-  "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "",
-  "String-AttributesSerialize"       : "System.Byte[]",
-  "String-Name"                      : "DefaultAvatarRules",
-  "String-Tags"                      : null,
-  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
-  "UniqueId-UniqueId"                : "60cbe55b2d5840680940dd6a00000bf9"
+  "  B - DefinesCapabilities": false,
+  "  E - AvatarType"         : "R15",
+  "  L - SourceAssetId"      : -1,
+  "  S - AttributesSerialize": "System.Byte[]",
+  "  S - Name"               : "DefaultAvatarRules",
+  "  S - Tags"               : null,
+  " ID - HistoryId"          : "00000000000000000000000000000000",
+  " ID - UniqueId"           : "60cbe55b2d5840680940dd6a00000bf9",
+  " SC - Capabilities"       : ""
 }

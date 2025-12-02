@@ -1,17 +1,17 @@
 {
-  "Bool-DefinesCapabilities"         : false,
-  "Bool-Visible"                     : false,
-  "CFrame-CFrame"                    : [
+  "  B - DefinesCapabilities": false,
+  "  B - Visible"            : false,
+  "  L - SourceAssetId"      : -1,
+  "  S - AttributesSerialize": "System.Byte[]",
+  "  S - Name"               : "RightGripAttachment",
+  "  S - Tags"               : null,
+  " CF - CFrame"             : [
     [-0.0443151, -0.04171211, -0.04754508],
     [1, 0, 4.499279E-32],
     [4.499279E-32, 1.83697E-16, -1],
     [0, 1, 1.83697E-16]
   ],
-  "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "",
-  "String-AttributesSerialize"       : "System.Byte[]",
-  "String-Name"                      : "RightGripAttachment",
-  "String-Tags"                      : null,
-  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
-  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000afb"
+  " ID - HistoryId"          : "00000000000000000000000000000000",
+  " ID - UniqueId"           : "679240ef06334e960940dd7700000afb",
+  " SC - Capabilities"       : ""
 }

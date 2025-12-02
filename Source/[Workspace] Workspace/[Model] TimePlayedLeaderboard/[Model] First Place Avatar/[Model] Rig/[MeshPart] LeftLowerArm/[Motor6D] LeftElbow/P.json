@@ -1,27 +1,27 @@
 {
-  "Bool-DefinesCapabilities"         : false,
-  "Bool-Enabled"                     : true,
-  "CFrame-C0"                        : [
+  "  B - DefinesCapabilities": false,
+  "  B - Enabled"            : true,
+  "  F - DesiredAngle"       : 0.0,
+  "  F - MaxVelocity"        : 0.0,
+  "  L - SourceAssetId"      : -1,
+  "  S - AttributesSerialize": "System.Byte[]",
+  "  S - Name"               : "LeftElbow",
+  "  S - Tags"               : null,
+  " CF - C0"                 : [
     [-0.10683, -0.2390968, -0.07463945],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "CFrame-C1"                        : [
+  " CF - C1"                 : [
     [0.1391997, 0.2954186, 0.0008613914],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "Float-DesiredAngle"               : 0.0,
-  "Float-MaxVelocity"                : 0.0,
-  "Int64-SourceAssetId"              : -1,
-  "Ref-Part0"                        : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] LeftUpperArm",
-  "Ref-Part1"                        : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] LeftLowerArm",
-  "SecurityCapabilities-Capabilities": "",
-  "String-AttributesSerialize"       : "System.Byte[]",
-  "String-Name"                      : "LeftElbow",
-  "String-Tags"                      : null,
-  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
-  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000b63"
+  " ID - HistoryId"          : "00000000000000000000000000000000",
+  " ID - UniqueId"           : "679240ef06334e960940dd7700000b63",
+  " SC - Capabilities"       : "",
+  "REF - Part0"              : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] LeftUpperArm",
+  "REF - Part1"              : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] LeftLowerArm"
 }

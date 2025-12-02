@@ -1,27 +1,27 @@
 {
-  "Bool-DefinesCapabilities"         : false,
-  "Bool-Enabled"                     : true,
-  "CFrame-C0"                        : [
+  "  B - DefinesCapabilities": false,
+  "  B - Enabled"            : true,
+  "  F - DesiredAngle"       : 0.0,
+  "  F - MaxVelocity"        : 0.1,
+  "  L - SourceAssetId"      : -1,
+  "  S - AttributesSerialize": "System.Byte[]",
+  "  S - Name"               : "Neck",
+  "  S - Tags"               : null,
+  " CF - C0"                 : [
     [0, 1, 0],
     [-1, 0, 0],
     [0, 0, 1],
     [0, 1, 0]
   ],
-  "CFrame-C1"                        : [
+  " CF - C1"                 : [
     [0, -0.5, 0],
     [-1, 0, 0],
     [0, 0, 1],
     [0, 1, 0]
   ],
-  "Float-DesiredAngle"               : 0.0,
-  "Float-MaxVelocity"                : 0.1,
-  "Int64-SourceAssetId"              : -1,
-  "Ref-Part0"                        : "[Workspace] Workspace/[Model] Official NDC Build Kit/[Model] Reference/[Part] Torso",
-  "Ref-Part1"                        : "[Workspace] Workspace/[Model] Official NDC Build Kit/[Model] Reference/[Part] Head",
-  "SecurityCapabilities-Capabilities": "",
-  "String-AttributesSerialize"       : "System.Byte[]",
-  "String-Name"                      : "Neck",
-  "String-Tags"                      : null,
-  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
-  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000bd6"
+  " ID - HistoryId"          : "00000000000000000000000000000000",
+  " ID - UniqueId"           : "679240ef06334e960940dd7700000bd6",
+  " SC - Capabilities"       : "",
+  "REF - Part0"              : "[Workspace] Workspace/[Model] Official NDC Build Kit/[Model] Reference/[Part] Torso",
+  "REF - Part1"              : "[Workspace] Workspace/[Model] Official NDC Build Kit/[Model] Reference/[Part] Head"
 }

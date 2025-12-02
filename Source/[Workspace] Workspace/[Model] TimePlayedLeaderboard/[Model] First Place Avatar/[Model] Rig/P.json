@@ -1,30 +1,30 @@
 {
-  "Bool-DefinesCapabilities"         : false,
-  "Bool-NeedsPivotMigration"         : false,
-  "CFrame-ModelMeshCFrame"           : [
+  "  B - DefinesCapabilities": false,
+  "  B - NeedsPivotMigration": false,
+  "  E - LevelOfDetail"      : "Automatic",
+  "  E - ModelStreamingMode" : "Default",
+  "  F - ScaleFactor"        : 1.0,
+  "  L - SourceAssetId"      : -1,
+  "  S - AttributesSerialize": "System.Byte[]",
+  "  S - Name"               : "Rig",
+  "  S - Tags"               : null,
+  " CF - ModelMeshCFrame"    : [
     [0, 0, 0],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "Enum-LevelOfDetail"               : "Automatic",
-  "Enum-ModelStreamingMode"          : "Default",
-  "Float-ScaleFactor"                : 1.0,
-  "Int64-SourceAssetId"              : -1,
-  "OptionalCFrame-WorldPivotData"    : [
+  " ID - HistoryId"          : "00000000000000000000000000000000",
+  " ID - UniqueId"           : "679240ef06334e960940dd7700000aac",
+  " SC - Capabilities"       : "",
+  " V3 - ModelMeshSize"      : [0, 0, 0],
+  " sS - ModelMeshData"      : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
+  " sS - SlimHash"           : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
+  "REF - PrimaryPart"        : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[Part] HumanoidRootPart",
+  "oCF - WorldPivotData"     : [
     [-71.13199, 4.000278, -10.85055],
     [-1, 0, 0],
     [0, 1, 0],
     [0, 0, -1]
-  ],
-  "Ref-PrimaryPart"                  : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[Part] HumanoidRootPart",
-  "SecurityCapabilities-Capabilities": "",
-  "SharedString-ModelMeshData"       : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
-  "SharedString-SlimHash"            : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
-  "String-AttributesSerialize"       : "System.Byte[]",
-  "String-Name"                      : "Rig",
-  "String-Tags"                      : null,
-  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
-  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000aac",
-  "Vector3-ModelMeshSize"            : [0, 0, 0]
+  ]
 }

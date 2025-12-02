@@ -1,14 +1,14 @@
 {
-  "Bool-DefinesCapabilities"         : false,
-  "Bool-Disabled"                    : false,
-  "Enum-RunContext"                  : "Legacy",
-  "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "",
-  "String-AttributesSerialize"       : "System.Byte[]",
-  "String-LinkedSource"              : "",
-  "String-Name"                      : "TimePlayedClass",
-  "String-ScriptGuid"                : "{52B257AF-5608-4466-B7E2-6F1E7C28F9FE}",
-  "String-Tags"                      : null,
-  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
-  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000aa7"
+  "  B - DefinesCapabilities": false,
+  "  B - Disabled"           : false,
+  "  E - RunContext"         : "Legacy",
+  "  L - SourceAssetId"      : -1,
+  "  S - AttributesSerialize": "System.Byte[]",
+  "  S - LinkedSource"       : "",
+  "  S - Name"               : "TimePlayedClass",
+  "  S - ScriptGuid"         : "{52B257AF-5608-4466-B7E2-6F1E7C28F9FE}",
+  "  S - Tags"               : null,
+  " ID - HistoryId"          : "00000000000000000000000000000000",
+  " ID - UniqueId"           : "679240ef06334e960940dd7700000aa7",
+  " SC - Capabilities"       : ""
 }

@@ -1,17 +1,17 @@
 {
-  "Bool-DefinesCapabilities"         : false,
-  "Bool-Visible"                     : false,
-  "CFrame-CFrame"                    : [
+  "  B - DefinesCapabilities": false,
+  "  B - Visible"            : false,
+  "  L - SourceAssetId"      : -1,
+  "  S - AttributesSerialize": "System.Byte[]",
+  "  S - Name"               : "RightWristRigAttachment",
+  "  S - Tags"               : null,
+  " CF - CFrame"             : [
     [0.06829691, -0.4507903, -0.2041415],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "Int64-SourceAssetId"              : -1,
-  "SecurityCapabilities-Capabilities": "",
-  "String-AttributesSerialize"       : "System.Byte[]",
-  "String-Name"                      : "RightWristRigAttachment",
-  "String-Tags"                      : null,
-  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
-  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000b0f"
+  " ID - HistoryId"          : "00000000000000000000000000000000",
+  " ID - UniqueId"           : "679240ef06334e960940dd7700000b0f",
+  " SC - Capabilities"       : ""
 }

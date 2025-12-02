@@ -1,27 +1,27 @@
 {
-  "Bool-DefinesCapabilities"         : false,
-  "Bool-Enabled"                     : true,
-  "CFrame-C0"                        : [
+  "  B - DefinesCapabilities": false,
+  "  B - Enabled"            : true,
+  "  F - DesiredAngle"       : 0.0,
+  "  F - MaxVelocity"        : 0.0,
+  "  L - SourceAssetId"      : -1,
+  "  S - AttributesSerialize": "System.Byte[]",
+  "  S - Name"               : "Waist",
+  "  S - Tags"               : null,
+  " CF - C0"                 : [
     [-1.311302E-06, 0.0718236, -0.0201284],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "CFrame-C1"                        : [
+  " CF - C1"                 : [
     [7.152557E-07, -0.6503806, 0.01924884],
     [1, 0, 0],
     [0, 1, 0],
     [0, 0, 1]
   ],
-  "Float-DesiredAngle"               : 0.0,
-  "Float-MaxVelocity"                : 0.0,
-  "Int64-SourceAssetId"              : -1,
-  "Ref-Part0"                        : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] LowerTorso",
-  "Ref-Part1"                        : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] UpperTorso",
-  "SecurityCapabilities-Capabilities": "",
-  "String-AttributesSerialize"       : "System.Byte[]",
-  "String-Name"                      : "Waist",
-  "String-Tags"                      : null,
-  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
-  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000af6"
+  " ID - HistoryId"          : "00000000000000000000000000000000",
+  " ID - UniqueId"           : "679240ef06334e960940dd7700000af6",
+  " SC - Capabilities"       : "",
+  "REF - Part0"              : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] LowerTorso",
+  "REF - Part1"              : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] UpperTorso"
 }

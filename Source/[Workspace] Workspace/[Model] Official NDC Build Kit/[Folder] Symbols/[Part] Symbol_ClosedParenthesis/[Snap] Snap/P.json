@@ -1,25 +1,25 @@
 {
-  "Bool-DefinesCapabilities"         : false,
-  "Bool-Enabled"                     : true,
-  "CFrame-C0"                        : [
+  "  B - DefinesCapabilities": false,
+  "  B - Enabled"            : true,
+  "  L - SourceAssetId"      : -1,
+  "  S - AttributesSerialize": "System.Byte[]",
+  "  S - Name"               : "Snap",
+  "  S - Tags"               : null,
+  " CF - C0"                 : [
     [0, -0.2, 0],
     [1, 0, 0],
     [0, 0, 1],
     [0, -1, 0]
   ],
-  "CFrame-C1"                        : [
+  " CF - C1"                 : [
     [1.5, 0.5, -0.5],
     [1, 0, 0],
     [0, 0, 0.9999995],
     [0, -1, 0]
   ],
-  "Int64-SourceAssetId"              : -1,
-  "Ref-Part0"                        : "[Workspace] Workspace/[Model] Official NDC Build Kit/[Folder] Symbols/[Part] Symbol_ClosedParenthesis",
-  "Ref-Part1"                        : "[Workspace] Workspace/[Model] Official NDC Build Kit/[Model] Platform/[Model] NDC_Logo/[Model] Letters/[Model] Logo_C/[Part] Part",
-  "SecurityCapabilities-Capabilities": "",
-  "String-AttributesSerialize"       : "System.Byte[]",
-  "String-Name"                      : "Snap",
-  "String-Tags"                      : null,
-  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
-  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000dd3"
+  " ID - HistoryId"          : "00000000000000000000000000000000",
+  " ID - UniqueId"           : "679240ef06334e960940dd7700000dd3",
+  " SC - Capabilities"       : "",
+  "REF - Part0"              : "[Workspace] Workspace/[Model] Official NDC Build Kit/[Folder] Symbols/[Part] Symbol_ClosedParenthesis",
+  "REF - Part1"              : "[Workspace] Workspace/[Model] Official NDC Build Kit/[Model] Platform/[Model] NDC_Logo/[Model] Letters/[Model] Logo_C/[Part] Part"
 }
