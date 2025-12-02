@@ -1,28 +1,15 @@
 {
-  "  B-DefinesCapabilities": false,
-  "  B-Enabled"            : false,
-  "  F-Rotation"           : 0.0,
-  "  L-SourceAssetId"      : -1,
+  "  B-DefinesCapabilities": "False",
+  "  B-Enabled"            : "False",
+  "  F-Rotation"           : "0",
+  "  L-SourceAssetId"      : "-1",
+  "  S-AttributesSerialize": "System.Byte[]",
   "  S-Name"               : "UIGradient",
-  " BS-AttributesSerialize": "",
-  " BS-Tags"               : "",
-  " CS-Color"              : [
-    [0, 1, 1, 1, 0],
-    [0.416955, 0, 1, 0, 0],
-    [1, 1, 0, 0, 0]
-  ],
+  "  S-Tags"               : "null",
+  " CS-Color"              : "0 1 1 1 0 1 1 1 1 0",
   " ID-HistoryId"          : "00000000000000000000000000000000",
-  " ID-UniqueId"           : "5458d6fbebe95e02093f0635000003b1",
-  " NS-Transparency"       : [
-    [0, 0, 0],
-    [0.503741, 0.11875, 0],
-    [0.514963, 0.25, 0],
-    [0.569825, 0.1, 0],
-    [0.593516, 0.38125, 0],
-    [0.65212, 0.15, 0],
-    [0.699501, 0.34375, 0],
-    [1, 0, 0]
-  ],
-  " V2-Offset"             : [0, 0],
-  "SEC-Capabilities"       : 0
+  " ID-UniqueId"           : "3f621c2eea757de10940ba46000003b1",
+  " NS-Transparency"       : "0 0 0 1 0 0",
+  " V2-Offset"             : "0, 0",
+  "SEC-Capabilities"       : "0"
 }

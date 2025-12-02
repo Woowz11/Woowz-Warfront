@@ -1,13 +1,13 @@
 {
-  "  B-BubbleChatEnabled"  : true,
-  "  B-DefinesCapabilities": false,
-  "  B-IsAutoMigrated"     : false,
-  "  B-LoadDefaultChat"    : true,
-  "  L-SourceAssetId"      : -1,
+  "  B-BubbleChatEnabled"  : "True",
+  "  B-DefinesCapabilities": "False",
+  "  B-IsAutoMigrated"     : "True",
+  "  B-LoadDefaultChat"    : "True",
+  "  L-SourceAssetId"      : "-1",
+  "  S-AttributesSerialize": "System.Byte[]",
   "  S-Name"               : "Chat",
-  " BS-AttributesSerialize": "",
-  " BS-Tags"               : "",
+  "  S-Tags"               : "null",
   " ID-HistoryId"          : "00000000000000000000000000000000",
-  " ID-UniqueId"           : "5458d6fbebe95e02093f06350000033c",
-  "SEC-Capabilities"       : 0
+  " ID-UniqueId"           : "3f621c2eea757de10940ba460000033c",
+  "SEC-Capabilities"       : "0"
 }

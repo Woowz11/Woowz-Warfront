@@ -1,11 +1,11 @@
 {
-  "  B-DefinesCapabilities": false,
-  "  L-SourceAssetId"      : -1,
+  "  B-DefinesCapabilities": "False",
+  "  L-SourceAssetId"      : "-1",
+  "  S-AttributesSerialize": "System.Byte[]",
   "  S-Name"               : "InsertionHash",
-  "  S-Value"              : "{B741F6B0-3C91-4779-9883-1A01BBE33D2C}",
-  " BS-AttributesSerialize": "",
-  " BS-Tags"               : "",
+  "  S-Tags"               : "null",
+  "  S-Value"              : "{DE36CAB2-C8C8-4AB8-9A57-6C5003564557}",
   " ID-HistoryId"          : "00000000000000000000000000000000",
-  " ID-UniqueId"           : "5458d6fbebe95e02093f0635000003a8",
-  "SEC-Capabilities"       : 0
+  " ID-UniqueId"           : "3f621c2eea757de10940ba46000003a8",
+  "SEC-Capabilities"       : "0"
 }

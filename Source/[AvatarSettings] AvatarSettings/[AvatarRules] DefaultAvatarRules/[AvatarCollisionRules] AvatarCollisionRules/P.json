@@ -1,0 +1,14 @@
+{
+  "  B-DefinesCapabilities"      : "False",
+  "  L-SourceAssetId"            : "-1",
+  "  S-AttributesSerialize"      : "System.Byte[]",
+  "  S-Name"                     : "AvatarCollisionRules",
+  "  S-Tags"                     : "null",
+  " ID-HistoryId"                : "00000000000000000000000000000000",
+  " ID-UniqueId"                 : "30d11592398c15fc0940ba2900000bfa",
+  " V3-SingleColliderSize"       : "2, 3, 1",
+  "SEC-Capabilities"             : "0",
+  "enum-CollisionMode"           : "Default",
+  "enum-HitAndTouchDetectionMode": "UseParts",
+  "enum-LegacyCollisionMode"     : "InnerBoxColliders"
+}

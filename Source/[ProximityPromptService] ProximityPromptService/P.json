@@ -1,13 +1,13 @@
 {
-  "  B-DefinesCapabilities" : false,
-  "  B-Enabled"             : true,
-  "  I-MaxIndicatorsVisible": 16,
-  "  I-MaxPromptsVisible"   : 16,
-  "  L-SourceAssetId"       : -1,
+  "  B-DefinesCapabilities" : "False",
+  "  B-Enabled"             : "True",
+  "  I-MaxIndicatorsVisible": "16",
+  "  I-MaxPromptsVisible"   : "16",
+  "  L-SourceAssetId"       : "-1",
+  "  S-AttributesSerialize" : "System.Byte[]",
   "  S-Name"                : "ProximityPromptService",
-  " BS-AttributesSerialize" : "",
-  " BS-Tags"                : "",
+  "  S-Tags"                : "null",
   " ID-HistoryId"           : "00000000000000000000000000000000",
-  " ID-UniqueId"            : "5458d6fbebe95e02093f063500000399",
-  "SEC-Capabilities"        : 0
+  " ID-UniqueId"            : "3f621c2eea757de10940ba4600000399",
+  "SEC-Capabilities"        : "0"
 }

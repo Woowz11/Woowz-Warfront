@@ -1,15 +1,15 @@
 {
-  "  B-DefinesCapabilities": false,
-  "  B-Enabled"            : false,
-  "  F-FarIntensity"       : 0.1,
-  "  F-FocusDistance"      : 0.05,
-  "  F-InFocusRadius"      : 30.0,
-  "  F-NearIntensity"      : 0.75,
-  "  L-SourceAssetId"      : -1,
+  "  B-DefinesCapabilities": "False",
+  "  B-Enabled"            : "False",
+  "  F-FarIntensity"       : "0,1",
+  "  F-FocusDistance"      : "0,05",
+  "  F-InFocusRadius"      : "30",
+  "  F-NearIntensity"      : "0,75",
+  "  L-SourceAssetId"      : "-1",
+  "  S-AttributesSerialize": "System.Byte[]",
   "  S-Name"               : "DepthOfField",
-  " BS-AttributesSerialize": "",
-  " BS-Tags"               : "",
+  "  S-Tags"               : "null",
   " ID-HistoryId"          : "00000000000000000000000000000000",
-  " ID-UniqueId"           : "5458d6fbebe95e02093f0635000003ad",
-  "SEC-Capabilities"       : 0
+  " ID-UniqueId"           : "3f621c2eea757de10940ba46000003ad",
+  "SEC-Capabilities"       : "0"
 }

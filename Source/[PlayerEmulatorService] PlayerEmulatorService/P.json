@@ -1,17 +1,17 @@
 {
-  "  B-CustomPoliciesEnabled"       : false,
-  "  B-DefinesCapabilities"         : false,
-  "  B-PlayerEmulationEnabled"      : false,
-  "  B-PseudolocalizationEnabled"   : false,
-  "  I-TextElongationFactor"        : 0,
-  "  L-SourceAssetId"               : -1,
+  "  B-CustomPoliciesEnabled"       : "False",
+  "  B-DefinesCapabilities"         : "False",
+  "  B-PlayerEmulationEnabled"      : "False",
+  "  B-PseudolocalizationEnabled"   : "False",
+  "  I-TextElongationFactor"        : "0",
+  "  L-SourceAssetId"               : "-1",
+  "  S-AttributesSerialize"         : "System.Byte[]",
   "  S-EmulatedCountryCode"         : "",
   "  S-EmulatedGameLocale"          : "",
   "  S-Name"                        : "PlayerEmulatorService",
-  " BS-AttributesSerialize"         : "",
-  " BS-SerializedEmulatedPolicyInfo": "",
-  " BS-Tags"                        : "",
+  "  S-SerializedEmulatedPolicyInfo": "System.Byte[]",
+  "  S-Tags"                        : "null",
   " ID-HistoryId"                   : "00000000000000000000000000000000",
-  " ID-UniqueId"                    : "5458d6fbebe95e02093f063500000348",
-  "SEC-Capabilities"                : 0
+  " ID-UniqueId"                    : "3f621c2eea757de10940ba4600000348",
+  "SEC-Capabilities"                : "0"
 }

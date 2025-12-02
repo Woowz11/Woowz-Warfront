@@ -1,12 +1,12 @@
 {
-  "  B-DefinesCapabilities": false,
-  "  L-SourceAssetId"      : -1,
+  "  B-DefinesCapabilities": "False",
+  "  L-SourceAssetId"      : "-1",
+  "  S-AttributesSerialize": "System.Byte[]",
+  "  S-HiddenServices"     : "System.Byte[]",
   "  S-Name"               : "ServiceVisibilityService",
-  " BS-AttributesSerialize": "",
-  " BS-HiddenServices"     : "00000000000000000000000000000000",
-  " BS-Tags"               : "",
-  " BS-VisibleServices"    : "00000000000000000000000000000000",
+  "  S-Tags"               : "null",
+  "  S-VisibleServices"    : "System.Byte[]",
   " ID-HistoryId"          : "00000000000000000000000000000000",
-  " ID-UniqueId"           : "5458d6fbebe95e02093f063500000380",
-  "SEC-Capabilities"       : 0
+  " ID-UniqueId"           : "3f621c2eea757de10940ba4600000380",
+  "SEC-Capabilities"       : "0"
 }

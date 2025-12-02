@@ -1,0 +1,11 @@
+{
+  "  B-DefinesCapabilities": "False",
+  "  L-SourceAssetId"      : "-1",
+  "  S-AttributesSerialize": "System.Byte[]",
+  "  S-Name"               : "DefaultAvatarRules",
+  "  S-Tags"               : "null",
+  " ID-HistoryId"          : "00000000000000000000000000000000",
+  " ID-UniqueId"           : "30d11592398c15fc0940ba2900000bf8",
+  "SEC-Capabilities"       : "0",
+  "enum-AvatarType"        : "R15"
+}

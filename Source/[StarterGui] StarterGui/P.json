@@ -1,17 +1,17 @@
 {
-  "  B-DefinesCapabilities"                               : false,
-  "  B-ResetPlayerGuiOnSpawn"                             : true,
-  "  B-ShowDevelopmentGui"                                : true,
-  "  L-SourceAssetId"                                     : -1,
+  "  B-DefinesCapabilities"                               : "False",
+  "  B-ResetPlayerGuiOnSpawn"                             : "True",
+  "  B-ShowDevelopmentGui"                                : "True",
+  "  L-SourceAssetId"                                     : "-1",
+  "  S-AttributesSerialize"                               : "System.Byte[]",
   "  S-Name"                                              : "StarterGui",
-  " BS-AttributesSerialize"                               : "",
-  " BS-Tags"                                              : "",
+  "  S-Tags"                                              : "null",
   " ID-HistoryId"                                         : "00000000000000000000000000000000",
-  " ID-UniqueId"                                          : "5458d6fbebe95e02093f063500000350",
+  " ID-UniqueId"                                          : "3f621c2eea757de10940ba4600000350",
   "REF-StudioDefaultStyleSheet"                           : "null",
   "REF-StudioInsertWidgetLayerCollectorAutoLinkStyleSheet": "null",
-  "SEC-Capabilities"                                      : 0,
-  "TOK-RtlTextSupport"                                    : 0,
-  "TOK-ScreenOrientation"                                 : 4,
-  "TOK-VirtualCursorMode"                                 : 0
+  "SEC-Capabilities"                                      : "0",
+  "enum-RtlTextSupport"                                   : "Default",
+  "enum-ScreenOrientation"                                : "Sensor",
+  "enum-VirtualCursorMode"                                : "Default"
 }

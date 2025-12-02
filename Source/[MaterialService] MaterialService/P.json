@@ -1,8 +1,9 @@
 {
-  "  B-DefinesCapabilities": false,
-  "  B-Use2022MaterialsXml": true,
-  "  L-SourceAssetId"      : -1,
+  "  B-DefinesCapabilities": "False",
+  "  B-Use2022MaterialsXml": "True",
+  "  L-SourceAssetId"      : "-1",
   "  S-AsphaltName"        : "Asphalt",
+  "  S-AttributesSerialize": "System.Byte[]",
   "  S-BasaltName"         : "Basalt",
   "  S-BrickName"          : "Brick",
   "  S-CardboardName"      : "Cardboard",
@@ -41,11 +42,10 @@
   "  S-SlateName"          : "Slate",
   "  S-SmoothPlasticName"  : "SmoothPlastic",
   "  S-SnowName"           : "Snow",
+  "  S-Tags"               : "null",
   "  S-WoodName"           : "Wood",
   "  S-WoodPlanksName"     : "WoodPlanks",
-  " BS-AttributesSerialize": "",
-  " BS-Tags"               : "",
   " ID-HistoryId"          : "00000000000000000000000000000000",
-  " ID-UniqueId"           : "5458d6fbebe95e02093f063500000344",
-  "SEC-Capabilities"       : 0
+  " ID-UniqueId"           : "3f621c2eea757de10940ba4600000344",
+  "SEC-Capabilities"       : "0"
 }

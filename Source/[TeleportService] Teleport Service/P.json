@@ -1,10 +1,11 @@
 {
-  "  B-DefinesCapabilities": false,
-  "  L-SourceAssetId"      : -1,
-  "  S-Name"               : "Teleport Service",
-  " BS-AttributesSerialize": "",
-  " BS-Tags"               : "",
-  " ID-HistoryId"          : "00000000000000000000000000000000",
-  " ID-UniqueId"           : "5458d6fbebe95e02093f063500000356",
-  "SEC-Capabilities"       : 0
+  "  B-CustomizedTeleportUI": "False",
+  "  B-DefinesCapabilities" : "False",
+  "  L-SourceAssetId"       : "-1",
+  "  S-AttributesSerialize" : "System.Byte[]",
+  "  S-Name"                : "Teleport Service",
+  "  S-Tags"                : "null",
+  " ID-HistoryId"           : "00000000000000000000000000000000",
+  " ID-UniqueId"            : "3f621c2eea757de10940ba4600000356",
+  "SEC-Capabilities"        : "0"
 }

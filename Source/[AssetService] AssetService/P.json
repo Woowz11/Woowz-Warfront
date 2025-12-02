@@ -1,11 +1,11 @@
 {
-  "  B-AllowInsertFreeAssets": false,
-  "  B-DefinesCapabilities"  : false,
-  "  L-SourceAssetId"        : -1,
+  "  B-AllowInsertFreeAssets": "False",
+  "  B-DefinesCapabilities"  : "False",
+  "  L-SourceAssetId"        : "-1",
+  "  S-AttributesSerialize"  : "System.Byte[]",
   "  S-Name"                 : "AssetService",
-  " BS-AttributesSerialize"  : "",
-  " BS-Tags"                 : "",
+  "  S-Tags"                 : "null",
   " ID-HistoryId"            : "00000000000000000000000000000000",
-  " ID-UniqueId"             : "5458d6fbebe95e02093f063500000367",
-  "SEC-Capabilities"         : 0
+  " ID-UniqueId"             : "3f621c2eea757de10940ba4600000367",
+  "SEC-Capabilities"         : "0"
 }

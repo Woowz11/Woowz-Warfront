@@ -1,16 +1,16 @@
 {
-  "  B-BanningEnabled"          : true,
-  "  B-CharacterAutoLoads"      : true,
-  "  B-DefinesCapabilities"     : false,
-  "  B-UseStrafingAnimations"   : false,
-  "  F-RespawnTime"             : 3.0,
-  "  I-MaxPlayersInternal"      : 30,
-  "  I-PreferredPlayersInternal": 30,
-  "  L-SourceAssetId"           : -1,
+  "  B-BanningEnabled"          : "True",
+  "  B-CharacterAutoLoads"      : "True",
+  "  B-DefinesCapabilities"     : "False",
+  "  B-UseStrafingAnimations"   : "False",
+  "  F-RespawnTime"             : "3",
+  "  I-MaxPlayersInternal"      : "60",
+  "  I-PreferredPlayersInternal": "60",
+  "  L-SourceAssetId"           : "-1",
+  "  S-AttributesSerialize"     : "System.Byte[]",
   "  S-Name"                    : "Players",
-  " BS-AttributesSerialize"     : "",
-  " BS-Tags"                    : "",
+  "  S-Tags"                    : "null",
   " ID-HistoryId"               : "00000000000000000000000000000000",
-  " ID-UniqueId"                : "5458d6fbebe95e02093f06350000033e",
-  "SEC-Capabilities"            : 0
+  " ID-UniqueId"                : "3f621c2eea757de10940ba460000033e",
+  "SEC-Capabilities"            : "0"
 }

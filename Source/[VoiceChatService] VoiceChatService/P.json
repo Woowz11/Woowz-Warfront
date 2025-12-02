@@ -1,13 +1,13 @@
 {
-  "  B-DefinesCapabilities"       : false,
-  "  B-EnableDefaultVoice"        : true,
-  "  L-SourceAssetId"             : -1,
-  "  S-Name"                      : "VoiceChatService",
-  " BS-AttributesSerialize"       : "",
-  " BS-Tags"                      : "",
-  " ID-HistoryId"                 : "00000000000000000000000000000000",
-  " ID-UniqueId"                  : "5458d6fbebe95e02093f06350000039e",
-  "SEC-Capabilities"              : 0,
-  "TOK-DefaultDistanceAttenuation": 0,
-  "TOK-UseAudioApi"               : 2
+  "  B-DefinesCapabilities"        : "False",
+  "  B-EnableDefaultVoice"         : "True",
+  "  L-SourceAssetId"              : "-1",
+  "  S-AttributesSerialize"        : "System.Byte[]",
+  "  S-Name"                       : "VoiceChatService",
+  "  S-Tags"                       : "null",
+  " ID-HistoryId"                  : "00000000000000000000000000000000",
+  " ID-UniqueId"                   : "3f621c2eea757de10940ba460000039e",
+  "SEC-Capabilities"               : "0",
+  "enum-DefaultDistanceAttenuation": "Inverse",
+  "enum-UseAudioApi"               : "Enabled"
 }

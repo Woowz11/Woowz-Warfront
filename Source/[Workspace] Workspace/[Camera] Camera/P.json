@@ -1,29 +1,19 @@
 {
-  "  B-DefinesCapabilities" : false,
-  "  B-HeadLocked"          : true,
-  "  B-VRTiltAndRollEnabled": false,
-  "  F-FieldOfView"         : 70.0,
-  "  F-HeadScale"           : 1.0,
-  "  L-SourceAssetId"       : -1,
+  "  B-DefinesCapabilities" : "False",
+  "  B-HeadLocked"          : "True",
+  "  B-VRTiltAndRollEnabled": "False",
+  "  F-FieldOfView"         : "70",
+  "  F-HeadScale"           : "1",
+  "  L-SourceAssetId"       : "-1",
+  "  S-AttributesSerialize" : "System.Byte[]",
   "  S-Name"                : "Camera",
-  " BS-AttributesSerialize" : "",
-  " BS-Tags"                : "",
-  " CF-CFrame"              : [
-    [-128.0428, 4.379545, -163.7661],
-    [-0.9998139, -0.003768053, 0.01925354],
-    [2.153683E-09, 0.981385, 0.1920947],
-    [-0.0196189, 0.1920605, -0.9811906]
-  ],
-  " CF-Focus"               : [
-    [-128.0723, 4.086299, -162.2682],
-    [1, 0, 0],
-    [0, 1, 0],
-    [0, 0, 1]
-  ],
+  "  S-Tags"                : "null",
   " ID-HistoryId"           : "00000000000000000000000000000000",
-  " ID-UniqueId"            : "5458d6fbebe95e02093f06350000039f",
+  " ID-UniqueId"            : "3f621c2eea757de10940ba460000039f",
   "REF-CameraSubject"       : "null",
-  "SEC-Capabilities"        : 0,
-  "TOK-CameraType"          : 0,
-  "TOK-FieldOfViewMode"     : 0
+  "SEC-Capabilities"        : "0",
+  "cframe-CFrame"           : "-19,69609, 14,09162, -19,30389, -0,7061509, 0,3129658, -0,6351405, -8,399725E-09, 0,8970134, 0,4420038, 0,7080615, 0,3121214, -0,6334267",
+  "cframe-Focus"            : "-18,42581, 13,20762, -18,03703, 1, 0, 0, 0, 1, 0, 0, 0, 1",
+  "enum-CameraType"         : "Fixed",
+  "enum-FieldOfViewMode"    : "Vertical"
 }

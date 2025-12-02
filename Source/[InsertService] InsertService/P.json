@@ -1,12 +1,12 @@
 {
-  "  B-AllowClientInsertModels": false,
-  "  B-AllowInsertFreeModels"  : false,
-  "  B-DefinesCapabilities"    : false,
-  "  L-SourceAssetId"          : -1,
+  "  B-AllowClientInsertModels": "False",
+  "  B-AllowInsertFreeModels"  : "False",
+  "  B-DefinesCapabilities"    : "False",
+  "  L-SourceAssetId"          : "-1",
+  "  S-AttributesSerialize"    : "System.Byte[]",
   "  S-Name"                   : "InsertService",
-  " BS-AttributesSerialize"    : "",
-  " BS-Tags"                   : "",
+  "  S-Tags"                   : "null",
   " ID-HistoryId"              : "00000000000000000000000000000000",
-  " ID-UniqueId"               : "5458d6fbebe95e02093f06350000035c",
-  "SEC-Capabilities"           : 0
+  " ID-UniqueId"               : "3f621c2eea757de10940ba460000035c",
+  "SEC-Capabilities"           : "0"
 }
