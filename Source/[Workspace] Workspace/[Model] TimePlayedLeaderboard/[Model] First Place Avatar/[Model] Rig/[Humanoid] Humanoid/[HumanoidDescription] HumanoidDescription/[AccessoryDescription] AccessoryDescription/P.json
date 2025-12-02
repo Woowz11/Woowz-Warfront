@@ -1,0 +1,19 @@
+{
+  "Bool-DefinesCapabilities"         : false,
+  "Bool-IsLayered"                   : false,
+  "Enum-AccessoryType"               : "Hat",
+  "Float-Puffiness"                  : 1.0,
+  "Int-Order"                        : 0,
+  "Int64-AssetId"                    : 607702162,
+  "Int64-SourceAssetId"              : -1,
+  "Ref-Instance"                     : null,
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "AccessoryDescription",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000ac5",
+  "Vector3-Position"                 : [0, 0, 0],
+  "Vector3-Rotation"                 : [0, 0, 0],
+  "Vector3-Scale"                    : [1, 1, 1]
+}

@@ -1,10 +1,10 @@
 {
-  "  B-DefinesCapabilities": "False",
-  "  L-SourceAssetId"      : "-1",
-  "  S-AttributesSerialize": "System.Byte[]",
-  "  S-Name"               : "LuaWebService",
-  "  S-Tags"               : "null",
-  " ID-HistoryId"          : "00000000000000000000000000000000",
-  " ID-UniqueId"           : "30d11592398c15fc0940ba2900000cfe",
-  "SEC-Capabilities"       : "0"
+  "Bool-DefinesCapabilities"         : false,
+  "Int64-SourceAssetId"              : -1,
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "LuaWebService",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "60cbe55b2d5840680940dd6a00000cff"
 }

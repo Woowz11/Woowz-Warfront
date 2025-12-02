@@ -1,0 +1,30 @@
+{
+  "Bool-DefinesCapabilities"         : false,
+  "Bool-NeedsPivotMigration"         : false,
+  "CFrame-ModelMeshCFrame"           : [
+    [120.9453, 0, 129.2974],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "Enum-LevelOfDetail"               : "Automatic",
+  "Enum-ModelStreamingMode"          : "Default",
+  "Float-ScaleFactor"                : 1.0,
+  "Int64-SourceAssetId"              : 11886415505,
+  "OptionalCFrame-WorldPivotData"    : [
+    [-28.05469, 1, -32.70258],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "Ref-PrimaryPart"                  : "[Workspace] Workspace/[Model] Official NDC Build Kit/[Part] Primary Part",
+  "SecurityCapabilities-Capabilities": "0",
+  "SharedString-ModelMeshData"       : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
+  "SharedString-SlimHash"            : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "Official NDC Build Kit",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000bb2",
+  "Vector3-ModelMeshSize"            : [0, 0, 0]
+}

@@ -1,0 +1,27 @@
+{
+  "Bool-DefinesCapabilities"         : false,
+  "Bool-Enabled"                     : true,
+  "CFrame-C0"                        : [
+    [0.1062285, -0.2393053, -0.07463823],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "CFrame-C1"                        : [
+    [-0.1397033, 0.2952101, 0.0008618981],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "Float-DesiredAngle"               : 0.0,
+  "Float-MaxVelocity"                : 0.0,
+  "Int64-SourceAssetId"              : -1,
+  "Ref-Part0"                        : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] RightUpperArm",
+  "Ref-Part1"                        : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] RightLowerArm",
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "RightElbow",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000b13"
+}

@@ -1,0 +1,17 @@
+{
+  "Bool-DefinesCapabilities"         : false,
+  "Bool-Visible"                     : false,
+  "CFrame-CFrame"                    : [
+    [-0.109618, -0.5228488, -0.01027933],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "Int64-SourceAssetId"              : -1,
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "LeftKneeRigAttachment",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000b71"
+}

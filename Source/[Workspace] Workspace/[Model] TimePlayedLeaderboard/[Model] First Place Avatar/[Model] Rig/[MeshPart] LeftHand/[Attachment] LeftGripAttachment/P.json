@@ -1,0 +1,17 @@
+{
+  "Bool-DefinesCapabilities"         : false,
+  "Bool-Visible"                     : false,
+  "CFrame-CFrame"                    : [
+    [0.04355752, -0.04139952, -0.04754502],
+    [1, 0, 4.499279E-32],
+    [4.499279E-32, 1.83697E-16, -1],
+    [0, 1, 1.83697E-16]
+  ],
+  "Int64-SourceAssetId"              : -1,
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "LeftGripAttachment",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000b56"
+}

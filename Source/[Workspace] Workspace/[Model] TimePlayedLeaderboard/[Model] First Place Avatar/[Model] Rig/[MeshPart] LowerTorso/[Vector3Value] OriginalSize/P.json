@@ -1,0 +1,11 @@
+{
+  "Bool-DefinesCapabilities"         : false,
+  "Int64-SourceAssetId"              : -1,
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "OriginalSize",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000add",
+  "Vector3-Value"                    : [1.67224, 0.6320915, 1.037439]
+}

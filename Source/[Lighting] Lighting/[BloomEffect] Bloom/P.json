@@ -1,14 +1,14 @@
 {
-  "  B-DefinesCapabilities": "False",
-  "  B-Enabled"            : "True",
-  "  F-Intensity"          : "1",
-  "  F-Size"               : "24",
-  "  F-Threshold"          : "2",
-  "  L-SourceAssetId"      : "-1",
-  "  S-AttributesSerialize": "System.Byte[]",
-  "  S-Name"               : "Bloom",
-  "  S-Tags"               : "null",
-  " ID-HistoryId"          : "00000000000000000000000000000000",
-  " ID-UniqueId"           : "3f621c2eea757de10940ba46000003ac",
-  "SEC-Capabilities"       : "0"
+  "Bool-DefinesCapabilities"         : false,
+  "Bool-Enabled"                     : true,
+  "Float-Intensity"                  : 1.0,
+  "Float-Size"                       : 24.0,
+  "Float-Threshold"                  : 2.0,
+  "Int64-SourceAssetId"              : -1,
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "Bloom",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "3f621c2eea757de10940ba46000003ac"
 }

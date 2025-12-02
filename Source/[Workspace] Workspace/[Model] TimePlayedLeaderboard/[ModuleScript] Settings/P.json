@@ -1,0 +1,13 @@
+{
+  "Bool-DefinesCapabilities"         : false,
+  "Int64-SourceAssetId"              : -1,
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-LinkedSource"              : "",
+  "String-Name"                      : "Settings",
+  "String-ScriptGuid"                : "{640A2102-1576-4122-B01C-AA0622E19EA9}",
+  "String-Source"                    : "return {\n  DATA_STORE              = \"TopTimePlayed\" , --< Name of the Data store values will be saved in\n  SCORE_UPDATE            = 1 , --< How often you want the score to be sent to datastore in minutes (no less than 1)\n  LEADERBOARD_UPDATE      = 1 , --< How often you want the leaderboard to update in minutes (no less than 1) \n  NAME_OF_STAT            = \"TimePlayed\" , --< Stat name to save in the database\n  USE_LEADERSTATS         = false , --< Should use the Roblox built-in Leaderboard system too? More info: https://create.roblox.com/docs/building-and-visuals/ui/leaderboard-system\n  NAME_LEADERSTATS        = \"Time Played\" , --< What the name of the Leaderboard to use?\n  SHOW_1ST_PLACE_AVATAR   = true ,\n  DO_DEBUG                = false , --< Should it debug (print) messages to the console?\n}\n",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000aa8"
+}

@@ -1,0 +1,17 @@
+{
+  "Bool-DefinesCapabilities"         : false,
+  "Bool-Visible"                     : false,
+  "CFrame-CFrame"                    : [
+    [0.07992929, -0.4120162, 0.1844089],
+    [1, 1.340697E-20, 2.449294E-16],
+    [2.575271E-24, 1, -5.474862E-05],
+    [-2.449294E-16, 5.474862E-05, 1]
+  ],
+  "Int64-SourceAssetId"              : -1,
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "RightFootAttachment",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000ab7"
+}

@@ -1,0 +1,17 @@
+{
+  "Bool-DefinesCapabilities"         : false,
+  "Bool-Visible"                     : false,
+  "CFrame-CFrame"                    : [
+    [-0.1397033, 0.2952101, 0.0008618981],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "Int64-SourceAssetId"              : -1,
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "RightElbowRigAttachment",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000b0d"
+}

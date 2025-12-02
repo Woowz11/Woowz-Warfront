@@ -1,0 +1,29 @@
+{
+  "Bool-DefinesCapabilities"         : false,
+  "CFrame-CageOrigin"                : [
+    [7.152557E-07, 0.1545881, 0.00577274],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "CFrame-ImportOrigin"              : [
+    [0, -1.204965, 0.01347634],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "Content-CageMeshContent"          : "RobloxFiles.DataTypes.Content",
+  "Float-Stiffness"                  : 0.0,
+  "Int64-SourceAssetId"              : -1,
+  "SecurityCapabilities-Capabilities": "0",
+  "SharedString-HSRData"             : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
+  "SharedString-HSRMeshIdData"       : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-CageMeshId"                : "https://assetdelivery.roblox.com/v1/asset/?id=12994951458",
+  "String-HSRAssetId"                : "https://www.roblox.com//asset/?id=12995006479",
+  "String-Name"                      : "UpperTorso",
+  "String-Tags"                      : null,
+  "String-TemporaryCageMeshId"       : "",
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000ae1"
+}

@@ -1,0 +1,16 @@
+{
+  "Bool-DefinesCapabilities"         : false,
+  "Color3-HeadColor3"                : [0.6392157, 0.6352941, 0.6470588],
+  "Color3-LeftArmColor3"             : [0.6392157, 0.6352941, 0.6470588],
+  "Color3-LeftLegColor3"             : [0.4313726, 0.6, 0.7921569],
+  "Color3-RightArmColor3"            : [0.6392157, 0.6352941, 0.6470588],
+  "Color3-RightLegColor3"            : [0.4313726, 0.6, 0.7921569],
+  "Color3-TorsoColor3"               : [0.0509804, 0.4117647, 0.6745098],
+  "Int64-SourceAssetId"              : -1,
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "Body Colors",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000adf"
+}

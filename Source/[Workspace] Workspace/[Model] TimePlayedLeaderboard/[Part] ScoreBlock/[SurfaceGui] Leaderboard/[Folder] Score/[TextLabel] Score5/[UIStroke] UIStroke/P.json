@@ -1,0 +1,20 @@
+{
+  "Bool-DefinesCapabilities"         : false,
+  "Bool-Enabled"                     : true,
+  "Color3-Color"                     : [0.8627451, 0.8627451, 0.8627451],
+  "Enum-ApplyStrokeMode"             : "Contextual",
+  "Enum-BorderStrokePosition"        : "Outer",
+  "Enum-LineJoinMode"                : "Round",
+  "Enum-StrokeSizingMode"            : "FixedSize",
+  "Float-Thickness"                  : 1.0,
+  "Float-Transparency"               : 0.0,
+  "Int-ZIndex"                       : 1,
+  "Int64-SourceAssetId"              : -1,
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "UIStroke",
+  "String-Tags"                      : null,
+  "UDim-BorderOffset"                : [0, 0],
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000a3a"
+}

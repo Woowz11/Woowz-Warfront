@@ -1,0 +1,15 @@
+{
+  "Bool-DefinesCapabilities"         : false,
+  "Color3-Color"                     : [0.0509804, 0.4117647, 0.6745098],
+  "Enum-BodyPart"                    : "Torso",
+  "Int64-AssetId"                    : 12995020128,
+  "Int64-SourceAssetId"              : -1,
+  "Ref-Instance"                     : null,
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-HeadShape"                 : "",
+  "String-Name"                      : "BodyPartDescription",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000acb"
+}

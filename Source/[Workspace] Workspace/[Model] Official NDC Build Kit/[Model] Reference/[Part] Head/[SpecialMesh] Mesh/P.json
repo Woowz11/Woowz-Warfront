@@ -1,0 +1,16 @@
+{
+  "Bool-DefinesCapabilities"         : false,
+  "Enum-MeshType"                    : "Head",
+  "Int64-SourceAssetId"              : -1,
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-MeshId"                    : "",
+  "String-Name"                      : "Mesh",
+  "String-Tags"                      : null,
+  "String-TextureId"                 : "",
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000be1",
+  "Vector3-Offset"                   : [0, 0, 0],
+  "Vector3-Scale"                    : [1.25, 1.25, 1.25],
+  "Vector3-VertexColor"              : [1, 1, 1]
+}

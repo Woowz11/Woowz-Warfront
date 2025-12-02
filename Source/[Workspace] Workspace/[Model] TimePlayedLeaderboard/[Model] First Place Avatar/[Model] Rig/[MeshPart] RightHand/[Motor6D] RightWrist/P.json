@@ -1,0 +1,27 @@
+{
+  "Bool-DefinesCapabilities"         : false,
+  "Bool-Enabled"                     : true,
+  "CFrame-C0"                        : [
+    [0.06829691, -0.4507903, -0.2041415],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "CFrame-C1"                        : [
+    [-0.04431486, 0.2332879, 0.1241263],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "Float-DesiredAngle"               : 0.0,
+  "Float-MaxVelocity"                : 0.0,
+  "Int64-SourceAssetId"              : -1,
+  "Ref-Part0"                        : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] RightLowerArm",
+  "Ref-Part1"                        : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] RightHand",
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "RightWrist",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000aff"
+}

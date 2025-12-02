@@ -1,0 +1,17 @@
+{
+  "Bool-DefinesCapabilities"         : false,
+  "Bool-Enabled"                     : true,
+  "Bool-Shadows"                     : false,
+  "Color3-Color"                     : [1, 1, 1],
+  "Enum-Face"                        : "Bottom",
+  "Float-Angle"                      : 90.0,
+  "Float-Brightness"                 : 10.0,
+  "Float-Range"                      : 16.0,
+  "Int64-SourceAssetId"              : -1,
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "SpotLight",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000a26"
+}

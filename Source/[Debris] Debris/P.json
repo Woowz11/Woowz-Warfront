@@ -1,11 +1,11 @@
 {
-  "  B-DefinesCapabilities": "False",
-  "  I-MaxItems"           : "1000",
-  "  L-SourceAssetId"      : "-1",
-  "  S-AttributesSerialize": "System.Byte[]",
-  "  S-Name"               : "Debris",
-  "  S-Tags"               : "null",
-  " ID-HistoryId"          : "00000000000000000000000000000000",
-  " ID-UniqueId"           : "3f621c2eea757de10940ba460000035e",
-  "SEC-Capabilities"       : "0"
+  "Bool-DefinesCapabilities"         : false,
+  "Int-MaxItems"                     : 1000,
+  "Int64-SourceAssetId"              : -1,
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "Debris",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "3f621c2eea757de10940ba460000035e"
 }

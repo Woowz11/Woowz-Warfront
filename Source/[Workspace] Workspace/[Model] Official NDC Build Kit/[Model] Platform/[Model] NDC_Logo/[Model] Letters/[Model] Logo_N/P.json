@@ -1,0 +1,30 @@
+{
+  "Bool-DefinesCapabilities"         : false,
+  "Bool-NeedsPivotMigration"         : false,
+  "CFrame-ModelMeshCFrame"           : [
+    [0, 0, 0],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "Enum-LevelOfDetail"               : "Automatic",
+  "Enum-ModelStreamingMode"          : "Default",
+  "Float-ScaleFactor"                : 1.0,
+  "Int64-SourceAssetId"              : -1,
+  "OptionalCFrame-WorldPivotData"    : [
+    [-10.05469, 1.081905, -33.20264],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "Ref-PrimaryPart"                  : null,
+  "SecurityCapabilities-Capabilities": "0",
+  "SharedString-ModelMeshData"       : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
+  "SharedString-SlimHash"            : "Key: yuZpQdnvvUBOTYh1jqZ2cA==",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "Logo_N",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000bfc",
+  "Vector3-ModelMeshSize"            : [0, 0, 0]
+}

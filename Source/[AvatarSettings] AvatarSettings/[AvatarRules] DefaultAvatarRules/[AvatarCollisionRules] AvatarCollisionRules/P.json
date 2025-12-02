@@ -1,14 +1,14 @@
 {
-  "  B-DefinesCapabilities"      : "False",
-  "  L-SourceAssetId"            : "-1",
-  "  S-AttributesSerialize"      : "System.Byte[]",
-  "  S-Name"                     : "AvatarCollisionRules",
-  "  S-Tags"                     : "null",
-  " ID-HistoryId"                : "00000000000000000000000000000000",
-  " ID-UniqueId"                 : "30d11592398c15fc0940ba2900000bfa",
-  " V3-SingleColliderSize"       : "2, 3, 1",
-  "SEC-Capabilities"             : "0",
-  "enum-CollisionMode"           : "Default",
-  "enum-HitAndTouchDetectionMode": "UseParts",
-  "enum-LegacyCollisionMode"     : "InnerBoxColliders"
+  "Bool-DefinesCapabilities"         : false,
+  "Enum-CollisionMode"               : "Default",
+  "Enum-HitAndTouchDetectionMode"    : "UseParts",
+  "Enum-LegacyCollisionMode"         : "InnerBoxColliders",
+  "Int64-SourceAssetId"              : -1,
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "AvatarCollisionRules",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "60cbe55b2d5840680940dd6a00000bfb",
+  "Vector3-SingleColliderSize"       : [2, 3, 1]
 }

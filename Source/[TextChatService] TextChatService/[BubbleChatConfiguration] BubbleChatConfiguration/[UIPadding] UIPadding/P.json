@@ -1,14 +1,14 @@
 {
-  "  B-DefinesCapabilities": "False",
-  "  L-SourceAssetId"      : "-1",
-  "  S-AttributesSerialize": "System.Byte[]",
-  "  S-Name"               : "UIPadding",
-  "  S-Tags"               : "null",
-  " ID-HistoryId"          : "00000000000000000000000000000000",
-  " ID-UniqueId"           : "3f621c2eea757de10940ba46000003b4",
-  " UD-PaddingBottom"      : "0, 8",
-  " UD-PaddingLeft"        : "0, 8",
-  " UD-PaddingRight"       : "0, 8",
-  " UD-PaddingTop"         : "0, 8",
-  "SEC-Capabilities"       : "0"
+  "Bool-DefinesCapabilities"         : false,
+  "Int64-SourceAssetId"              : -1,
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "UIPadding",
+  "String-Tags"                      : null,
+  "UDim-PaddingBottom"               : [0, 8],
+  "UDim-PaddingLeft"                 : [0, 8],
+  "UDim-PaddingRight"                : [0, 8],
+  "UDim-PaddingTop"                  : [0, 8],
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "3f621c2eea757de10940ba46000003b4"
 }

@@ -1,11 +1,11 @@
 {
-  "  B-DefinesCapabilities": "False",
-  "  B-LoadStringEnabled"  : "False",
-  "  L-SourceAssetId"      : "-1",
-  "  S-AttributesSerialize": "System.Byte[]",
-  "  S-Name"               : "ServerScriptService",
-  "  S-Tags"               : "null",
-  " ID-HistoryId"          : "00000000000000000000000000000000",
-  " ID-UniqueId"           : "3f621c2eea757de10940ba460000037b",
-  "SEC-Capabilities"       : "0"
+  "Bool-DefinesCapabilities"         : false,
+  "Bool-LoadStringEnabled"           : false,
+  "Int64-SourceAssetId"              : -1,
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "ServerScriptService",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "3f621c2eea757de10940ba460000037b"
 }

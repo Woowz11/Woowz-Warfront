@@ -1,15 +1,15 @@
 {
-  "  B-AvatarGestures"        : "False",
-  "  B-DefinesCapabilities"   : "False",
-  "  B-FadeOutViewOnCollision": "True",
-  "  L-SourceAssetId"         : "-1",
-  "  S-AttributesSerialize"   : "System.Byte[]",
-  "  S-Name"                  : "VRService",
-  "  S-Tags"                  : "null",
-  " ID-HistoryId"             : "00000000000000000000000000000000",
-  " ID-UniqueId"              : "3f621c2eea757de10940ba4600000364",
-  "SEC-Capabilities"          : "0",
-  "enum-AutomaticScaling"     : "World",
-  "enum-ControllerModels"     : "Transparent",
-  "enum-LaserPointer"         : "Pointer"
+  "Bool-AvatarGestures"              : false,
+  "Bool-DefinesCapabilities"         : false,
+  "Bool-FadeOutViewOnCollision"      : true,
+  "Enum-AutomaticScaling"            : "World",
+  "Enum-ControllerModels"            : "Transparent",
+  "Enum-LaserPointer"                : "Pointer",
+  "Int64-SourceAssetId"              : -1,
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "VRService",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "3f621c2eea757de10940ba4600000364"
 }

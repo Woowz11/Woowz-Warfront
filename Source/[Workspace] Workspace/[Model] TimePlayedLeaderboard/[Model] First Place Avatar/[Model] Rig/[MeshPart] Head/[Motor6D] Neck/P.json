@@ -1,0 +1,27 @@
+{
+  "Bool-DefinesCapabilities"         : false,
+  "Bool-Enabled"                     : true,
+  "CFrame-C0"                        : [
+    [7.152557E-07, 0.9496214, 0.01924801],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "CFrame-C1"                        : [
+    [-3.576279E-06, -0.5857569, 0.001178205],
+    [1, 0, 0],
+    [0, 1, 0],
+    [0, 0, 1]
+  ],
+  "Float-DesiredAngle"               : 0.0,
+  "Float-MaxVelocity"                : 0.0,
+  "Int64-SourceAssetId"              : -1,
+  "Ref-Part0"                        : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] UpperTorso",
+  "Ref-Part1"                        : "[Workspace] Workspace/[Model] TimePlayedLeaderboard/[Model] First Place Avatar/[Model] Rig/[MeshPart] Head",
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "Neck",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "679240ef06334e960940dd7700000b46"
+}

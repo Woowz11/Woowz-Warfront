@@ -1,13 +1,13 @@
 {
-  "  B-DefinesCapabilities" : "False",
-  "  B-Enabled"             : "True",
-  "  I-MaxIndicatorsVisible": "16",
-  "  I-MaxPromptsVisible"   : "16",
-  "  L-SourceAssetId"       : "-1",
-  "  S-AttributesSerialize" : "System.Byte[]",
-  "  S-Name"                : "ProximityPromptService",
-  "  S-Tags"                : "null",
-  " ID-HistoryId"           : "00000000000000000000000000000000",
-  " ID-UniqueId"            : "3f621c2eea757de10940ba4600000399",
-  "SEC-Capabilities"        : "0"
+  "Bool-DefinesCapabilities"         : false,
+  "Bool-Enabled"                     : true,
+  "Int-MaxIndicatorsVisible"         : 16,
+  "Int-MaxPromptsVisible"            : 16,
+  "Int64-SourceAssetId"              : -1,
+  "SecurityCapabilities-Capabilities": "0",
+  "String-AttributesSerialize"       : "System.Byte[]",
+  "String-Name"                      : "ProximityPromptService",
+  "String-Tags"                      : null,
+  "UniqueId-HistoryId"               : "00000000000000000000000000000000",
+  "UniqueId-UniqueId"                : "3f621c2eea757de10940ba4600000399"
 }
